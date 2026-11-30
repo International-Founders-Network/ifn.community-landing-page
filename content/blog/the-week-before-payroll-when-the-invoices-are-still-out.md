@@ -49,7 +49,7 @@ In a tight week, it is tempting to move money between entities quickly, from whe
 
 A vendor might accept a short delay after a phone call. Payroll belongs in a separate category. Wages and payroll taxes are regulated, and the rules come from more than one place.
 
-In Texas, the Texas Workforce Commission covers payday rules under the [Texas Payday Law](https://efte.twc.texas.gov/tpl_introduction.html). Federal wage rules sit with the US Department of Labor under the [Fair Labor Standards Act](https://www.dol.gov/agencies/whd/flsa). Payroll tax deposits sit with the IRS, which keeps an [employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes) section for small businesses. If your people work in other states, those states may have their own rules.
+In Texas, the Texas Workforce Commission covers payday rules under the [Texas Payday Law](https://www.twc.texas.gov/programs/wage-and-hour/texas-payday-law). Federal wage rules sit with the US Department of Labor under the [Fair Labor Standards Act](https://www.dol.gov/agencies/whd/flsa). Payroll tax deposits sit with the IRS, which keeps an [employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes) section for small businesses. If your people work in other states, those states may have their own rules.
 
 The room reads those pages and stops there. Nobody at the table tells anyone what the rules require in their case. For the tax side, that answer comes from a CPA or payroll provider. For the wage side, it comes from counsel.
 
@@ -88,7 +88,7 @@ Come to the next IFN meetup with one concrete payroll question: a gap between wh
 
 ## Sources
 
-- Texas Workforce Commission, [Texas Payday Law](https://efte.twc.texas.gov/tpl_introduction.html)
+- Texas Workforce Commission, [Texas Payday Law](https://www.twc.texas.gov/programs/wage-and-hour/texas-payday-law)
 - US Department of Labor, Wage and Hour Division, [Fair Labor Standards Act](https://www.dol.gov/agencies/whd/flsa)
 - Internal Revenue Service, [Employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes)
 - Station Austin, [stationaustin.org](https://stationaustin.org)

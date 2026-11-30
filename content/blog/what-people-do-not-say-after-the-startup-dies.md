@@ -51,7 +51,7 @@ Grief and paperwork are different things, and the paperwork has to get done anyw
 
 A company does not stop existing when the work stops. Founders describe closing the entity, filing final taxes, and wrapping up employees (if there were any) as a slow list that keeps arriving after the emotional end. Some put it off because every form felt like signing something final. Others did it quickly because it was the first thing in weeks that felt within their control.
 
-The room does not hand out steps here, and nobody should quote rules from memory. On the federal side, the IRS [Closing a business](https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business) page is a reasonable place to start reading. For a Texas entity, the official source is the [Texas Secretary of State](https://www.sos.state.tx.us/corp/index.shtml) business filings page. Beyond reading, peers say the most useful thing they did was bring in a CPA and counsel before deciding the order of anything, especially when there were employees, investors, or loans involved.
+The room does not hand out steps here, and nobody should quote rules from memory. On the federal side, the IRS [Closing a business](https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business) page is a reasonable place to start reading. For a Texas entity, the official starting points are the Secretary of State's [instructions for a Certificate of Termination of a domestic entity (Form 651)](https://www.sos.texas.gov/corp/instructions/651.shtml) and the Comptroller's page on [reinstating or terminating a business](https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php), which covers the Certificate of Account Status needed before the SOS will accept the termination. Beyond reading, peers say the most useful thing they did was bring in a CPA and counsel before deciding the order of anything, especially when there were employees, investors, or loans involved.
 
 ## What peers say helped
 
@@ -93,7 +93,9 @@ Come to the next IFN meetup with one concrete question about what comes after: h
 ## Sources
 
 - Internal Revenue Service, [Closing a business](https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business)
-- Texas Secretary of State, [Business filings](https://www.sos.state.tx.us/corp/index.shtml)
+- Texas Secretary of State, [Form 651 instructions, Certificate of Termination of a Domestic Entity](https://www.sos.texas.gov/corp/instructions/651.shtml)
+- Texas Secretary of State, [Terminations and Reinstatements FAQs](https://www.sos.texas.gov/corp/termreinfaqs.shtml)
+- Texas Comptroller of Public Accounts, [Reinstating or Terminating a Business](https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php)
 - 988 Suicide and Crisis Lifeline, [988lifeline.org](https://988lifeline.org)
 - SAMHSA, [988 Suicide and Crisis Lifeline](https://www.samhsa.gov/find-help/988)
 - Station Austin, [stationaustin.org](https://stationaustin.org)

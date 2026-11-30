@@ -71,7 +71,7 @@ Anything a term sheet says about board seats belongs with counsel before you sig
 
 ## A free place to start looking
 
-The SBA keeps a [local assistance page](https://www.sba.gov/local-assistance) that lists resource partners offering mentoring and counseling for small businesses. It is one more place to look for an experienced person to talk to. What you get depends on the local office and the person you end up working with.
+The SBA keeps a [local assistance page](https://www.sba.gov/local-assistance) that lists resource partners offering mentoring and counseling for small businesses, including SCORE, Small Business Development Centers, Women's Business Centers, and Veterans Business Outreach Centers. It is one more place to look for an experienced person to talk to. What you get depends on the local office and the person you end up working with.
 
 ## When we stop talking
 
