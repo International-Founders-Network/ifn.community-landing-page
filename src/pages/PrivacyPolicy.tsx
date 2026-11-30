@@ -18,7 +18,7 @@ export function PrivacyPolicy() {
                     This page explains what the International Founders Network (IFN) does with the information
                     you give us on ifn.community. It is written in plain language on purpose.
                 </p>
-                <p className="mb-16 text-sm text-muted">Last updated: August 8, 2026</p>
+                <p className="mb-16 text-sm text-muted">Last updated: November 30, 2026</p>
 
                 <div className="space-y-12">
                     <section>
@@ -112,6 +112,12 @@ export function PrivacyPolicy() {
                                 anonymous count of the page being viewed, with nothing stored on your device
                                 and nothing that could identify you.
                             </li>
+                            <li>
+                                <strong className="text-ink">Microsoft Clarity</strong> shows us heatmaps
+                                and visit recordings so we can fix pages that confuse people. It is switched
+                                off until you choose &ldquo;OK&rdquo;. It never sees the join form, the
+                                contact form, the membership payment area, or the organizer area.
+                            </li>
                         </ul>
                         <p className={`mt-4 ${BODY}`}>
                             Beyond that, we share information only when the law requires it.
@@ -129,23 +135,39 @@ export function PrivacyPolicy() {
                     <section>
                         <h2 className={SECTION_HEADING}>6. Cookies and analytics</h2>
                         <p className={BODY}>
-                            This site sets no cookies of its own. The only cookies that can ever be set here
-                            belong to Google Analytics, and they are set only after you choose
-                            &ldquo;OK&rdquo; in the banner at the bottom of the page. Until you
-                            do, Google Analytics runs in a mode that stores nothing on your device.
+                            This site sets no cookies of its own. We use two analytics tools, Google Analytics
+                            and Microsoft Clarity. Both stay off until you choose &ldquo;OK&rdquo; in the banner
+                            at the bottom of the page. Only then can either one set cookies on your device.
+                            Until you do, Google Analytics runs in a mode that stores nothing on your device,
+                            and Clarity does not load at all.
                         </p>
                         <p className={`mt-4 ${BODY}`}>
-                            We use it to answer one question: which pages people find useful. We do not use
-                            it to build a profile of you, and advertising and personalisation signals are
-                            switched off permanently rather than being offered as a choice, because this site
-                            carries no advertising.
+                            Google Analytics counts which pages people visit. Clarity shows us how people use
+                            a page, through heatmaps of where people click and scroll, and recordings of visits
+                            to the site.
                         </p>
                         <p className={`mt-4 ${BODY}`}>
-                            You can change your mind at any time by clearing this site&rsquo;s data in your
-                            browser, which makes the banner appear again. Your browser&rsquo;s
-                            &ldquo;Do Not Track&rdquo; or tracking-protection settings are also respected by
-                            the ad blockers most people already use, and nothing on this site tries to work
-                            around them.
+                            Clarity never sees what you type or share in the join form, the contact form, or
+                            the membership payment area. Those parts of the page are hidden from it. Clarity
+                            never runs on the organizer area of the site.
+                        </p>
+                        <p className={`mt-4 ${BODY}`}>
+                            We use both tools to answer one question: which pages work and which ones confuse
+                            people. We do not use them to build a profile of you. Advertising and
+                            personalization signals are switched off for good, because this site carries no
+                            advertising.
+                        </p>
+                        <p className={`mt-4 ${BODY}`}>
+                            You can change your mind at any time. Clear this site&rsquo;s data in your browser
+                            and the banner will appear again. Nothing on this site tries to get around ad
+                            blockers or tracking protection.
+                        </p>
+                        <p className={`mt-4 ${BODY}`}>
+                            Questions:{' '}
+                            <a href="mailto:hello@ifn.community" className={MAIL_LINK}>
+                                hello@ifn.community
+                            </a>
+                            .
                         </p>
                     </section>
 
