@@ -14,7 +14,7 @@ syndication:
   newsletter: false
 tags: [fundraising, advisors, boards, peer-notes]
 ogImage: /blog/finding-us-advisors-and-a-first-board-og.png
-imageAlt: "Diagram: a field of scattered dots with one small connected cluster around a point marked Austin."
+imageAlt: "Diagram: a founder point in Austin with dotted lines to a distant home circle and a small ring of seats nearby marked advisor and board."
 ---
 
 A founder at the IFN meetup table has a hard decision to make this week and nobody to call about it. The people they usually think out loud with are a former cofounder, an old manager, and a friend who ran a company before. All of them are at home, and they will be asleep when the decision is due. The same week, a US investor asked a simple question on a call: who is on your board? The founder gave a vague answer and has been turning it over since. Should the answer be "nobody yet," and is that a problem?

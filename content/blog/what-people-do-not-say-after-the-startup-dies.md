@@ -14,7 +14,7 @@ syndication:
   newsletter: false
 tags: [founder-life, shutdown, peer-notes]
 ogImage: /blog/what-people-do-not-say-after-the-startup-dies-og.png
-imageAlt: "Diagram: a field of scattered dots with one small connected cluster around a point marked Austin."
+imageAlt: "Diagram: a closed box marked company with a line leading on to a small table where one chair is pulled out."
 ---
 
 A founder comes back to the IFN meetup after a few months away. They find a seat, and someone across the table asks the usual question: how is the company going? The founder says it closed. The table goes quiet in the polite way. A few people say they are sorry, someone asks a careful follow-up, and then the talk drifts back to fundraising and hiring. Near the end of the evening, one person sits down next to them and says they have been there too. That is when the real conversation starts.

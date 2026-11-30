@@ -14,7 +14,7 @@ syndication:
   newsletter: false
 tags: [operations, payroll, cash-flow, peer-notes]
 ogImage: /blog/the-week-before-payroll-when-the-invoices-are-still-out-og.png
-imageAlt: "Diagram: a field of scattered dots with one small connected cluster around a point marked Austin."
+imageAlt: "Diagram: a row of seven day blocks ending in a marker labeled payroll, with two loose invoice cards above that have not reached the row."
 ---
 
 A founder with a small US team sits near the end of the IFN meetup table and says very little for most of the evening. Late, when the room has thinned out, they ask a question. Payroll is due next week. The two biggest invoices have been approved and are past their due dates, but neither has landed. They want to know how other people got through that week. Nobody gives a formula. A few people say they have had that week, and the conversation runs longer than anyone planned.
