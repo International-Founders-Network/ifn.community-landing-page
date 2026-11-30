@@ -1,6 +1,95 @@
 {
   "posts": [
     {
+      "slug": "the-week-before-payroll-when-the-invoices-are-still-out",
+      "title": "The week before payroll when the invoices are still out",
+      "date": "2026-12-03",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "operations",
+        "payroll",
+        "cash-flow",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": true,
+      "imagesMissing": [],
+      "images": {
+        "hero": "/blog/the-week-before-payroll-when-the-invoices-are-still-out-hero.webp",
+        "hero800": "/blog/the-week-before-payroll-when-the-invoices-are-still-out-hero-800.webp",
+        "thumb": "/blog/the-week-before-payroll-when-the-invoices-are-still-out-thumb.webp",
+        "og": "/blog/the-week-before-payroll-when-the-invoices-are-still-out-og.png"
+      },
+      "imageAlt": "Diagram: a row of seven day blocks ending in a marker labeled payroll, with two loose invoice cards above that have not reached the row."
+    },
+    {
+      "slug": "what-people-do-not-say-after-the-startup-dies",
+      "title": "What people do not say after the startup dies",
+      "date": "2026-12-02",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "founder-life",
+        "shutdown",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": true,
+      "imagesMissing": [],
+      "images": {
+        "hero": "/blog/what-people-do-not-say-after-the-startup-dies-hero.webp",
+        "hero800": "/blog/what-people-do-not-say-after-the-startup-dies-hero-800.webp",
+        "thumb": "/blog/what-people-do-not-say-after-the-startup-dies-thumb.webp",
+        "og": "/blog/what-people-do-not-say-after-the-startup-dies-og.png"
+      },
+      "imageAlt": "Diagram: a closed box marked company with a line leading on to a small table where one chair is pulled out."
+    },
+    {
+      "slug": "finding-us-advisors-and-a-first-board",
+      "title": "Finding US advisors and a first board when your network is back home",
+      "date": "2026-12-01",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "fundraising",
+        "advisors",
+        "boards",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": true,
+      "imagesMissing": [],
+      "images": {
+        "hero": "/blog/finding-us-advisors-and-a-first-board-hero.webp",
+        "hero800": "/blog/finding-us-advisors-and-a-first-board-hero-800.webp",
+        "thumb": "/blog/finding-us-advisors-and-a-first-board-thumb.webp",
+        "og": "/blog/finding-us-advisors-and-a-first-board-og.png"
+      },
+      "imageAlt": "Diagram: a founder point in Austin with dotted lines to a distant home circle and a small ring of seats nearby marked advisor and board."
+    },
+    {
       "slug": "bringing-an-established-small-business-to-austin",
       "title": "Bringing an established small business to Austin: what owners rework first",
       "date": "2026-11-26",

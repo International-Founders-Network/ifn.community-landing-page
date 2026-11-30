@@ -58,13 +58,15 @@ function kit(ctx) {
     const sw = 3 * ctx.k
     const hair = 2 * ctx.k
     return {
+        hair,
         disc: (cx, cy, r) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${PAPER}"/>`,
         ring: (cx, cy, r, fill = 'none', { accent = false } = {}) =>
             `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}" stroke="${accent ? ctx.accent : INK}" stroke-width="${sw}"/>`,
         dot: (cx, cy, r, accent = false) =>
             `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${accent ? ctx.accent : INK}"/>`,
-        line: (x1, y1, x2, y2, { accent = false, hairline = false, width } = {}) =>
-            `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${accent ? ctx.accent : hairline ? RULE : INK}" stroke-width="${width ?? (hairline ? hair : sw)}" stroke-linecap="square"/>`,
+        /** dash: [on, off] in unscaled units for dotted or dashed lines; omitted, the line is solid. */
+        line: (x1, y1, x2, y2, { accent = false, hairline = false, width, dash } = {}) =>
+            `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${accent ? ctx.accent : hairline ? RULE : INK}" stroke-width="${width ?? (hairline ? hair : sw)}" stroke-linecap="${dash ? 'butt' : 'square'}"${dash ? ` stroke-dasharray="${dash.map((v) => v * ctx.k).join(' ')}"` : ''}/>`,
         path: (d, { accent = false, fill = 'none' } = {}) =>
             `<path d="${d}" fill="${fill}" stroke="${accent ? ctx.accent : INK}" stroke-width="${accent ? sw * 2 : sw}" stroke-linejoin="miter" stroke-linecap="square"/>`,
         rect: (x, y, w, h, { fill = PAPER, stroke = INK, accent = false } = {}) =>
@@ -683,6 +685,97 @@ ${items
         return `${d.text(1060, y, t)}${rule}`
     })
     .join('')}`
+    },
+
+    /** A founder point in Austin, dotted lines to a distant home circle, a small ring of seats nearby. */
+    advisors(d) {
+        const fx = 420
+        const fy = 470
+        const ringR = 170
+        const seat = 64
+        const seats = [
+            ['Advisor', -90, false],
+            ['Advisor', 150, false],
+            ['Board', 30, true],
+        ]
+        const hx = 1420
+        const hy = 450
+        const home = [
+            [hx - 22, hy - 20],
+            [hx + 24, hy - 14],
+            [hx - 6, hy + 22],
+            [hx + 30, hy + 26],
+        ]
+        return `
+${d.disc(fx, fy, 310)}
+${[-40, 0, 40].map((dy) => d.line(fx + 44, fy + dy / 4, hx - 76, hy + dy, { dash: [3, 12] })).join('')}
+<circle cx="${fx}" cy="${fy}" r="${ringR}" fill="none" stroke="${RULE}" stroke-width="${d.hair}"/>
+${seats
+    .map(([t, a, board]) => {
+        const r = (a * Math.PI) / 180
+        const x = fx + ringR * Math.cos(r)
+        const y = fy + ringR * Math.sin(r)
+        const box = board ? d.bar(x - seat / 2, y - seat / 2, seat, seat) : d.rect(x - seat / 2, y - seat / 2, seat, seat)
+        const ly = a < 0 ? y - seat / 2 - 28 : y + seat / 2 + 52
+        return `${box}${d.text(x, ly, t, { anchor: 'middle' })}`
+    })
+    .join('')}
+${d.ring(fx, fy, 40, PAPER)}
+${d.dot(fx, fy, 12)}
+${d.text(fx, fy + 96, 'Austin', { anchor: 'middle' })}
+${d.ring(hx, hy, 72, 'none')}
+${home.map(([x, y]) => d.dot(x, y, 10)).join('')}`
+    },
+
+    /** A closed box marked Company; one line on to a small table with one chair pulled out. */
+    'after-close'(d) {
+        const bx = 200
+        const by = 385
+        const bw = 260
+        const bh = 170
+        const tx = 1200
+        const ty = 470
+        const tr = 110
+        const chair = (a, r, accent) => {
+            const rad = (a * Math.PI) / 180
+            const x = tx + r * Math.cos(rad)
+            const y = ty + r * Math.sin(rad)
+            const s = 56
+            return `<g transform="rotate(${a + 90} ${x} ${y})">${d.rect(x - s / 2, y - s / 2, s, s, { accent })}${d.rect(x - s / 2, y - s / 2 - 16, s, 16, { accent })}</g>`
+        }
+        return `
+${d.disc(tx, ty, 310)}
+${d.rect(bx, by, bw, bh)}
+${d.rect(bx - 14, by - 44, bw + 28, 44)}
+${d.text(bx + bw / 2, by + bh + 74, 'Company', { anchor: 'middle' })}
+${d.line(bx + bw, ty, tx - tr, ty)}
+${[-90, -30, 30, 90, 150].map((a) => chair(a, tr + 58, false)).join('')}
+${chair(210, tr + 130, true)}
+${d.ring(tx, ty, tr, PAPER)}`
+    },
+
+    /** Seven plain day blocks, the last one marked Payroll; two loose invoice cards above. */
+    'payroll-week'(d) {
+        const bw = 150
+        const gap = 20
+        const x0 = 215
+        const y = 560
+        const bh = 140
+        const last = x0 + 6 * (bw + gap)
+        const card = (x, y0, rot, to) => {
+            const cw = 170
+            const ch = 220
+            const cx = x + cw / 2
+            const cy = y0 + ch / 2
+            return `${d.line(cx, y0 + ch + 14, to[0], to[1], { hairline: true, dash: [14, 10] })}<g transform="rotate(${rot} ${cx} ${cy})">${d.rect(x, y0, cw, ch)}${d.lines(x + 26, y0 + 56, 118, 4, 36)}</g>`
+        }
+        return `
+${d.disc(800, 420, 330)}
+${Array.from({ length: 7 }, (_, i) => d.rect(x0 + i * (bw + gap), y, bw, bh)).join('')}
+${d.bar(last + bw / 2 - 30, y + bh / 2 - 30, 60, 60)}
+${d.text(last + bw / 2, y + bh + 70, 'Payroll', { anchor: 'middle' })}
+${card(520, 150, -5, [700, 470])}
+${card(860, 110, 4, [1080, 450])}`
     },
 }
 

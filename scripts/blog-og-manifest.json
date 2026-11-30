@@ -23,5 +23,8 @@
   { "slug": "working-the-austin-day-and-the-home-country-night", "scene": "day-night", "titleFragment": "Austin day, home night" },
   { "slug": "hiring-your-first-person-in-the-us", "scene": "first-hire", "titleFragment": "Your first US hire" },
   { "slug": "running-a-team-split-between-home-and-austin", "scene": "split-team", "titleFragment": "Split team, one rhythm" },
-  { "slug": "bringing-an-established-small-business-to-austin", "scene": "storefront", "titleFragment": "Bringing your business" }
+  { "slug": "bringing-an-established-small-business-to-austin", "scene": "storefront", "titleFragment": "Bringing your business" },
+  { "slug": "finding-us-advisors-and-a-first-board", "scene": "advisors", "titleFragment": "Advisors and a first board" },
+  { "slug": "what-people-do-not-say-after-the-startup-dies", "scene": "after-close", "titleFragment": "After the startup closes" },
+  { "slug": "the-week-before-payroll-when-the-invoices-are-still-out", "scene": "payroll-week", "titleFragment": "The week before payroll" }
 ]
