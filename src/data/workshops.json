@@ -16,6 +16,22 @@
     ]
   },
   {
+    "id": "evt-T40nahAQjFiXy7R",
+    "slug": "h8fd9nio",
+    "title": "Claude SMB Workshop with International Founders Network - Virtual",
+    "start_at": "2026-12-15T00:00:00.000Z",
+    "end_at": "2026-12-15T02:30:00.000Z",
+    "timezone": "America/Chicago",
+    "cover_url": "https://images.lumacdn.com/uploads/dv/29073328-6cfd-4455-8c68-cd57dcafd7f2.jpg",
+    "host": "IFN Community",
+    "registrations": [
+      {
+        "platform": "luma",
+        "url": "https://lu.ma/h8fd9nio"
+      }
+    ]
+  },
+  {
     "id": "evt-h19tj8hBUCMXlbz",
     "slug": "lx5nu5r6",
     "title": "Claude SMB Workshop with International Founders Network - Austin",
