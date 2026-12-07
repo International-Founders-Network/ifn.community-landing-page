@@ -1,6 +1,108 @@
 {
   "posts": [
     {
+      "slug": "when-the-next-generation-does-not-want-the-family-business",
+      "title": "When the next generation does not want the family business",
+      "date": "2026-12-10",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "smb",
+        "family-business",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": false,
+      "imagesMissing": [
+        "public/blog/when-the-next-generation-does-not-want-the-family-business-hero.webp",
+        "public/blog/when-the-next-generation-does-not-want-the-family-business-hero-800.webp",
+        "public/blog/when-the-next-generation-does-not-want-the-family-business-thumb.webp",
+        "public/blog/when-the-next-generation-does-not-want-the-family-business-og.png"
+      ],
+      "images": {
+        "hero": "/blog/when-the-next-generation-does-not-want-the-family-business-hero.webp",
+        "hero800": "/blog/when-the-next-generation-does-not-want-the-family-business-hero-800.webp",
+        "thumb": "/blog/when-the-next-generation-does-not-want-the-family-business-thumb.webp",
+        "og": "/blog/when-the-next-generation-does-not-want-the-family-business-og.png"
+      },
+      "imageAlt": "Diagram: a small shop with a key on a hook by the door and two paths leaving it, one back into the shop and one to a different building."
+    },
+    {
+      "slug": "investor-nos-when-you-pitch-in-your-second-language",
+      "title": "Investor nos when you are pitching in your second language",
+      "date": "2026-12-09",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "fundraising",
+        "language",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": false,
+      "imagesMissing": [
+        "public/blog/investor-nos-when-you-pitch-in-your-second-language-hero.webp",
+        "public/blog/investor-nos-when-you-pitch-in-your-second-language-hero-800.webp",
+        "public/blog/investor-nos-when-you-pitch-in-your-second-language-thumb.webp",
+        "public/blog/investor-nos-when-you-pitch-in-your-second-language-og.png"
+      ],
+      "images": {
+        "hero": "/blog/investor-nos-when-you-pitch-in-your-second-language-hero.webp",
+        "hero800": "/blog/investor-nos-when-you-pitch-in-your-second-language-hero-800.webp",
+        "thumb": "/blog/investor-nos-when-you-pitch-in-your-second-language-thumb.webp",
+        "og": "/blog/investor-nos-when-you-pitch-in-your-second-language-og.png"
+      },
+      "imageAlt": "Diagram: a deck card with two speech bubbles holding the same idea in different marks, next to a small stack of closed envelopes."
+    },
+    {
+      "slug": "going-home-to-build-when-home-does-not-welcome-you-back",
+      "title": "Going home to build, and home does not welcome you back",
+      "date": "2026-12-08",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "founder-life",
+        "returning-home",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": false,
+      "imagesMissing": [
+        "public/blog/going-home-to-build-when-home-does-not-welcome-you-back-hero.webp",
+        "public/blog/going-home-to-build-when-home-does-not-welcome-you-back-hero-800.webp",
+        "public/blog/going-home-to-build-when-home-does-not-welcome-you-back-thumb.webp",
+        "public/blog/going-home-to-build-when-home-does-not-welcome-you-back-og.png"
+      ],
+      "images": {
+        "hero": "/blog/going-home-to-build-when-home-does-not-welcome-you-back-hero.webp",
+        "hero800": "/blog/going-home-to-build-when-home-does-not-welcome-you-back-hero-800.webp",
+        "thumb": "/blog/going-home-to-build-when-home-does-not-welcome-you-back-thumb.webp",
+        "og": "/blog/going-home-to-build-when-home-does-not-welcome-you-back-og.png"
+      },
+      "imageAlt": "Diagram: a line runs from a node marked Austin to a house marked home with its door half open, and a faint second line loops back."
+    },
+    {
       "slug": "the-week-before-payroll-when-the-invoices-are-still-out",
       "title": "The week before payroll when the invoices are still out",
       "date": "2026-12-03",
