@@ -294,7 +294,7 @@
       },
       {
         "route": "/sponsors",
-        "slot": "gallery-aug-room",
+        "slot": "gallery-aug-rows",
         "width": 640,
         "why": "hero side plate, at most 480 CSS px"
       },

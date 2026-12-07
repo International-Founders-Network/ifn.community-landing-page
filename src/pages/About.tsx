@@ -187,10 +187,12 @@ export function About() {
                 </Container>
             </section>
 
-            {/* Closing. The community as it is now, then the two actions. */}
+            {/* Closing. The community as it is now (September group, chosen over the
+                November group because that frame centres the old venue wall sign),
+                then the two actions. */}
             <Container className="text-center">
                 <Photo
-                    slot="gallery-nov-group"
+                    slot="gallery-sep-group"
                     sizes="(min-width: 1280px) 1024px, calc(100vw - 2rem)"
                     className="mx-auto mb-20 max-w-5xl"
                 />
