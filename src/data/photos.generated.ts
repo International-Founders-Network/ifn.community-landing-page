@@ -74,7 +74,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 1440, height: 600, avif: "/photos/hero-band-1440w.avif", webp: "/photos/hero-band-1440w.webp" },
       { width: 1920, height: 800, avif: "/photos/hero-band-1920w.avif", webp: "/photos/hero-band-1920w.webp" },
     ],
-    bytesTotal: 585401,
+    bytesTotal: 1314874,
   },
   "how-it-works-middle": {
     slot: "how-it-works-middle",
@@ -93,7 +93,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 1024, height: 819, avif: "/photos/how-it-works-middle-1024w.avif", webp: "/photos/how-it-works-middle-1024w.webp" },
       { width: 1440, height: 1151, avif: "/photos/how-it-works-middle-1440w.avif", webp: "/photos/how-it-works-middle-1440w.webp" },
     ],
-    bytesTotal: 403914,
+    bytesTotal: 956874,
   },
   "founder-story": {
     slot: "founder-story",
@@ -113,7 +113,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 1280, height: 720, avif: "/photos/founder-story-1280w.avif", webp: "/photos/founder-story-1280w.webp" },
       { width: 1920, height: 1080, avif: "/photos/founder-story-1920w.avif", webp: "/photos/founder-story-1920w.webp" },
     ],
-    bytesTotal: 394718,
+    bytesTotal: 1012646,
   },
   "gallery-apr-room": {
     slot: "gallery-apr-room",
@@ -131,7 +131,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 960, height: 540, avif: "/photos/gallery-apr-room-960w.avif", webp: "/photos/gallery-apr-room-960w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-apr-room-1280w.avif", webp: "/photos/gallery-apr-room-1280w.webp" },
     ],
-    bytesTotal: 310854,
+    bytesTotal: 667822,
   },
   "gallery-jul-hall": {
     slot: "gallery-jul-hall",
@@ -149,7 +149,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-jul-hall-640w.avif", webp: "/photos/gallery-jul-hall-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-jul-hall-1280w.avif", webp: "/photos/gallery-jul-hall-1280w.webp" },
     ],
-    bytesTotal: 230844,
+    bytesTotal: 505584,
   },
   "gallery-apr-gesture": {
     slot: "gallery-apr-gesture",
@@ -167,7 +167,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 704, height: 396, avif: "/photos/gallery-apr-gesture-704w.avif", webp: "/photos/gallery-apr-gesture-704w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-apr-gesture-1280w.avif", webp: "/photos/gallery-apr-gesture-1280w.webp" },
     ],
-    bytesTotal: 199559,
+    bytesTotal: 442509,
   },
   "gallery-apr-listening": {
     slot: "gallery-apr-listening",
@@ -185,7 +185,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-apr-listening-640w.avif", webp: "/photos/gallery-apr-listening-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-apr-listening-1280w.avif", webp: "/photos/gallery-apr-listening-1280w.webp" },
     ],
-    bytesTotal: 256144,
+    bytesTotal: 553259,
   },
   "gallery-feb-sign": {
     slot: "gallery-feb-sign",
@@ -203,7 +203,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-feb-sign-640w.avif", webp: "/photos/gallery-feb-sign-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-feb-sign-1280w.avif", webp: "/photos/gallery-feb-sign-1280w.webp" },
     ],
-    bytesTotal: 89301,
+    bytesTotal: 229857,
   },
   "gallery-jul-screen": {
     slot: "gallery-jul-screen",
@@ -221,7 +221,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-jul-screen-640w.avif", webp: "/photos/gallery-jul-screen-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-jul-screen-1280w.avif", webp: "/photos/gallery-jul-screen-1280w.webp" },
     ],
-    bytesTotal: 182760,
+    bytesTotal: 403999,
   },
   "gallery-feb-hall": {
     slot: "gallery-feb-hall",
@@ -239,7 +239,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-feb-hall-640w.avif", webp: "/photos/gallery-feb-hall-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-feb-hall-1280w.avif", webp: "/photos/gallery-feb-hall-1280w.webp" },
     ],
-    bytesTotal: 203332,
+    bytesTotal: 452565,
   },
   "gallery-jul-standing": {
     slot: "gallery-jul-standing",
@@ -257,7 +257,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 704, height: 396, avif: "/photos/gallery-jul-standing-704w.avif", webp: "/photos/gallery-jul-standing-704w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-jul-standing-1280w.avif", webp: "/photos/gallery-jul-standing-1280w.webp" },
     ],
-    bytesTotal: 176322,
+    bytesTotal: 394867,
   },
   "gallery-apr-seated": {
     slot: "gallery-apr-seated",
@@ -275,7 +275,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 832, height: 468, avif: "/photos/gallery-apr-seated-832w.avif", webp: "/photos/gallery-apr-seated-832w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-apr-seated-1280w.avif", webp: "/photos/gallery-apr-seated-1280w.webp" },
     ],
-    bytesTotal: 305420,
+    bytesTotal: 668162,
   },
   "gallery-feb-slide": {
     slot: "gallery-feb-slide",
@@ -293,7 +293,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-feb-slide-640w.avif", webp: "/photos/gallery-feb-slide-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-feb-slide-1280w.avif", webp: "/photos/gallery-feb-slide-1280w.webp" },
     ],
-    bytesTotal: 89818,
+    bytesTotal: 205563,
   },
   "gallery-apr-profile": {
     slot: "gallery-apr-profile",
@@ -311,7 +311,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-apr-profile-640w.avif", webp: "/photos/gallery-apr-profile-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-apr-profile-1280w.avif", webp: "/photos/gallery-apr-profile-1280w.webp" },
     ],
-    bytesTotal: 156665,
+    bytesTotal: 340700,
   },
   "gallery-apr-circle": {
     slot: "gallery-apr-circle",
@@ -329,7 +329,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-apr-circle-640w.avif", webp: "/photos/gallery-apr-circle-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-apr-circle-1280w.avif", webp: "/photos/gallery-apr-circle-1280w.webp" },
     ],
-    bytesTotal: 214888,
+    bytesTotal: 473984,
   },
   "gallery-feb-room": {
     slot: "gallery-feb-room",
@@ -347,7 +347,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-feb-room-640w.avif", webp: "/photos/gallery-feb-room-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-feb-room-1280w.avif", webp: "/photos/gallery-feb-room-1280w.webp" },
     ],
-    bytesTotal: 143611,
+    bytesTotal: 333375,
   },
   "gallery-apr-group": {
     slot: "gallery-apr-group",
@@ -365,7 +365,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 832, height: 468, avif: "/photos/gallery-apr-group-832w.avif", webp: "/photos/gallery-apr-group-832w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-apr-group-1280w.avif", webp: "/photos/gallery-apr-group-1280w.webp" },
     ],
-    bytesTotal: 258403,
+    bytesTotal: 590080,
   },
   "gallery-aug-group": {
     slot: "gallery-aug-group",
@@ -383,7 +383,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-group-640w.avif", webp: "/photos/gallery-aug-group-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-group-1280w.avif", webp: "/photos/gallery-aug-group-1280w.webp" },
     ],
-    bytesTotal: 208096,
+    bytesTotal: 465837,
   },
   "gallery-aug-audience": {
     slot: "gallery-aug-audience",
@@ -401,7 +401,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-audience-640w.avif", webp: "/photos/gallery-aug-audience-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-audience-1280w.avif", webp: "/photos/gallery-aug-audience-1280w.webp" },
     ],
-    bytesTotal: 173341,
+    bytesTotal: 431389,
   },
   "gallery-aug-room": {
     slot: "gallery-aug-room",
@@ -419,7 +419,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-room-640w.avif", webp: "/photos/gallery-aug-room-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-room-1280w.avif", webp: "/photos/gallery-aug-room-1280w.webp" },
     ],
-    bytesTotal: 190234,
+    bytesTotal: 428889,
   },
   "gallery-aug-rows": {
     slot: "gallery-aug-rows",
@@ -437,7 +437,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-rows-640w.avif", webp: "/photos/gallery-aug-rows-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-rows-1280w.avif", webp: "/photos/gallery-aug-rows-1280w.webp" },
     ],
-    bytesTotal: 218915,
+    bytesTotal: 490005,
   },
   "gallery-aug-listening": {
     slot: "gallery-aug-listening",
@@ -455,7 +455,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-listening-640w.avif", webp: "/photos/gallery-aug-listening-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-listening-1280w.avif", webp: "/photos/gallery-aug-listening-1280w.webp" },
     ],
-    bytesTotal: 231592,
+    bytesTotal: 513349,
   },
   "gallery-aug-standing": {
     slot: "gallery-aug-standing",
@@ -473,7 +473,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-standing-640w.avif", webp: "/photos/gallery-aug-standing-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-standing-1280w.avif", webp: "/photos/gallery-aug-standing-1280w.webp" },
     ],
-    bytesTotal: 144486,
+    bytesTotal: 391768,
   },
   "gallery-aug-address": {
     slot: "gallery-aug-address",
@@ -491,7 +491,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-address-640w.avif", webp: "/photos/gallery-aug-address-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-address-1280w.avif", webp: "/photos/gallery-aug-address-1280w.webp" },
     ],
-    bytesTotal: 205332,
+    bytesTotal: 454448,
   },
   "gallery-aug-networking": {
     slot: "gallery-aug-networking",
@@ -509,7 +509,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-networking-640w.avif", webp: "/photos/gallery-aug-networking-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-networking-1280w.avif", webp: "/photos/gallery-aug-networking-1280w.webp" },
     ],
-    bytesTotal: 209251,
+    bytesTotal: 487158,
   },
   "gallery-aug-lounge": {
     slot: "gallery-aug-lounge",
@@ -527,7 +527,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-lounge-640w.avif", webp: "/photos/gallery-aug-lounge-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-lounge-1280w.avif", webp: "/photos/gallery-aug-lounge-1280w.webp" },
     ],
-    bytesTotal: 246347,
+    bytesTotal: 516152,
   },
   "gallery-aug-posters": {
     slot: "gallery-aug-posters",
@@ -545,7 +545,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-posters-640w.avif", webp: "/photos/gallery-aug-posters-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-posters-1280w.avif", webp: "/photos/gallery-aug-posters-1280w.webp" },
     ],
-    bytesTotal: 170008,
+    bytesTotal: 517974,
   },
   "gallery-aug-wall": {
     slot: "gallery-aug-wall",
@@ -563,7 +563,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-wall-640w.avif", webp: "/photos/gallery-aug-wall-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-wall-1280w.avif", webp: "/photos/gallery-aug-wall-1280w.webp" },
     ],
-    bytesTotal: 118788,
+    bytesTotal: 391384,
   },
   "gallery-aug-gesture": {
     slot: "gallery-aug-gesture",
@@ -581,7 +581,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-gesture-640w.avif", webp: "/photos/gallery-aug-gesture-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-gesture-1280w.avif", webp: "/photos/gallery-aug-gesture-1280w.webp" },
     ],
-    bytesTotal: 115416,
+    bytesTotal: 307279,
   },
   "gallery-aug-midroom": {
     slot: "gallery-aug-midroom",
@@ -599,7 +599,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-midroom-640w.avif", webp: "/photos/gallery-aug-midroom-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-midroom-1280w.avif", webp: "/photos/gallery-aug-midroom-1280w.webp" },
     ],
-    bytesTotal: 165559,
+    bytesTotal: 429219,
   },
   "gallery-aug-pose": {
     slot: "gallery-aug-pose",
@@ -617,7 +617,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-pose-640w.avif", webp: "/photos/gallery-aug-pose-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-pose-1280w.avif", webp: "/photos/gallery-aug-pose-1280w.webp" },
     ],
-    bytesTotal: 124445,
+    bytesTotal: 317787,
   },
   "gallery-aug-skyline": {
     slot: "gallery-aug-skyline",
@@ -635,7 +635,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-skyline-640w.avif", webp: "/photos/gallery-aug-skyline-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-skyline-1280w.avif", webp: "/photos/gallery-aug-skyline-1280w.webp" },
     ],
-    bytesTotal: 203953,
+    bytesTotal: 495563,
   },
   "gallery-aug-counter": {
     slot: "gallery-aug-counter",
@@ -653,7 +653,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-counter-640w.avif", webp: "/photos/gallery-aug-counter-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-counter-1280w.avif", webp: "/photos/gallery-aug-counter-1280w.webp" },
     ],
-    bytesTotal: 161323,
+    bytesTotal: 362910,
   },
   "gallery-aug-dusk": {
     slot: "gallery-aug-dusk",
@@ -671,7 +671,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-dusk-640w.avif", webp: "/photos/gallery-aug-dusk-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-dusk-1280w.avif", webp: "/photos/gallery-aug-dusk-1280w.webp" },
     ],
-    bytesTotal: 152485,
+    bytesTotal: 375126,
   },
   "gallery-aug-night": {
     slot: "gallery-aug-night",
@@ -689,7 +689,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-aug-night-640w.avif", webp: "/photos/gallery-aug-night-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-aug-night-1280w.avif", webp: "/photos/gallery-aug-night-1280w.webp" },
     ],
-    bytesTotal: 116290,
+    bytesTotal: 278206,
   },
   "gallery-sep-rows": {
     slot: "gallery-sep-rows",
@@ -707,7 +707,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-sep-rows-640w.avif", webp: "/photos/gallery-sep-rows-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-sep-rows-1280w.avif", webp: "/photos/gallery-sep-rows-1280w.webp" },
     ],
-    bytesTotal: 268994,
+    bytesTotal: 636676,
   },
   "gallery-sep-listening": {
     slot: "gallery-sep-listening",
@@ -725,7 +725,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-sep-listening-640w.avif", webp: "/photos/gallery-sep-listening-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-sep-listening-1280w.avif", webp: "/photos/gallery-sep-listening-1280w.webp" },
     ],
-    bytesTotal: 225213,
+    bytesTotal: 509596,
   },
   "gallery-sep-midroom": {
     slot: "gallery-sep-midroom",
@@ -743,7 +743,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-sep-midroom-640w.avif", webp: "/photos/gallery-sep-midroom-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-sep-midroom-1280w.avif", webp: "/photos/gallery-sep-midroom-1280w.webp" },
     ],
-    bytesTotal: 206578,
+    bytesTotal: 456650,
   },
   "gallery-sep-gesture": {
     slot: "gallery-sep-gesture",
@@ -761,7 +761,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-sep-gesture-640w.avif", webp: "/photos/gallery-sep-gesture-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-sep-gesture-1280w.avif", webp: "/photos/gallery-sep-gesture-1280w.webp" },
     ],
-    bytesTotal: 136979,
+    bytesTotal: 373526,
   },
   "gallery-sep-chat": {
     slot: "gallery-sep-chat",
@@ -779,7 +779,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-sep-chat-640w.avif", webp: "/photos/gallery-sep-chat-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-sep-chat-1280w.avif", webp: "/photos/gallery-sep-chat-1280w.webp" },
     ],
-    bytesTotal: 125812,
+    bytesTotal: 318215,
   },
   "gallery-sep-pose": {
     slot: "gallery-sep-pose",
@@ -797,7 +797,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-sep-pose-640w.avif", webp: "/photos/gallery-sep-pose-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-sep-pose-1280w.avif", webp: "/photos/gallery-sep-pose-1280w.webp" },
     ],
-    bytesTotal: 140775,
+    bytesTotal: 351557,
   },
   "gallery-sep-talk": {
     slot: "gallery-sep-talk",
@@ -815,7 +815,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-sep-talk-640w.avif", webp: "/photos/gallery-sep-talk-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-sep-talk-1280w.avif", webp: "/photos/gallery-sep-talk-1280w.webp" },
     ],
-    bytesTotal: 175997,
+    bytesTotal: 397028,
   },
   "gallery-sep-group": {
     slot: "gallery-sep-group",
@@ -833,7 +833,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-sep-group-640w.avif", webp: "/photos/gallery-sep-group-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-sep-group-1280w.avif", webp: "/photos/gallery-sep-group-1280w.webp" },
     ],
-    bytesTotal: 198878,
+    bytesTotal: 459728,
   },
   "gallery-oct-group": {
     slot: "gallery-oct-group",
@@ -851,7 +851,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-group-640w.avif", webp: "/photos/gallery-oct-group-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-group-1280w.avif", webp: "/photos/gallery-oct-group-1280w.webp" },
     ],
-    bytesTotal: 207870,
+    bytesTotal: 446170,
   },
   "gallery-oct-arrivals": {
     slot: "gallery-oct-arrivals",
@@ -869,7 +869,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-arrivals-640w.avif", webp: "/photos/gallery-oct-arrivals-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-arrivals-1280w.avif", webp: "/photos/gallery-oct-arrivals-1280w.webp" },
     ],
-    bytesTotal: 182697,
+    bytesTotal: 388467,
   },
   "gallery-oct-tables": {
     slot: "gallery-oct-tables",
@@ -887,7 +887,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-tables-640w.avif", webp: "/photos/gallery-oct-tables-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-tables-1280w.avif", webp: "/photos/gallery-oct-tables-1280w.webp" },
     ],
-    bytesTotal: 161174,
+    bytesTotal: 343586,
   },
   "gallery-oct-host": {
     slot: "gallery-oct-host",
@@ -905,7 +905,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-host-640w.avif", webp: "/photos/gallery-oct-host-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-host-1280w.avif", webp: "/photos/gallery-oct-host-1280w.webp" },
     ],
-    bytesTotal: 190983,
+    bytesTotal: 407801,
   },
   "gallery-oct-laptop": {
     slot: "gallery-oct-laptop",
@@ -923,7 +923,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-laptop-640w.avif", webp: "/photos/gallery-oct-laptop-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-laptop-1280w.avif", webp: "/photos/gallery-oct-laptop-1280w.webp" },
     ],
-    bytesTotal: 145468,
+    bytesTotal: 338798,
   },
   "gallery-oct-agenda": {
     slot: "gallery-oct-agenda",
@@ -941,7 +941,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-agenda-640w.avif", webp: "/photos/gallery-oct-agenda-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-agenda-1280w.avif", webp: "/photos/gallery-oct-agenda-1280w.webp" },
     ],
-    bytesTotal: 169168,
+    bytesTotal: 365424,
   },
   "gallery-oct-round": {
     slot: "gallery-oct-round",
@@ -959,7 +959,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-round-640w.avif", webp: "/photos/gallery-oct-round-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-round-1280w.avif", webp: "/photos/gallery-oct-round-1280w.webp" },
     ],
-    bytesTotal: 186191,
+    bytesTotal: 394624,
   },
   "gallery-oct-wifi": {
     slot: "gallery-oct-wifi",
@@ -977,7 +977,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-wifi-640w.avif", webp: "/photos/gallery-oct-wifi-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-wifi-1280w.avif", webp: "/photos/gallery-oct-wifi-1280w.webp" },
     ],
-    bytesTotal: 155610,
+    bytesTotal: 325355,
   },
   "gallery-oct-pair": {
     slot: "gallery-oct-pair",
@@ -995,7 +995,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-pair-640w.avif", webp: "/photos/gallery-oct-pair-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-pair-1280w.avif", webp: "/photos/gallery-oct-pair-1280w.webp" },
     ],
-    bytesTotal: 127334,
+    bytesTotal: 284866,
   },
   "gallery-oct-headphones": {
     slot: "gallery-oct-headphones",
@@ -1013,7 +1013,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-headphones-640w.avif", webp: "/photos/gallery-oct-headphones-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-headphones-1280w.avif", webp: "/photos/gallery-oct-headphones-1280w.webp" },
     ],
-    bytesTotal: 162989,
+    bytesTotal: 373047,
   },
   "gallery-oct-intro": {
     slot: "gallery-oct-intro",
@@ -1031,7 +1031,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-intro-640w.avif", webp: "/photos/gallery-oct-intro-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-intro-1280w.avif", webp: "/photos/gallery-oct-intro-1280w.webp" },
     ],
-    bytesTotal: 132816,
+    bytesTotal: 293188,
   },
   "gallery-oct-room": {
     slot: "gallery-oct-room",
@@ -1049,7 +1049,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-room-640w.avif", webp: "/photos/gallery-oct-room-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-room-1280w.avif", webp: "/photos/gallery-oct-room-1280w.webp" },
     ],
-    bytesTotal: 157092,
+    bytesTotal: 336696,
   },
   "gallery-oct-texas": {
     slot: "gallery-oct-texas",
@@ -1067,7 +1067,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-texas-640w.avif", webp: "/photos/gallery-oct-texas-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-texas-1280w.avif", webp: "/photos/gallery-oct-texas-1280w.webp" },
     ],
-    bytesTotal: 104471,
+    bytesTotal: 256836,
   },
   "gallery-oct-speaker": {
     slot: "gallery-oct-speaker",
@@ -1085,7 +1085,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-speaker-640w.avif", webp: "/photos/gallery-oct-speaker-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-speaker-1280w.avif", webp: "/photos/gallery-oct-speaker-1280w.webp" },
     ],
-    bytesTotal: 181110,
+    bytesTotal: 399873,
   },
   "gallery-oct-smile": {
     slot: "gallery-oct-smile",
@@ -1103,7 +1103,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-smile-640w.avif", webp: "/photos/gallery-oct-smile-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-smile-1280w.avif", webp: "/photos/gallery-oct-smile-1280w.webp" },
     ],
-    bytesTotal: 112653,
+    bytesTotal: 304296,
   },
   "gallery-oct-conversation": {
     slot: "gallery-oct-conversation",
@@ -1121,7 +1121,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-conversation-640w.avif", webp: "/photos/gallery-oct-conversation-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-conversation-1280w.avif", webp: "/photos/gallery-oct-conversation-1280w.webp" },
     ],
-    bytesTotal: 155702,
+    bytesTotal: 350824,
   },
   "gallery-oct-one-on-one": {
     slot: "gallery-oct-one-on-one",
@@ -1139,7 +1139,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-one-on-one-640w.avif", webp: "/photos/gallery-oct-one-on-one-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-one-on-one-1280w.avif", webp: "/photos/gallery-oct-one-on-one-1280w.webp" },
     ],
-    bytesTotal: 153370,
+    bytesTotal: 352412,
   },
   "gallery-oct-stage": {
     slot: "gallery-oct-stage",
@@ -1157,7 +1157,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-oct-stage-640w.avif", webp: "/photos/gallery-oct-stage-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-oct-stage-1280w.avif", webp: "/photos/gallery-oct-stage-1280w.webp" },
     ],
-    bytesTotal: 235821,
+    bytesTotal: 512441,
   },
   "gallery-nov-group": {
     slot: "gallery-nov-group",
@@ -1175,7 +1175,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-group-640w.avif", webp: "/photos/gallery-nov-group-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-group-1280w.avif", webp: "/photos/gallery-nov-group-1280w.webp" },
     ],
-    bytesTotal: 240898,
+    bytesTotal: 531931,
   },
   "gallery-nov-agenda": {
     slot: "gallery-nov-agenda",
@@ -1193,7 +1193,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-agenda-640w.avif", webp: "/photos/gallery-nov-agenda-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-agenda-1280w.avif", webp: "/photos/gallery-nov-agenda-1280w.webp" },
     ],
-    bytesTotal: 148478,
+    bytesTotal: 355502,
   },
   "gallery-nov-intro": {
     slot: "gallery-nov-intro",
@@ -1211,7 +1211,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-intro-640w.avif", webp: "/photos/gallery-nov-intro-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-intro-1280w.avif", webp: "/photos/gallery-nov-intro-1280w.webp" },
     ],
-    bytesTotal: 154171,
+    bytesTotal: 350707,
   },
   "gallery-nov-remarks": {
     slot: "gallery-nov-remarks",
@@ -1229,7 +1229,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-remarks-640w.avif", webp: "/photos/gallery-nov-remarks-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-remarks-1280w.avif", webp: "/photos/gallery-nov-remarks-1280w.webp" },
     ],
-    bytesTotal: 105708,
+    bytesTotal: 239613,
   },
   "gallery-nov-listening": {
     slot: "gallery-nov-listening",
@@ -1247,7 +1247,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-listening-640w.avif", webp: "/photos/gallery-nov-listening-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-listening-1280w.avif", webp: "/photos/gallery-nov-listening-1280w.webp" },
     ],
-    bytesTotal: 130677,
+    bytesTotal: 299512,
   },
   "gallery-nov-texas": {
     slot: "gallery-nov-texas",
@@ -1265,7 +1265,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-texas-640w.avif", webp: "/photos/gallery-nov-texas-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-texas-1280w.avif", webp: "/photos/gallery-nov-texas-1280w.webp" },
     ],
-    bytesTotal: 97083,
+    bytesTotal: 321705,
   },
   "gallery-nov-pab": {
     slot: "gallery-nov-pab",
@@ -1283,7 +1283,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-pab-640w.avif", webp: "/photos/gallery-nov-pab-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-pab-1280w.avif", webp: "/photos/gallery-nov-pab-1280w.webp" },
     ],
-    bytesTotal: 92433,
+    bytesTotal: 226647,
   },
   "gallery-nov-round": {
     slot: "gallery-nov-round",
@@ -1301,7 +1301,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-round-640w.avif", webp: "/photos/gallery-nov-round-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-round-1280w.avif", webp: "/photos/gallery-nov-round-1280w.webp" },
     ],
-    bytesTotal: 133198,
+    bytesTotal: 334575,
   },
   "gallery-nov-conversation": {
     slot: "gallery-nov-conversation",
@@ -1319,7 +1319,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-conversation-640w.avif", webp: "/photos/gallery-nov-conversation-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-conversation-1280w.avif", webp: "/photos/gallery-nov-conversation-1280w.webp" },
     ],
-    bytesTotal: 170780,
+    bytesTotal: 394898,
   },
   "gallery-nov-laptop": {
     slot: "gallery-nov-laptop",
@@ -1337,7 +1337,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-laptop-640w.avif", webp: "/photos/gallery-nov-laptop-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-laptop-1280w.avif", webp: "/photos/gallery-nov-laptop-1280w.webp" },
     ],
-    bytesTotal: 115701,
+    bytesTotal: 271731,
   },
   "gallery-nov-chat": {
     slot: "gallery-nov-chat",
@@ -1355,7 +1355,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-chat-640w.avif", webp: "/photos/gallery-nov-chat-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-chat-1280w.avif", webp: "/photos/gallery-nov-chat-1280w.webp" },
     ],
-    bytesTotal: 135642,
+    bytesTotal: 311867,
   },
   "gallery-nov-talk": {
     slot: "gallery-nov-talk",
@@ -1373,7 +1373,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-talk-640w.avif", webp: "/photos/gallery-nov-talk-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-talk-1280w.avif", webp: "/photos/gallery-nov-talk-1280w.webp" },
     ],
-    bytesTotal: 150048,
+    bytesTotal: 348392,
   },
   "gallery-nov-one-on-one": {
     slot: "gallery-nov-one-on-one",
@@ -1391,7 +1391,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-one-on-one-640w.avif", webp: "/photos/gallery-nov-one-on-one-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-one-on-one-1280w.avif", webp: "/photos/gallery-nov-one-on-one-1280w.webp" },
     ],
-    bytesTotal: 90020,
+    bytesTotal: 205676,
   },
   "gallery-nov-pair": {
     slot: "gallery-nov-pair",
@@ -1409,7 +1409,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-pair-640w.avif", webp: "/photos/gallery-nov-pair-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-pair-1280w.avif", webp: "/photos/gallery-nov-pair-1280w.webp" },
     ],
-    bytesTotal: 179822,
+    bytesTotal: 394825,
   },
   "gallery-nov-standing": {
     slot: "gallery-nov-standing",
@@ -1427,7 +1427,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-standing-640w.avif", webp: "/photos/gallery-nov-standing-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-standing-1280w.avif", webp: "/photos/gallery-nov-standing-1280w.webp" },
     ],
-    bytesTotal: 105778,
+    bytesTotal: 244228,
   },
   "gallery-nov-tables": {
     slot: "gallery-nov-tables",
@@ -1445,7 +1445,7 @@ export const photos: Record<PhotoSlot, Photo> = {
       { width: 640, height: 360, avif: "/photos/gallery-nov-tables-640w.avif", webp: "/photos/gallery-nov-tables-640w.webp" },
       { width: 1280, height: 720, avif: "/photos/gallery-nov-tables-1280w.avif", webp: "/photos/gallery-nov-tables-1280w.webp" },
     ],
-    bytesTotal: 138561,
+    bytesTotal: 317473,
   },
 }
 
@@ -2502,4 +2502,4 @@ export const galleryFrames: GalleryFrame[] = [
 ]
 
 /** Every avif tile summed, measured at build. A full scroll costs this much. */
-export const galleryTileBytesAvif = 1060581
+export const galleryTileBytesAvif = 2600821
