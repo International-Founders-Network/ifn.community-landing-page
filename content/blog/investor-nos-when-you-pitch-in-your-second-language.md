@@ -27,7 +27,7 @@ Some version of this comes up most months. This post is peer orientation on a ru
 
 ## Why a no lands differently in a second language
 
-Many founders in the room think in one language and pitch in another. In a relaxed conversation the switch barely shows. A pitch is different. The investor interrupts, looks at a phone, or asks about the market from an angle you did not prepare for. Part of your attention goes to the answer and part goes to finding the words for it. That split costs energy that a native speaker gets to spend on the business.
+Many founders in the room think in one language and pitch in another. In a relaxed conversation the switch barely shows. A pitch is different. The investor interrupts, looks at a phone, or asks about the market from an angle you did not prepare for. Part of your attention goes to the answer and part goes to finding the words for it. That split can cost energy that a native speaker gets to spend on the business.
 
 Then the no arrives, and with it a question native speakers rarely have to ask. Was it the business, the market, or the way I sounded while explaining them?
 
@@ -35,11 +35,11 @@ Founders describe the replay that follows. A phrase that felt fine in the meetin
 
 ## What most nos are about
 
-When peers who have raised compare notes, the reasons they eventually learned usually had little to do with language.
+When peers who have raised compare notes, the reasons they eventually learned often had little to do with language.
 
 Fit comes up a lot. The fund does not invest in your sector, or does not back companies from your market. Stage is another: too early for one investor, too late for another. Timing matters too. A fund may be near the end of its cycle, or a partner may have just made a similar bet. Check size and fund focus rule out plenty of good companies before anyone has listened closely to the pitch.
 
-Most investors do not say any of this. A short note with no reason is common, and silence is more common still. Founders who expected a detailed reply, because that is how it worked at home, often take the silence as a verdict on them personally. People in the room tend to treat it as the default.
+Many investors do not say any of this. A short note with no reason is common, and founders also describe hearing nothing at all. Founders who expected a detailed reply, because that is how it worked at home, often take the silence as a verdict on them personally. People in the room tend to treat it as the default.
 
 Language can still play a part. It is rarely the whole story, though, and if you read every no as a judgment on your English, you may spend weeks fixing the wrong thing. The wider problem of being treated as a risk because of how you sound or where you studied has its own [post on accents and foreign degrees](/blog/when-your-accent-or-foreign-degree-gets-you-treated-as-a-risk). This one stays on the pitch.
 
@@ -47,7 +47,7 @@ Language can still play a part. It is rarely the whole story, though, and if you
 
 When founders look closely at their own pitches, they tend to find the same few patterns. None of them is a flaw in the founder. They come from thinking in one structure and speaking in another.
 
-**Long setup before the point.** In many places a good answer builds context first and lands the conclusion at the end. US investors often want the conclusion first, with context only if they ask for it. A founder who starts with background can lose the listener before reaching the part that matters.
+**Long setup before the point.** In many places a good answer builds context first and lands the conclusion at the end. Founders often say US investors want the conclusion first, with context only if they ask for it. A founder who starts with background can lose the listener before reaching the part that matters.
 
 **Translated idioms.** An expression that is vivid at home can come across here as puzzling, or just odd. The investor spends a moment decoding it and misses the sentence that follows.
 
@@ -55,7 +55,7 @@ When founders look closely at their own pitches, they tend to find the same few 
 
 **Answering a different question.** Under pressure it is easy to catch a familiar keyword and give the prepared answer instead of answering what was actually asked. The investor hears a fluent reply to the wrong question.
 
-Peers who worked on these patterns did it through practice. Nobody at the table suggests becoming someone else in order to pitch.
+Peers who worked on these patterns did it through practice. Few people at the table suggest becoming someone else in order to pitch.
 
 ## What peers say helped
 

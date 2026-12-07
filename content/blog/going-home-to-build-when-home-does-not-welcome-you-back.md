@@ -39,7 +39,7 @@ This is the part people find hardest to explain to anyone who has not lived it.
 
 Habits picked up in the US can read differently at home. A tight pitch with a direct ask, a polished deck, quick follow-up emails, first names with people you just met: in Austin these signal that you are prepared. At home, founders say, the same habits have come across as arrogance, or as a sign that you do not understand how things work there. A story the room hears in different versions is a founder who moved fast in early meetings and learned later that the speed felt like disrespect for the relationship.
 
-Trust is often built on different terms. Founders describe home markets where who introduced you counts for more than what is in the deck, and deals move at the pace of the relationship. Founders who went back describe relearning things they once knew without thinking about them: how long to wait before talking business, who needs to be in the room, when a yes actually means yes. Some say the strangest moment was realizing they had become the foreigner who needed things explained.
+Trust is often built on different terms. In some home markets, founders say who introduced you can count for more than what is in the deck, and deals can move at the pace of the relationship. Founders who went back describe relearning things they once knew without thinking about them: how long to wait before talking business, who needs to be in the room, when a yes actually means yes. Some say the strangest moment was realizing they had become the foreigner who needed things explained.
 
 Ideas carry baggage too. A product shaped by time in the US can be dismissed as a foreign idea that will not fit, even when the founder chose it because it suits home. Peers suggest leading with the local problem and local customers, and mentioning where you learned it later, if at all.
 
@@ -63,7 +63,7 @@ For some, hearing that others feel the same way is enough to make it lighter. Fe
 
 Nobody in the room has a formula, but a few habits come up often enough to share:
 
-- **Going back as a learner.** Founders who treated home as a new market, asked questions, and let locals explain things tended to get further than those who arrived with answers.
+- **Going back as a learner.** Founders who treated home as a new market, asked questions, and let locals explain things said it went better than arriving with answers.
 - **Finding other returnees.** Many cities have people who came back from abroad, and they understand the double outsider feeling without needing it explained.
 - **Keeping one foot in the Austin peer group.** Peers who went home say it helped to stay in touch with people here who know the whole story, including the parts family has not heard.
 - **Deciding in advance what "it worked" means.** It might be paying customers, a local team, being near aging parents, or simply giving it a fair try. Writing your own definition down before you go makes it harder for other people's definitions to take over.
