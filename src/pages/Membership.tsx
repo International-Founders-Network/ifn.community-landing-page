@@ -96,7 +96,7 @@ function MembershipNextStep({ check }: { check: MembershipCheck }) {
         case 'invite':
             return (
                 <div className="mt-6">
-                    <ButtonLink href={check.url} variant="primary" size="lg" className="shadow-lg">
+                    <ButtonLink href={check.url} variant="primary" size="lg">
                         Join the private member channel
                     </ButtonLink>
                 </div>

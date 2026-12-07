@@ -71,7 +71,11 @@ preload(heroBandPreloadHref, {
  *  fact. It is the light rung of the weight ladder instead. */
 const WORDS = ['International', 'Global', 'Immigrant'] as const;
 
-const WORD_INTERVAL_MS = 3000;
+/** One pass through the three words, then the headline settles on WORDS[0].
+ *  Since 2026-12-07 the rotation stops: an endless rotation is auto-updating
+ *  content with no pause control, which WCAG 2.2.2 allows only if it ends within
+ *  five seconds. Three steps at 1600ms is 4.8s, ending back on "International". */
+const WORD_INTERVAL_MS = 1600;
 
 export function Hero({ onJoinClick }: HeroProps) {
     const prefersReducedMotion = useReducedMotion();
@@ -85,8 +89,11 @@ export function Hero({ onJoinClick }: HeroProps) {
     useEffect(() => {
         if (prefersReducedMotion) return;
 
+        let steps = 0;
         const timer = setInterval(() => {
+            steps += 1;
             setIndex((prev) => (prev + 1) % WORDS.length);
+            if (steps >= WORDS.length) clearInterval(timer);
         }, WORD_INTERVAL_MS);
 
         return () => clearInterval(timer);

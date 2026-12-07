@@ -183,7 +183,7 @@ export function Contact() {
                                         <h3 className="font-semibold text-ink">Email</h3>
                                         <a
                                             href="mailto:hello@ifn.community"
-                                            className="text-muted underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-ink transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper rounded-sm"
+                                            className="inline-flex min-h-11 items-center text-muted underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-ink transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper rounded-sm"
                                         >
                                             hello@ifn.community
                                         </a>
@@ -225,7 +225,7 @@ export function Contact() {
                                             href={LUMA_CALENDAR_URL}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="mt-2 inline-flex items-center gap-1 font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper rounded-sm"
+                                            className="mt-2 inline-flex min-h-11 items-center gap-1 font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper rounded-sm"
                                         >
                                             See upcoming dates on Luma
                                             <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -419,7 +419,7 @@ export function Contact() {
                                     fullWidth
                                     disabled={isSubmitting}
                                     aria-busy={isSubmitting}
-                                    className="gap-2 shadow-lg"
+                                    className="gap-2"
                                 >
                                     {isSubmitting ? 'Saving…' : 'Save a message'}
                                     <Send className="w-4 h-4" aria-hidden="true" />

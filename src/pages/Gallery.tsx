@@ -815,7 +815,7 @@ export function Gallery() {
                 )}
 
                 <div className="mt-16 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
-                    <ButtonLink href={LUMA_CALENDAR_URL} size="lg" className="shadow-lg">
+                    <ButtonLink href={LUMA_CALENDAR_URL} size="lg">
                         Register on Luma
                     </ButtonLink>
                     <ButtonLink to="/membership" variant="outline" size="lg">

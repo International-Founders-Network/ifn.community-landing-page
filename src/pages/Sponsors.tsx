@@ -178,7 +178,7 @@ export function Sponsors() {
                         to="/contact?intent=sponsor"
                         variant="primary"
                         size="lg"
-                        className="mt-8 shadow-lg"
+                        className="mt-8"
                     >
                         Request sponsorship
                     </ButtonLink>

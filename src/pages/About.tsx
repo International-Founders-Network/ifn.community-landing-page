@@ -141,7 +141,7 @@ export function About() {
                             href={LUMA_CALENDAR_URL}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center mt-8 text-base font-bold text-ink underline underline-offset-4 decoration-rule hover:decoration-ink transition-colors rounded-sm focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper"
+                            className="inline-flex min-h-11 items-center mt-8 text-base font-bold text-ink underline underline-offset-4 decoration-rule hover:decoration-ink transition-colors rounded-sm focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper"
                         >
                             See the next meetup on Luma
                             <span aria-hidden="true" className="ml-1">&rarr;</span>
