@@ -73,7 +73,7 @@ Once the answer is clear, the room's conversation moves to what happens next. Pe
 
 ## Time and readiness
 
-What peers say again and again is that every option gets easier with years of room than with months. With time, a manager can grow into the role, a buyer can be found without rushing, and a wind-down can be gentle. Without it, the family ends up choosing under pressure.
+Peers often say that having years to plan leaves more room for every option than having months does. With time, a manager can grow into the role, a buyer can be found without rushing, and a wind-down can be gentle. Without it, the family ends up choosing under pressure.
 
 For a plain official place to start reading, the SBA page on [managing your business](https://www.sba.gov/counseling/manage-your-business) includes a section on closing or selling a business. The SBA's [local assistance](https://www.sba.gov/local-assistance) page lists mentoring and counseling resource partners, including SCORE, Small Business Development Centers, Women's Business Centers, and Veterans Business Outreach Centers. Talking to one of them can be a low-pressure first step before you bring in other professionals.
 
