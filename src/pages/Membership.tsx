@@ -19,7 +19,7 @@ const PLAN_SLUG = 'founding-member';
 const GUEST_INCLUSIONS = [
     'Free monthly meetups in Austin (confirm dates on Luma)',
     'Open workshops when a session is open to guests',
-    'Public site resources you can browse anytime',
+    'The public site and the blog',
 ] as const;
 
 const MEMBER_INCLUSIONS = [
@@ -96,15 +96,15 @@ function MembershipNextStep({ check }: { check: MembershipCheck }) {
             return (
                 <div className="mt-6">
                     <ButtonLink href={check.url} variant="primary" size="lg" className="shadow-lg">
-                        Join the Members Slack
+                        Join the private member channel
                     </ButtonLink>
                 </div>
             );
         case 'invite-pending':
             return (
                 <p className="mt-4 leading-relaxed text-muted">
-                    Your Slack invite is on its way. Email <HelloLink /> and we&apos;ll invite you
-                    within 1 business day.
+                    Your private member channel invite is on its way. If it does not arrive, email{' '}
+                    <HelloLink />.
                 </p>
             );
         case 'unverified':
@@ -292,13 +292,15 @@ export function Membership() {
 
                             {/* Member (default / emphasized) */}
                             <div className="flex h-full flex-col rounded-2xl border border-ink bg-paper p-8 shadow-lg ring-1 ring-ink">
-                                <p className={EYEBROW_ROW}>Popular</p>
+                                <p className={EYEBROW_ROW} aria-hidden="true">
+                                    &nbsp;
+                                </p>
                                 <h2 className={TITLE_ROW}>Member</h2>
                                 <p className={PRICE_ROW}>{MEMBERSHIP_PRICE_STANDARD}/year</p>
                                 <p className={PRICE_DETAIL_ROW}>Plus applicable sales tax</p>
                                 <hr className={CARD_RULE} />
                                 <p className={BLURB_ROW}>
-                                    Year-round IFN. Channel, call, and member resources.
+                                    For the weeks between meetups.
                                 </p>
                                 <InclusionList items={MEMBER_INCLUSIONS} />
                                 <div className="mt-auto pt-8">
@@ -326,7 +328,7 @@ export function Membership() {
                                 <hr className={CARD_RULE} />
                                 <p className={BLURB_ROW}>
                                     Priority workshop seats, capped warm intros, one co-host
-                                    slot per year. Seats limited.
+                                    slot per year.
                                 </p>
                                 <InclusionList items={FIR_INCLUSIONS} />
                                 <div className="mt-auto pt-8">

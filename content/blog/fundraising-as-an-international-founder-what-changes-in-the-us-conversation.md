@@ -1,6 +1,6 @@
 ---
 title: "Fundraising as an international founder: what changes in the US conversation"
-description: "Status, team location, and market narrative show up in US diligence. Peer prep from the IFN Austin room, not a pitch template."
+description: "Status, team location and market story come up in U.S. diligence. How peers at IFN Austin prepare."
 date: 2026-10-08
 updated: null
 draft: true

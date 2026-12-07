@@ -325,9 +325,8 @@ export function ResourcesPreview() {
                         Written guides for the parts nobody explains to you
                     </h2>
                     <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-muted">
-                        Guides, templates and checklists on visas, banking, incorporating, hiring
-                        and raising here, sorted by the kind of founder you are and the stage you
-                        have reached, in the order the questions actually come up.
+                        Guides, templates and checklists on visas, banking, company setup, hiring
+                        and raising money. Sorted by founder type and stage.
                     </p>
                     {/* THE MARK MOVED WITH THE WORDING, WHICH IS A REWORDING OF
                         THE MARKED CLAIM AND NOT A RELICENSING OF THE MARK ONTO A
@@ -343,8 +342,8 @@ export function ResourcesPreview() {
                         `Mark` component with it, which is what ValueProps had to
                         do in this same edit. */}
                     <p className="mt-5 max-w-[62ch] text-lg font-semibold leading-relaxed text-ink">
-                        The library is <Mark>being built now</Mark> from questions founders bring
-                        to IFN. The first guides are being prepared for publication.
+                        The library is <Mark>being written now</Mark>. Finished guides are for
+                        members.
                     </p>
                 </motion.div>
 
@@ -572,7 +571,7 @@ export function ResourcesPreview() {
                         <ArrowRight size={18} strokeWidth={1.5} aria-hidden="true" />
                     </ButtonLink>
                     <p className="text-sm text-muted">
-                        Something missing that you needed?{' '}
+                        Missing something you need?{' '}
                         <a
                             href="mailto:hello@ifn.community"
                             className={cn(

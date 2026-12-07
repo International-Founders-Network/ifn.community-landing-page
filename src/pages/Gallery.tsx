@@ -705,7 +705,7 @@ export function Gallery() {
                         The room
                     </h1>
                     <p className="mt-6 text-lg leading-relaxed text-muted">
-                        Frames from IFN meetups in Austin. A selection. Not every night had a camera.
+                        Photos from IFN meetups in Austin.
                     </p>
                 </header>
 
@@ -766,7 +766,7 @@ export function Gallery() {
                                                     room. This is sr-only, so it
                                                     is not a visible caption. */}
                                                 <span className="sr-only">
-                                                    Enlarge this photograph.{' '}
+                                                    {`Enlarge photo ${order + 1} of ${rendered.length}.`}{' '}
                                                 </span>
 
                                                 {/* NO RESTING BORDER. Hover
@@ -814,7 +814,7 @@ export function Gallery() {
 
                 <div className="mt-16 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
                     <ButtonLink href={LUMA_CALENDAR_URL} size="lg" className="shadow-lg">
-                        Come see it in person · Register on Luma
+                        Register on Luma
                     </ButtonLink>
                     <ButtonLink to="/membership" variant="outline" size="lg">
                         Become a member

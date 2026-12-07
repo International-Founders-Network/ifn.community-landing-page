@@ -106,20 +106,20 @@ import { Container } from './Container';
  */
 const PROOF = [
     {
-        title: 'Every month, in person',
-        detail: 'Monthly meetups in Austin since January 2026.',
-    },
-    {
-        title: 'Hosted by our venue partner',
-        detail: 'The address is on every event listing.',
-    },
-    {
-        title: 'Structured one-to-one networking',
-        detail: 'You are paired for short conversations, one person at a time.',
-    },
-    {
         title: 'Free to attend',
-        detail: 'Register on Luma or Meetup. Membership is a separate, optional layer.',
+        detail: 'Register on Luma or Meetup.',
+    },
+    {
+        title: 'No equity, no application',
+        detail: 'Anyone building here can come.',
+    },
+    {
+        title: 'Membership is optional',
+        detail: 'Billed yearly. Cancel anytime.',
+    },
+    {
+        title: '500+ people in the IFN community',
+        detail: 'Meeting monthly in Austin since January 2026.',
     },
 ];
 
@@ -154,11 +154,8 @@ const REVEAL = {
 };
 
 /**
- * The four commitments stagger at 60ms. The pricing note is deliberately NOT
- * part of that stagger and carries a flat 0.24s delay instead, which is where
- * the fourth commitment starts: nesting it under a second `staggerChildren`
- * would have compounded the two and landed the footnote before the third and
- * fourth items, reading as a list that arrives out of order.
+ * The four commitments stagger at 60ms. The pricing note that used to follow
+ * them was cut on 2026-12-07 per copy pack v2 block 1.31.
  */
 const REGISTER = {
     rest: {},
@@ -167,15 +164,6 @@ const REGISTER = {
 
 /** Pass through, so the block below propagates the variant label to its children. */
 const GROUP = { rest: {}, in: {} };
-
-const REVEAL_LAST = {
-    rest: { opacity: 0, y: 16 },
-    in: {
-        opacity: 1,
-        y: 0,
-        transition: { duration: 0.5, delay: 0.24, ease: [0.16, 1, 0.3, 1] as const },
-    },
-};
 
 interface FinalCTAProps {
     onJoinClick?: () => void;
@@ -221,7 +209,7 @@ export function FinalCTA(_props?: FinalCTAProps) {
                         Bolding the trailing "here." instead would have put the
                         weight back on the place the sentence just demoted. */}
                     <h2 className="text-[clamp(2.25rem,4.6vw,4rem)] font-medium leading-[1.02] tracking-[-0.025em] lg:max-w-[62%]">
-                        Next step: register for the{' '}
+                        Come to the next{' '}
                         <span className="font-extrabold">Austin meetup</span>
                     </h2>
 
@@ -231,8 +219,7 @@ export function FinalCTA(_props?: FinalCTAProps) {
                         column instead of a statement standing over a measure.
                         52ch is about 551px, which stages them. */}
                     <p className="mt-8 max-w-[52ch] text-lg leading-[1.55] md:text-xl">
-                        Free to attend. Membership is optional and separate: private member channel,
-                        monthly members-only call, first access to guides when they publish.
+                        Free to attend. Membership is optional.
                     </p>
 
                     {/* ONE action. "Join the community" is the settled label for
@@ -319,40 +306,9 @@ export function FinalCTA(_props?: FinalCTAProps) {
                         ))}
                     </motion.ul>
 
-                    {/* ONE PRICE IS PUBLIC, AND IT IS NOT PRINTED HERE.
-                        `MEMBERSHIP_PRICE_STANDARD` is shown only on
-                        `/membership`. The home page, this section included,
-                        carries no figure at all: the fourth commitment above and
-                        this note both describe membership without a price, and
-                        the "Become a member" button sends the reader to the page
-                        that states it.
-
-                        `MEMBERSHIP_PRICE_ATTENDEE` USED TO CLOSE THIS SENTENCE
-                        AND MUST NOT COME BACK. On 2026-08-10 the founder ruled
-                        that the second rate is not public: it goes by email to a
-                        selected list and appears on no public surface. The
-                        import was dropped with the clause. Do not replace it
-                        with a teaser either. "Discounts available", "ask about
-                        member rates" or "special pricing for regulars" would
-                        advertise the existence of a price the founder is
-                        choosing not to publish, which is the same disclosure
-                        wearing a different coat. The sentence says nothing about
-                        a second price because there is nothing to say here.
-
-                        Prices are imported, never typed. `/membership` now runs a
-                        real Stripe subscription checkout, and `STRIPE_PAYMENT_LINK`
-                        was deleted along with it — it named a different product
-                        ("IFN Pro", $79/mo), so anyone who wired it would have
-                        charged the wrong amount on the wrong period. This section
-                        still links to `/membership` rather than to checkout: the
-                        decision to pay belongs on the page that states the price. */}
-                    <motion.p
-                        variants={REVEAL_LAST}
-                        className="mt-14 max-w-[62ch] text-[0.9375rem] leading-[1.55]"
-                    >
-                        Membership is the paid layer and it is optional: the private member
-                        channel, monthly members-only call, and first access to guides when they are published.
-                    </motion.p>
+                    {/* No price on Home. The membership price is shown only
+                        on `/membership`. The pricing note that stood here was
+                        cut on 2026-12-07 per copy pack v2 block 1.31. */}
                 </motion.div>
             </Container>
 

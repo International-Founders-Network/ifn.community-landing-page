@@ -33,12 +33,11 @@ export function Blog() {
                             Notes from the <Emphasis>Austin</Emphasis> room
                         </h1>
                         <p className="mt-6 text-xl leading-relaxed text-muted">
-                            Peer writing for international and immigrant founders building in
-                            Austin. The questions that come up at every meetup, written down so
-                            you can read them before you walk into the room.
+                            Peer notes for international and immigrant founders in Austin. The
+                            questions that come up at meetups, written down.
                         </p>
                         <p className="mt-4 text-lg leading-relaxed text-muted">
-                            Not legal advice. Not the paid Resources library. Free to read.
+                            Free to read. Not legal advice.
                         </p>
                         <div className="mt-8 flex flex-wrap gap-4">
                             <ButtonLink
@@ -47,7 +46,7 @@ export function Blog() {
                                 variant="primary"
                                 size="lg"
                             >
-                                Come to the next meetup
+                                Register on Luma
                             </ButtonLink>
                             <ButtonLink to="/membership" variant="outline" size="lg">
                                 Become a member

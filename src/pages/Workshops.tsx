@@ -26,7 +26,7 @@ export function Workshops() {
                             Workshops
                         </h1>
                         <p className="mt-6 text-xl leading-relaxed text-muted">
-                            One problem per session, for international founders in Austin.
+                            One problem per session, for international founders in Austin and online.
                         </p>
                     </div>
                 </Container>
@@ -118,7 +118,7 @@ export function Workshops() {
                 <div className="rounded-2xl border border-rule bg-paper p-8 md:flex md:items-center md:justify-between md:gap-8">
                     <div className="max-w-xl">
                         <h2 className="text-xl font-bold text-ink">
-                            Members get better workshop access
+                            Member pricing, when a workshop offers it
                         </h2>
                         <p className="mt-3 leading-relaxed text-muted">
                             When a session has a member price, it is listed on its Luma page.

@@ -359,7 +359,7 @@ export function GalleryPreview() {
                         the number of meetups there have been. The safe number of
                         numbers here is none. */}
                     <p className="mt-5 max-w-[62ch] text-[1.0625rem] leading-[1.6] text-muted">
-                        Photographs from the meetups in Austin. The rest are on the gallery page.
+                        Photos from IFN meetups in Austin. More on the gallery page.
                     </p>
                 </div>
 
