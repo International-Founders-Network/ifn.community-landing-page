@@ -80,6 +80,16 @@ async function validateSlot(slot, manifest, sourceRoot) {
     return { problems, meta: null }
   }
 
+  // Every source must carry its ICC profile. The phone originals are tagged
+  // "DCI-P3 D65 Gamut with sRGB Transfer", and sharp converts them to sRGB
+  // through that profile. A source whose profile was stripped (the Vol. 11
+  // portrait lost its tag when it was rotated, fixed 2026-12-06) is read as if
+  // it were already sRGB: its P3 numbers ship unconverted and every colour in
+  // it comes out duller than the original. Refuse rather than guess.
+  if (!meta.hasProfile) {
+    problems.push(`${where}: source ${slot.source} has no embedded ICC profile. Re-tag it with its camera profile.`)
+  }
+
   // EXIF orientation other than 1 would make every crop box below mean something
   // different from what it says. Refuse rather than silently auto rotate.
   if (meta.orientation !== undefined && meta.orientation !== 1) {
@@ -190,32 +200,40 @@ async function validateSlot(slot, manifest, sourceRoot) {
 // ---------------------------------------------------------------- encoding
 
 /**
- * The grade, baked in at build so it costs nothing at runtime.
+ * The grade, OPT IN ONLY since 2026-12-06. Every shipping slot uses the
+ * "original" grade, which is the identity, and an identity grade adds no
+ * operation to the pipeline at all: the derivative is the source's own colour,
+ * converted to sRGB through its embedded profile and nothing else.
  *
+ * Until that date every slot was desaturated to 0.55 and given a levels move
+ * (black lifted 4 percent, white pulled to 92 percent). The founder's
+ * instruction was to stop over-processing colour and bring the originals back,
+ * and the measurement agreed: the grade, not the encoder, was most of the
+ * difference between the site and the albums. See the manifest's grades.$note.
+ *
+ * The mechanism is kept for the rare frame that genuinely needs a correction.
  * linear(a, b) computes out = a * in + b per channel. Mapping the full input
  * range onto [blackPoint, whitePoint] gives a = white - black and b = black*255,
- * and the per channel white balance multiplier rides on a. At the manifest's
- * 0.04 and 0.92 that is out = 0.88 * in + 10.2, so 0 lands on 10.2 and 255 on
- * 234.6: black lifted 4 percent, white pulled to 92 percent.
- *
- * White balance and the levels move are folded into that ONE call on purpose.
- * The obvious spelling, .linear(wb, 0) followed by .linear(span, black*255), is
- * a trap: sharp stores linear as a single pair of options, so the second call
- * overwrites the first and the white balance vanishes with no warning. Measured
- * on the February reserve frame, the two call form is byte identical to applying
- * no white balance at all. Folding is also the more accurate of the two, because
- * it clamps once instead of twice.
- *
- * Folded, the correction is multiplicative (von Kries), so it acts across the
- * whole range and not only in the highlights: at input 30 the February grade
- * lands on 37.23 red, 36.60 green, 34.33 blue, which is the blue cast coming out
- * of the shadows. Only an input of exactly 0 stays neutral, which is correct.
+ * and the per channel white balance multiplier rides on a. White balance and
+ * levels are folded into ONE call on purpose: sharp stores linear as a single
+ * pair of options, so a second .linear() silently overwrites the first.
  */
+function isIdentityGrade(grade) {
+  return (
+    grade.saturation === 1 &&
+    grade.blackPoint === 0 &&
+    grade.whitePoint === 1 &&
+    grade.whiteBalance.every((multiplier) => multiplier === 1)
+  )
+}
+
 function applyGrade(pipeline, grade) {
+  if (isIdentityGrade(grade)) return pipeline
   const span = grade.whitePoint - grade.blackPoint
   const a = grade.whiteBalance.map((multiplier) => multiplier * span)
   const b = [0, 1, 2].map(() => grade.blackPoint * 255)
-  return pipeline.modulate({ saturation: grade.saturation }).linear(a, b)
+  const graded = grade.saturation === 1 ? pipeline : pipeline.modulate({ saturation: grade.saturation })
+  return graded.linear(a, b)
 }
 
 function encoder(pipeline, format, encode) {
@@ -245,10 +263,20 @@ async function buildSlot(slot, manifest, { sourceRoot, outDir }) {
 
       // extract at source resolution, then resize. Cropping after the downscale
       // would throw away resolution the crop box was chosen against.
+      //
+      // Colour: sharp reads the source's embedded profile (Display P3 on every
+      // phone original) and converts to sRGB through it. withIccProfile('srgb')
+      // then EMBEDS an sRGB profile, so the derivative says what its numbers
+      // mean instead of leaving every browser to assume. The P3 profile is a
+      // matrix/TRC profile with no perceptual table, so relative colorimetric
+      // and perceptual intent give identical pixels; measured 2026-12-06 against
+      // LittleCMS, mean difference 0.00 on a hero crop.
       const pipeline = applyGrade(
         sharp(sourcePath, { failOn: 'error' }).extract(slot.crop),
         grade,
-      ).resize(out.width, out.height, { fit: 'fill', kernel: 'lanczos3' })
+      )
+        .resize(out.width, out.height, { fit: 'fill', kernel: 'lanczos3' })
+        .withIccProfile('srgb')
 
       await encoder(pipeline, format, manifest.encode).toFile(target)
 
@@ -260,10 +288,15 @@ async function buildSlot(slot, manifest, { sourceRoot, outDir }) {
   // Consent to appear in marketing material is not consent to publish GPS
   // coordinates. sharp strips metadata unless asked otherwise; verify rather
   // than trust, because the failure is silent and irreversible once deployed.
+  // The ICC profile is the one block that must be present: it carries no
+  // personal data, and without it the colour is a guess.
   for (const record of files) {
     const meta = await sharp(path.join(outDir, record.file)).metadata()
     if (meta.exif || meta.xmp || meta.iptc) {
       fail(`${record.file} still carries embedded metadata (exif/xmp/iptc). Refusing to ship it.`)
+    }
+    if (!meta.hasProfile) {
+      fail(`${record.file} carries no ICC profile. Every derivative embeds sRGB.`)
     }
   }
 
