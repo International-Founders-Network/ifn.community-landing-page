@@ -12,10 +12,16 @@ name: Rebuild site (after Luma sync, and daily)
 # It deploys nothing itself. It only POSTs to a Netlify build hook. The hook URL
 # is a secret and is never printed.
 #
-# VENKAT SETUP STEP: create a build hook in Netlify (Site configuration > Build &
-# deploy > Build hooks, branch main) and store its URL as the repository secret
-# NETLIFY_BUILD_HOOK_URL (Settings > Secrets and variables > Actions). Until the
-# secret exists this workflow succeeds and skips with a notice.
+# VENKAT SETUP STEP (full steps: build-hook-setup.md in the Phase 2 notes):
+#   1. Netlify, site incandescent-dusk-aa82c2: Site configuration > Build & deploy >
+#      Continuous deployment > Build hooks > Add build hook. Name it
+#      "github-daily-rebuild", branch main, Save, copy the URL.
+#   2. GitHub, International-Founders-Network/ifn.community-landing-page: Settings >
+#      Secrets and variables > Actions > New repository secret, name
+#      NETLIFY_BUILD_HOOK_URL, value the hook URL.
+#   3. Actions > "Rebuild site (after Luma sync, and daily)" > Run workflow.
+# Until the secret exists this workflow succeeds and skips with a ::notice::.
+# netlify/tests/rebuild-workflow.test.ts runs the step below both ways.
 
 on:
   workflow_run:
