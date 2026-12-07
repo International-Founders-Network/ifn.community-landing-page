@@ -206,6 +206,28 @@ async function injectFaqSchema(page) {
 }
 
 /**
+ * Refuse to bake a past meetup or workshop into an "upcoming" listing.
+ *
+ * Added 2026-12-07 after the Dec 3 workshop was still listed under "Upcoming
+ * workshops" in the static /workshops HTML on Dec 6. The filter itself was
+ * right (upcomingWorkshops() compares absolute instants); the static file was
+ * simply older than the event, because the Luma sync commits are [skip ci] and
+ * nothing rebuilt. .github/workflows/rebuild-after-sync.yml now rebuilds after a
+ * sync and daily. This check makes sure a build can never ship the opposite:
+ * every card EventCard marks upcoming must end after the moment of the build.
+ */
+async function assertNoPastListings(page, route, buildTime) {
+    const stale = await page.evaluate((now) => {
+        return [...document.querySelectorAll('[data-listing-state="upcoming"]')]
+            .map((node) => node.getAttribute('data-listing-ends-at'))
+            .filter((iso) => iso && Date.parse(iso) < now)
+    }, buildTime)
+    if (stale.length > 0) {
+        throw new Error(`${route} lists ${stale.length} item(s) as upcoming that already ended: ${stale.join(', ')}`)
+    }
+}
+
+/**
  * Refuse to bake /events without its Event markup (IFN-116).
  *
  * The Event nodes come from src/data/structuredData.ts via <Head>, built from
@@ -282,6 +304,7 @@ async function main() {
     })
 
     let failures = 0
+    const BUILD_TIME = Date.now()
 
     try {
         for (const route of routes) {
@@ -320,6 +343,7 @@ async function main() {
 
                 if (route === '/') await injectFaqSchema(page)
                 if (route === '/events') await assertEventSchema(page, eventsFixture)
+                if (route === '/events' || route === '/workshops') await assertNoPastListings(page, route, BUILD_TIME)
                 await stripRuntimeOnly(page)
 
                 const html = await page.evaluate(

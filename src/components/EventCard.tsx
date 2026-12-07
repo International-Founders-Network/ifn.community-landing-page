@@ -156,6 +156,10 @@ export function EventCard({ event, index, upcomingOnly = false }: EventCardProps
             transition={{ duration: 0.5, delay: Math.min(index, 5) * 0.08, ease: [0.16, 1, 0.3, 1] }}
             viewport={{ once: true }}
             className="group flex h-full flex-col overflow-hidden border border-rule bg-paper transition-colors duration-200 hover:border-edge"
+            // Read by scripts/prerender.mjs, which refuses to bake a card shown as
+            // upcoming whose end has already passed at build time.
+            data-listing-state={isPast ? 'past' : 'upcoming'}
+            data-listing-ends-at={(event as Event & { end_at?: string }).end_at ?? event.start_at}
         >
             {/* Cover */}
             <div className="relative h-48 overflow-hidden bg-band">
