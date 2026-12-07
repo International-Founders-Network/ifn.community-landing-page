@@ -81,10 +81,12 @@ export function Sponsors() {
                             workshops. Sponsorship is paid. Packages and starting prices are below.
                         </p>
                     </div>
-                    {/* Reach, shown honestly: a seated room listening. Desktop LCP; phones
-                        see this frame above the audience box instead. */}
+                    {/* Reach, shown plainly: rows of founders seated and listening. Desktop
+                        LCP; phones see this frame above the audience box instead. Chosen
+                        over gallery-aug-room (pack v2 s.19) on 2026-12-07 because that frame
+                        centres the old venue wall sign. */}
                     <Photo
-                        slot="gallery-aug-room"
+                        slot="gallery-aug-rows"
                         sizes="(min-width: 1280px) 480px, 38vw"
                         priority
                         only="desktop"
@@ -114,7 +116,7 @@ export function Sponsors() {
                     </div>
 
                     <aside className="lg:col-span-5">
-                        <Photo slot="gallery-aug-room" sizes="100vw" only="mobile" className="mb-6" />
+                        <Photo slot="gallery-aug-rows" sizes="100vw" only="mobile" className="mb-6" />
                         <div className="rounded-2xl border border-rule bg-paper p-8">
                             <h2 className="text-xl font-bold text-ink">Audience</h2>
                             <p className="mt-4 leading-relaxed text-muted">
@@ -139,8 +141,6 @@ export function Sponsors() {
                                 </li>
                             </ul>
                         </div>
-                        {/* Recognition is the thank-you slide at the end of a night. */}
-                        <Photo slot="gallery-aug-group" sizes="(min-width: 1024px) 40vw, 100vw" className="mt-6" />
                     </aside>
                 </div>
             </Container>
