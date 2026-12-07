@@ -113,12 +113,14 @@
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Photographs. Content-addressed by width in the filename (…-1280w.avif), so a
-# new crop ships under a new name. Long cache, but not immutable: unlike
-# /assets/* these names are authored by hand in scripts/build-photos.mjs rather
-# than generated from a content hash, so a name could in principle be reused.
+# Photographs. Content hashed since 2026-12-07: scripts/build-photos.mjs names
+# every derivative <slot>-<width>w.<sha256 prefix>.<ext>, so a re-encode or a
+# recolour ships under a new URL and the old one is pruned from public/photos.
+# The hash IS the cache key, exactly as for /assets/*, so a year, immutable.
+# This is safe only because the catch-all returns 404 (see the AGENTS.md note on
+# _headers): a request for a pruned name gets a 404, never an HTML body.
 /photos/*
-  Cache-Control: public, max-age=2592000
+  Cache-Control: public, max-age=31536000, immutable
 
 # The HTML entry points must never be cached hard. Every prerendered route file
 # references the current hashed asset names, so a stale HTML document points at

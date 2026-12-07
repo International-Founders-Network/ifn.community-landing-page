@@ -643,6 +643,8 @@ function FrameImage({ frame, eager }: { frame: GalleryFrame; eager: boolean }) {
                 height={tile.height}
                 alt={frame.alt}
                 loading={eager ? 'eager' : 'lazy'}
+                // The first row's single frame is the route's LCP (2026-12-07).
+                fetchPriority={eager ? 'high' : 'auto'}
                 decoding="async"
                 className="block h-auto w-full"
             />

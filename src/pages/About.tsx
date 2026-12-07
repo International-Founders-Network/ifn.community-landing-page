@@ -5,6 +5,7 @@ import { Button } from '../components/Button';
 import { ButtonLink } from '../components/ButtonLink';
 import { Emphasis } from '../components/Emphasis';
 import { LUMA_CALENDAR_URL } from '../data/socialLinks';
+import { Photo } from '../components/Photo';
 
 
 export function About() {
@@ -78,8 +79,7 @@ export function About() {
     return (
         <div className="pt-24 pb-20">
             {/* Hero */}
-            <section className="bg-band py-24 mb-24 relative overflow-hidden">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,var(--muted),transparent_70%)] opacity-10" />
+            <section className="bg-band py-24 mb-24">
                 <Container className="relative z-10">
                     <div className="max-w-3xl">
                         <h1 className="text-5xl md:text-6xl font-bold text-ink mb-6 tracking-tight">
@@ -151,10 +151,18 @@ export function About() {
                 </div>
             </Container>
 
-            {/* How we work: recessed band. This was a dark inset slab before the token sweep. */}
-            <section className="bg-band py-32 rounded-3xl mx-4 sm:mx-8 mb-32 overflow-hidden relative">
-                <div className="absolute top-0 right-0 w-96 h-96 bg-ink opacity-5 rounded-full blur-[100px] -mr-48 -mt-48" />
-                <div className="absolute bottom-0 left-0 w-96 h-96 bg-accent opacity-10 rounded-full blur-[100px] -ml-48 -mb-48" />
+            {/* Where it started: an early circle of founders, the April 2026 floor.
+                Placed after "Why IFN exists" as the origin, not as the lead. */}
+            <Container className="mb-32">
+                <Photo
+                    slot="gallery-apr-seated"
+                    sizes="(min-width: 1280px) 1024px, calc(100vw - 2rem)"
+                    className="mx-auto max-w-5xl"
+                />
+            </Container>
+
+            {/* How we work: a flat recessed band (DESIGN.md: no gradients, no blur). */}
+            <section className="bg-band py-32 mb-32">
 
                 <Container>
                     <div className="text-center mb-20">
@@ -179,15 +187,20 @@ export function About() {
                 </Container>
             </section>
 
-            {/* Closing */}
+            {/* Closing. The community as it is now, then the two actions. */}
             <Container className="text-center">
+                <Photo
+                    slot="gallery-nov-group"
+                    sizes="(min-width: 1280px) 1024px, calc(100vw - 2rem)"
+                    className="mx-auto mb-20 max-w-5xl"
+                />
                 <div className="max-w-2xl mx-auto">
                     <h2 className="text-3xl font-bold text-ink mb-6 tracking-tight">Come to the next meetup</h2>
                     <p className="text-lg text-muted mb-10 leading-relaxed">
                         Spend one evening at a meetup and decide. It is free, and nobody screens you.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                        <ButtonLink href={LUMA_CALENDAR_URL} external size="lg" className="shadow-lg">
+                        <ButtonLink href={LUMA_CALENDAR_URL} external size="lg">
                             Register on Luma
                         </ButtonLink>
                         <ButtonLink to="/membership" variant="outline" size="lg">

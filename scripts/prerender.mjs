@@ -81,6 +81,16 @@ const MIME = {
  * because a prerender run against different routing than the live site would
  * validate nothing.
  */
+/**
+ * Every route is rendered from the PRISTINE shell, read once before the first
+ * route is written. Found 2026-12-07: "/" is prerendered first and overwrites
+ * dist/index.html, and the SPA fallback below then served that prerendered home
+ * page as the shell for every later route, so its <head> leaked into all of
+ * them. Concretely every route shipped the home hero's high priority image
+ * preload, competing with its own LCP. (The same leak exists on origin/main.)
+ */
+let SHELL = null
+
 function serveDist() {
     return new Promise((resolvePromise) => {
         const server = createServer(async (req, res) => {
@@ -93,7 +103,8 @@ function serveDist() {
             }
 
             try {
-                const body = await readFile(filePath)
+                const isShell = filePath === join(DIST, 'index.html')
+                const body = isShell && SHELL ? SHELL : await readFile(filePath)
                 res.writeHead(200, {
                     'Content-Type': MIME[extname(filePath)] ?? 'application/octet-stream',
                 })
@@ -206,6 +217,17 @@ async function injectFaqSchema(page) {
 }
 
 /**
+ * The only public count is "500+ people in the IFN community" (Venkat, Dec 6
+ * 2026). src/data/counts.test.ts guards the source; this guards what is baked,
+ * including llms.txt, so a count coming in through data cannot slip past.
+ */
+const RETIRED_COUNT = /\b390\+|(?<![\d.])496(?![\d.])/
+function assertNoRetiredCounts(where, text) {
+    const match = text.match(RETIRED_COUNT)
+    if (match) throw new Error(`${where} prints a retired count "${match[0]}"; the only count is 500+`)
+}
+
+/**
  * Refuse to bake a past meetup or workshop into an "upcoming" listing.
  *
  * Added 2026-12-07 after the Dec 3 workshop was still listed under "Upcoming
@@ -297,6 +319,7 @@ async function main() {
     /** The events feed the deployed function falls back to. See hazard 2. */
     const eventsFixture = await readFile(join(ROOT, 'src/data/events.json'), 'utf8')
 
+    SHELL = await readFile(join(DIST, 'index.html'))
     const server = await serveDist()
     const browser = await puppeteer.launch({
         headless: true,
@@ -349,6 +372,7 @@ async function main() {
                 const html = await page.evaluate(
                     () => `<!doctype html>\n${document.documentElement.outerHTML}`,
                 )
+                assertNoRetiredCounts(route, html)
 
                 /**
                  * FLAT FILES, NOT DIRECTORY INDEXES, and this is load-bearing.
@@ -386,6 +410,16 @@ async function main() {
     } finally {
         await browser.close()
         server.close()
+    }
+
+    const llms = join(DIST, 'llms.txt')
+    if (existsSync(llms)) {
+        try {
+            assertNoRetiredCounts('llms.txt', await readFile(llms, 'utf8'))
+        } catch (error) {
+            console.error(`  FAILED llms.txt: ${error.message}`)
+            failures += 1
+        }
     }
 
     if (failures > 0) {

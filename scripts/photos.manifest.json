@@ -1,5 +1,13 @@
 {
   "$about": [
+    "UPDATED 2026-12-07: CONTENT HASHED FILE NAMES, PHASE 2 PLACEMENTS. Derivatives are now written as",
+    "<slot>-<width>w.<hash>.<ext> and public/_headers caches /photos/* as immutable; see the header of",
+    "build-photos.mjs. New slot events-band (the /events hero band). 960 tiers added to the gallery slots",
+    "that Phase 2 places as page plates (gallery-nov-pair, gallery-nov-intro, gallery-aug-room,",
+    "gallery-aug-skyline, gallery-apr-seated, gallery-nov-group). hero-band fetchPriority is now \"high\" to",
+    "match Hero.tsx. Headcount phrases were stripped from three alts on a coordinator decision (IFN Copy",
+    "holds every count); the edits are logged in /workspace/ifn-premium-site/copy-change-log.md.",
+    "",
     "UPDATED 2026-12-06: ORIGINAL COLOUR. On the founder's instruction to \"stop over-processing color and",
     "bring the original colors back\", every slot now uses the identity grade \"original\" (no saturation,",
     "levels or white balance change), every derivative embeds an sRGB ICC profile after a Display P3 to",
@@ -115,12 +123,34 @@
   "outDir": "public/photos",
   "publicPath": "/photos",
   "generatedManifest": "src/data/photos.generated.ts",
+  "generatedNavPhotos": "src/data/navPhotos.generated.ts",
+  "navPhotoSlots": [
+    {
+      "slot": "gallery-sep-group",
+      "width": 1280,
+      "fallbackWidth": 640,
+      "why": "Events nav panel feature"
+    },
+    {
+      "slot": "gallery-aug-networking",
+      "width": 1280,
+      "fallbackWidth": 640,
+      "why": "Collaborate nav panel feature"
+    }
+  ],
   "hardCapLongEdge": 1920,
   "budget": {
     "$note": "REDESIGN-PLAN.md section 7. Measured at build, never estimated.",
     "heroAt1440AvifBytes": 143360,
     "totalAt1440ViewportBytes": 512000,
     "galleryTilesAvifBytes": 2662400,
+    "routeLcpAvifBytes": 143360,
+    "$routeLcpNote": [
+      "ADDED 2026-12-07 (Phase 2). The one priority image per route outside the home page, at the avif tier a",
+      "1440 viewport at 1x selects for its rendered width. Capped at the hero band's own 140 KB: no route's LCP image",
+      "may weigh more than the home hero. The hero side plates are desktop only (the Photo component's only='desktop'",
+      "resolves to a data URI under 1024px), so phones pay none of them on arrival."
+    ],
     "$heroNote": [
       "RAISED 2026-12-06: 112,640 to 143,360 bytes (110 KB to 140 KB), with the return to original colour.",
       "hero-band 1440w avif measured 54,173 bytes (52.9 KB) under the old grade and avif q50 4:2:0, and",
@@ -133,6 +163,8 @@
       "17.7 to 43.2 KB, 1080w jpeg fallback 71.8 to 146.6 KB, 1440w webp 88.4 to 179.0 KB."
     ],
     "$landingNote": [
+      "UPDATED 2026-12-07: how-it-works-middle -> gallery-nov-one-on-one (HowItWorks step 2) and gallery-apr-circle -> gallery-sep-talk (GalleryPreview stacked). Re-read LEAD_SLOTS/STACKED_SLOTS if this changes again.",
+      "",
       "Every avif tier a 1440px viewport at 1x actually selects on the landing route, named as data.",
       "The runner used to hardcode this list in JavaScript while carrying a comment claiming it did not,",
       "and the comment was right about the hazard: a hand written list goes stale by printing PASS, which",
@@ -174,9 +206,9 @@
         "why": "full bleed band, the widest tier a 1440 viewport takes"
       },
       {
-        "slot": "how-it-works-middle",
+        "slot": "gallery-nov-one-on-one",
         "width": 640,
-        "why": "the 2fr middle stop is about 600 CSS px"
+        "why": "HowItWorks step 2 photo, about 600 CSS px"
       },
       {
         "slot": "founder-story",
@@ -189,9 +221,9 @@
         "why": "GalleryPreview lead frame, about 690 CSS px, at its span 8 gallery cell tier"
       },
       {
-        "slot": "gallery-apr-circle",
+        "slot": "gallery-sep-talk",
         "width": 640,
-        "why": "GalleryPreview stacked frame, about 470 CSS px"
+        "why": "GalleryPreview stacked frame, about 470 CSS px (replaced gallery-apr-circle 2026-12-07)"
       },
       {
         "slot": "gallery-feb-sign",
@@ -239,6 +271,44 @@
         "slot": "gallery-apr-room",
         "width": 960,
         "why": "R1, the only cell wholly above the fold at 900px"
+      }
+    ],
+    "routeLcpAt1440": [
+      {
+        "route": "/events",
+        "slot": "events-band",
+        "width": 1440,
+        "why": "full bleed band under the hero, 100vw"
+      },
+      {
+        "route": "/membership",
+        "slot": "gallery-nov-pair",
+        "width": 640,
+        "why": "hero side plate, at most 480 CSS px"
+      },
+      {
+        "route": "/workshops",
+        "slot": "gallery-nov-intro",
+        "width": 640,
+        "why": "hero side plate, at most 520 CSS px"
+      },
+      {
+        "route": "/sponsors",
+        "slot": "gallery-aug-room",
+        "width": 640,
+        "why": "hero side plate, at most 480 CSS px"
+      },
+      {
+        "route": "/partners",
+        "slot": "gallery-aug-skyline",
+        "width": 640,
+        "why": "hero side plate, at most 480 CSS px"
+      },
+      {
+        "route": "/gallery",
+        "slot": "gallery-apr-room",
+        "width": 960,
+        "why": "R1, the first row's single frame"
       }
     ]
   },
@@ -384,11 +454,11 @@
       "sizes": "100vw",
       "alt": "A wide circle of people seated in conversation across a daylit floor, several of them turned toward the camera and one standing at the back mid gesture, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
       "loading": "eager",
-      "fetchPriority": "auto"
+      "fetchPriority": "high"
     },
     {
       "name": "how-it-works-middle",
-      "status": "ship",
+      "status": "reserve",
       "source": "meetups/20260423_184540.jpg",
       "grade": "original",
       "aspectRatio": "1093:874",
@@ -399,6 +469,7 @@
         "height": 2252
       },
       "cropNote": [
+        "RESERVE SINCE 2026-12-07. HowItWorks step 2 now shows gallery-nov-one-on-one (copy pack v2 section 19), the step's own claim. This crop is kept as a ready fallback; reserve slots are built only with --include-reserve.",
         "UNCHANGED 2026-08-10, and it survived a fresh comparison rather than being left alone. Every slot",
         "on the landing page was re-judged from scratch this round. Rendered at left 200, left 500 and the",
         "shipped left 900 at 640x512: all three hold four legible faces, and left 900 wins because it is the",
@@ -499,6 +570,49 @@
       "alt": "Three people standing together in an open room, the one in the middle speaking with a raised hand, two of them holding drinks, with an IFN meetup slide on the screen behind them.",
       "loading": "lazy",
       "fetchPriority": "auto"
+    },
+    {
+      "name": "events-band",
+      "status": "ship",
+      "source": "meetups/20260923_202106.jpg",
+      "grade": "original",
+      "aspectRatio": "2.4:1",
+      "crop": {
+        "left": 0,
+        "top": 340,
+        "width": 4000,
+        "height": 1667
+      },
+      "cropNote": [
+        "ADDED 2026-12-07 for the /events hero band (Phase 2). Same source as gallery-sep-midroom: people talking",
+        "across a nightlit room by tall windows, the evening shown as conversations rather than a stage. 2.4:1 like",
+        "the home hero so the two bands read as one system. top 340 keeps every head in frame with air above (the highest is the",
+        "standing woman at about y 560) and the seated man's shoes (about y 1860); only ceiling lights and floor",
+        "are lost. Checked by rendering at 1920 and 720 and looking, 2026-12-07."
+      ],
+      "outputs": [
+        {
+          "width": 720,
+          "height": 300
+        },
+        {
+          "width": 1080,
+          "height": 450
+        },
+        {
+          "width": 1440,
+          "height": 600
+        },
+        {
+          "width": 1920,
+          "height": 800
+        }
+      ],
+      "fallbackWidth": 1080,
+      "sizes": "100vw",
+      "loading": "eager",
+      "fetchPriority": "high",
+      "alt": "People networking across a nightlit room: some seated mid-conversation, others standing by tall windows overlooking city lights."
     },
     {
       "name": "gallery-apr-room",
@@ -850,13 +964,17 @@
           "height": 468
         },
         {
+          "width": 960,
+          "height": 540
+        },
+        {
           "width": 1280,
           "height": 720
         }
       ],
       "fallbackWidth": 832,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A full circle of about fifteen people seated in conversation on an open floor, several of them turned toward the camera, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
+      "alt": "A full circle of people seated in conversation on an open floor, several of them turned toward the camera, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1007,7 +1125,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 50vw",
-      "alt": "About a dozen people seated in a wide circle in conversation, with daylight coming through a full height glass wall behind them and an IFN meetup slide on a screen at the left.",
+      "alt": "People seated in a wide circle in conversation, with daylight coming through a full height glass wall behind them and an IFN meetup slide on a screen at the left.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1185,6 +1303,10 @@
         {
           "width": 640,
           "height": 360
+        },
+        {
+          "width": 960,
+          "height": 540
         },
         {
           "width": 1280,
@@ -1629,6 +1751,10 @@
         {
           "width": 640,
           "height": 360
+        },
+        {
+          "width": 960,
+          "height": 540
         },
         {
           "width": 1280,
@@ -2081,7 +2207,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "About a dozen attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with flags behind them.",
+      "alt": "Attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with flags behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2741,6 +2867,10 @@
           "height": 360
         },
         {
+          "width": 960,
+          "height": 540
+        },
+        {
           "width": 1280,
           "height": 720
         }
@@ -2813,6 +2943,10 @@
         {
           "width": 640,
           "height": 360
+        },
+        {
+          "width": 960,
+          "height": 540
         },
         {
           "width": 1280,
@@ -3221,6 +3355,10 @@
         {
           "width": 640,
           "height": 360
+        },
+        {
+          "width": 960,
+          "height": 540
         },
         {
           "width": 1280,

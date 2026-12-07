@@ -285,7 +285,9 @@ function reveal(reduce: boolean | null, delay: number): MotionProps {
  */
 const LEAD_SLOTS: string[] = ['gallery-apr-group', 'gallery-apr-seated', 'gallery-apr-circle'];
 const STACKED_SLOTS: string[][] = [
-    ['gallery-apr-circle', 'gallery-apr-listening'],
+    // 2026-12-07: a current open-room conversation (pack v2 section 19) in place
+    // of a third look at the April circle the hero band already shows.
+    ['gallery-sep-talk', 'gallery-apr-circle'],
     ['gallery-feb-sign', 'gallery-jul-screen'],
 ];
 

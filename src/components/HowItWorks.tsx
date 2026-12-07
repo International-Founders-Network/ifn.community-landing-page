@@ -4,7 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { ButtonLink } from './ButtonLink';
 import { LUMA_CALENDAR_URL } from '../data/socialLinks';
 import { Container } from './Container';
-import { photos } from '../data/photos.generated';
+import { Photo } from './Photo';
 
 interface HowItWorksProps {
     onJoinClick?: () => void;
@@ -58,7 +58,6 @@ export function HowItWorks(_props?: HowItWorksProps) {
     void _props;
     const headingId = useId();
     const reduce = useReducedMotion();
-    const photo = photos['how-it-works-middle'];
 
     // The join form asks for four things (name, work email, LinkedIn, stage).
     // See JoinModal.tsx. There is no founder profile and no matching engine, so
@@ -223,27 +222,15 @@ export function HowItWorks(_props?: HowItWorksProps) {
                                     height, so the box is reserved before the bytes
                                     land and this section contributes zero CLS. */}
                                 {index === 1 && (
-                                    <picture>
-                                        <source
-                                            type="image/avif"
-                                            srcSet={photo.avif}
-                                            sizes={photo.sizes}
-                                        />
-                                        <source
-                                            type="image/webp"
-                                            srcSet={photo.webp}
-                                            sizes={photo.sizes}
-                                        />
-                                        <img
-                                            src={photo.src}
-                                            width={photo.width}
-                                            height={photo.height}
-                                            alt={photo.alt}
-                                            loading={photo.loading}
-                                            decoding="async"
-                                            className="mt-10 block h-auto w-full"
-                                        />
-                                    </picture>
+                                    // Since 2026-12-07 (copy pack v2 section 19): two founders
+                                    // talking one on one across a table at the November meetup,
+                                    // the step's own claim. Replaces the April how-it-works-middle
+                                    // crop, which also kept a third April circle off this page.
+                                    <Photo
+                                        slot="gallery-nov-one-on-one"
+                                        sizes="(max-width: 767px) 100vw, (max-width: 1279px) 45vw, 600px"
+                                        className="mt-10"
+                                    />
                                 )}
                             </motion.li>
                         ))}

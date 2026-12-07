@@ -3,6 +3,7 @@ import { Container } from '../components/Container';
 import { ButtonLink } from '../components/ButtonLink';
 import { Emphasis } from '../components/Emphasis';
 import { PARTNERS, type Partner } from '../data/partnersData';
+import { Photo } from '../components/Photo';
 
 /**
  * THE LOGO WELL, AND THE HONEST GAP INSIDE IT.
@@ -123,10 +124,10 @@ export function Partners() {
 
     return (
         <div className="pt-24 pb-20">
-            <section className="bg-band py-20 mb-16 relative overflow-hidden">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,var(--muted),transparent_70%)] opacity-10" />
-                <Container className="relative z-10">
-                    <div className="max-w-3xl">
+            <section className="bg-band py-20 lg:py-14 mb-16">
+                <Container>
+                    <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between">
+                    <div className="max-w-2xl">
                         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted mb-4">
                             Working collaborators
                         </p>
@@ -136,6 +137,16 @@ export function Partners() {
                         <p className="text-xl text-muted leading-relaxed">
                             Our venue, format and technology partners. Paid packages are on Sponsors.
                         </p>
+                    </div>
+                    {/* Founders talking by the windows at dusk: the room the partners help
+                        run. Desktop LCP; phones see it above the closing block. */}
+                    <Photo
+                        slot="gallery-aug-skyline"
+                        sizes="(min-width: 1280px) 480px, 38vw"
+                        priority
+                        only="desktop"
+                        className="w-full max-w-[480px] shrink-0 lg:w-[38%]"
+                    />
                     </div>
                 </Container>
             </section>
@@ -158,7 +169,7 @@ export function Partners() {
                         <motion.div
                             key={partner.id}
                             variants={item}
-                            className="p-8 rounded-2xl border border-rule bg-paper hover:shadow-xl hover:border-edge transition-all flex flex-col gap-4"
+                            className="p-8 rounded-2xl border border-rule bg-paper hover:border-edge transition-colors flex flex-col gap-4"
                         >
                             {/* The well moved into PartnerLogo so the border can
                                 be solid for real artwork and dashed for a
@@ -195,6 +206,7 @@ export function Partners() {
             </Container>
 
             <Container className="text-center">
+                <Photo slot="gallery-aug-skyline" sizes="100vw" only="mobile" className="mb-12" />
                 <div className="max-w-2xl mx-auto">
                     <h2 className="text-2xl font-bold text-ink mb-4">Want to collaborate?</h2>
                     <p className="text-muted mb-8">
@@ -202,7 +214,7 @@ export function Partners() {
                         Austin? Tell us. Paid packages are on Sponsors.
                     </p>
                     <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
-                        <ButtonLink to="/contact?intent=partner" variant="primary" size="lg" className="shadow-lg">
+                        <ButtonLink to="/contact?intent=partner" variant="primary" size="lg">
                             Propose a collaboration
                         </ButtonLink>
                         <ButtonLink to="/sponsors" variant="outline" size="lg">

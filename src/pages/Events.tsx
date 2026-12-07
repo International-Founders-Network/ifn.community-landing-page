@@ -8,6 +8,7 @@ import { EventCard, ExternalActionLink, type Event } from '../components/EventCa
 import { LUMA_CALENDAR_URL } from '../data/socialLinks';
 import { upcomingWorkshops } from '../data/workshopsData';
 import { filterMatchLine } from '../lib/meetupCountCopy';
+import { Photo } from '../components/Photo';
 
 type WhenFilter = 'upcoming' | 'this-month' | 'past';
 type PlaceFilter = 'all' | 'austin' | 'elsewhere';
@@ -95,7 +96,7 @@ export function Events() {
 
     return (
         <div className="pt-24 pb-20">
-            <section className="bg-band py-20 mb-16">
+            <section className="bg-band py-20">
                 <Container>
                     <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-10">
                         <div className="max-w-2xl">
@@ -147,6 +148,11 @@ export function Events() {
                     </div>
                 </Container>
             </section>
+
+            {/* The evening as conversations, not a stage: the /events band mirrors the
+                home hero band (2.4:1, full bleed, radius 0). It is the route's LCP at
+                desktop widths, so it is the one priority image here. */}
+            <Photo slot="events-band" sizes="100vw" priority className="mb-16" />
 
             <Container>
                 {isStale && !loading && (
