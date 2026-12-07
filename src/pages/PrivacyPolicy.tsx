@@ -24,7 +24,7 @@ export function PrivacyPolicy() {
                     <section>
                         <h2 className={SECTION_HEADING}>1. Who we are</h2>
                         <p className={BODY}>
-                            IFN is a founder-run community for international and immigrant founders, based in
+                            IFN is a community for international and immigrant founders, based in
                             Austin, Texas. If you have a question about anything on this page, write to{' '}
                             <a href="mailto:hello@ifn.community" className={MAIL_LINK}>
                                 hello@ifn.community
