@@ -247,9 +247,9 @@ const CLUSTERS: FaqCluster[] = [
                 question: 'Do I have to be a founder already?',
                 answer: (
                     <>
-                        No. Registered company, idea-only, or full-time job you haven&apos;t left yet: all
-                        fine. International students building a first venture too. If you&apos;re building
-                        in the U.S. and you&apos;re from somewhere else, you&apos;re in the right room.
+                        No. A registered company, just an idea, or a full-time job you have not left yet. All
+                        fine. International students building a first company are welcome too. If you are from
+                        somewhere else and building in the U.S., IFN is for you.
                     </>
                 ),
                 defaultOpen: true,
@@ -259,8 +259,8 @@ const CLUSTERS: FaqCluster[] = [
                 question: 'What happens at a meetup?',
                 answer: (
                     <>
-                        Structured one-to-ones (Reuneo): short paired conversations, then open room. Free.
-                        Downtown Austin. Register on Luma.
+                        Short one-to-one talks (Reuneo), then an open room. Free. Downtown Austin. Register
+                        on Luma.
                     </>
                 ),
                 defaultOpen: true,
@@ -270,8 +270,8 @@ const CLUSTERS: FaqCluster[] = [
                 question: 'Is this an accelerator?',
                 answer: (
                     <>
-                        No. No application, no cohort, no equity. IFN is the layer underneath for the months
-                        you&apos;re sorting paperwork, banking, and first hires.
+                        No. No application, no cohort, no equity. IFN is for the months you spend on
+                        paperwork, banking and first hires.
                     </>
                 ),
             },
@@ -286,12 +286,11 @@ const CLUSTERS: FaqCluster[] = [
                 question: 'Is there a fee?',
                 answer: (
                     <>
-                        Meetups are free. Membership is optional and paid: private member channel, monthly
-                        members-only call, first access to guides as they publish. The{' '}
+                        Meetups are free. Membership is optional and paid. The{' '}
                         <Link to="/membership" className={linkStyles}>
                             membership page
                         </Link>{' '}
-                        has the full details and the price.
+                        lists what you get and the price.
                     </>
                 ),
             },
@@ -317,9 +316,8 @@ const CLUSTERS: FaqCluster[] = [
                 question: 'I\'m not in Austin. Useful?',
                 answer: (
                     <>
-                        In-person is <Mark>Austin only</Mark>. No other chapters right now. Member channel,
-                        guides-as-published, and the monthly members-only call are remote. The strongest part
-                        is the room here.
+                        In-person meetups are <Mark>Austin only</Mark>. No other chapters right now. The member
+                        channel, the members-only call and member resources work from anywhere.
                     </>
                 ),
             },
@@ -420,8 +418,7 @@ export function FAQ() {
                         Questions founders ask us
                     </h2>
                     <p className="mt-5 text-[1.0625rem] leading-[1.6] text-muted">
-                        Direct answers about what IFN is, what it costs (the meetups are free, and
-                        membership is optional), and what it does not do.
+                        What IFN is, what it costs, and what it does not do.
                     </p>
                 </motion.div>
 

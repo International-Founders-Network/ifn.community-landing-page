@@ -100,7 +100,7 @@ const NAV_ITEMS: NavItem[] = [
                 icon: BookOpen,
             },
             {
-                name: 'Blogs',
+                name: 'Blog',
                 href: '/blog',
                 description: 'Peer notes from founders in Austin',
                 icon: PenLine,
@@ -110,7 +110,7 @@ const NAV_ITEMS: NavItem[] = [
     { name: 'Gallery', href: '/gallery' },
     {
         name: 'Collaborate',
-        intro: 'The people who help the Austin meetups happen.',
+        intro: 'Sponsors and partners who help IFN run.',
         feature: { slot: 'aug-networking', tile: 640 },
         children: [
             {
@@ -205,7 +205,7 @@ function NavIconTile({
 
 const MOBILE_MENU_ID = 'primary-navigation-menu';
 
-// Prefix match, the same rule NavLink uses, so /blog/:slug keeps Blogs (and
+// Prefix match, the same rule NavLink uses, so /blog/:slug keeps Blog (and
 // therefore Resources) active.
 function isRouteActive(pathname: string, href: string): boolean {
     return pathname === href || pathname.startsWith(`${href}/`);

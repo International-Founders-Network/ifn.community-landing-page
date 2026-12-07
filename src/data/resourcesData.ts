@@ -39,8 +39,8 @@ export const RESOURCES_DATA: Record<string, Segment> = {
         stages: [
             { id: 'exploration', name: 'Exploration', description: 'Discovering if entrepreneurship is right for you.' },
             { id: 'validation', name: 'Validation', description: 'Testing your idea before you build.' },
-            { id: 'commitment', name: 'Commitment', description: 'Making the leap and setting up foundations.' },
-            { id: 'launch-readiness', name: 'Launch Readiness', description: 'Everything you need before Day 1.' }
+            { id: 'commitment', name: 'Commitment', description: 'Deciding to go full-time and setting up the basics.' },
+            { id: 'launch-readiness', name: 'Launch readiness', description: 'What to set up before launch day.' }
         ],
         resources: {
             exploration: [
@@ -68,7 +68,7 @@ export const RESOURCES_DATA: Record<string, Segment> = {
                 {
                     id: 'founder-spotlight',
                     title: 'International Founder Spotlight Series',
-                    description: 'Hear from IFN community members about their journey from idea to company.',
+                    description: 'IFN founders on how they went from idea to company.',
                     icon: PlayCircle,
                     tag: 'Video'
                 },
@@ -84,7 +84,7 @@ export const RESOURCES_DATA: Record<string, Segment> = {
                 {
                     id: 'customer-discovery-guide',
                     title: 'Customer Discovery Interview Guide',
-                    description: 'How to talk to potential customers and extract real insights, not just validation.',
+                    description: 'How to talk to potential customers and learn what they need.',
                     icon: MessageSquare,
                     tag: 'Guide'
                 },
@@ -112,7 +112,7 @@ export const RESOURCES_DATA: Record<string, Segment> = {
                 {
                     id: 'validation-tracker',
                     title: 'Validation Metrics Tracker',
-                    description: 'Track the signals that tell you whether your idea has legs.',
+                    description: 'Track the signals that show whether your idea is working.',
                     icon: TrendingUp,
                     tag: 'Worksheet'
                 }
@@ -659,7 +659,7 @@ export const RESOURCES_DATA: Record<string, Segment> = {
             { id: 'landing', name: 'Landing', description: 'Setting up your legal, financial, and physical presence.' },
             { id: 'establishing', name: 'Establishing', description: 'Building credibility and operations in the US.' },
             { id: 'growing', name: 'Growing', description: 'Scaling your US business and team.' },
-            { id: 'thriving', name: 'Thriving', description: 'Long-term success and giving back.' }
+            { id: 'thriving', name: 'Thriving', description: 'Green cards, long-term planning, and mentoring others.' }
         ],
         resources: {
             'pre-arrival': [

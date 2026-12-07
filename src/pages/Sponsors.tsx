@@ -4,17 +4,17 @@ import { Emphasis } from '../components/Emphasis';
 import { Link } from 'react-router-dom';
 
 /**
- * /sponsors — category sponsorship with starting-at floors (Venkat Q2).
+ * /sponsors: category sponsorship with starting-at floors (Venkat Q2).
  * Full SKU / Signal / Content / multi-event options deck-only.
  */
 const DELIVERABLES = [
     {
         title: 'Logo on the meetup listing',
-        detail: 'Presence on the Luma (and Meetup) event page for the covered meetup(s).',
+        detail: 'Your logo on the Luma and Meetup page for each covered meetup.',
     },
     {
         title: 'Host shoutout in the room',
-        detail: 'A short, scoped mention from the host. Not a sales pitch.',
+        detail: 'A short mention from the host, in the room.',
     },
     {
         title: 'Thank-you email mention',
@@ -30,7 +30,7 @@ const DELIVERABLES = [
     },
     {
         title: 'Optional short founder Q&A',
-        detail: 'A scoped 5-minute seat at a relevant meetup. Education, not a pitch deck.',
+        detail: 'A 5-minute teaching slot at a relevant meetup. No pitch deck.',
     },
 ] as const;
 
@@ -39,13 +39,13 @@ const PACKAGES = [
         name: 'Event',
         price: 'Starting from $1,000',
         summary:
-            'Be in the room at one meetup: logo on the listing, a host shoutout, and presence with founders who already feel the problem you solve.',
+            'One meetup. Logo on the listing, a host shoutout, and time in the room with founders who have the problem you solve.',
     },
     {
         name: 'Workshop',
         price: 'Starting from $2,000',
         summary:
-            'Put your name on a practical session founders came to learn from. You look useful, not salesy.',
+            'Your name on a workshop founders signed up to learn from.',
     },
     {
         name: 'Category Exclusive',
@@ -57,7 +57,7 @@ const PACKAGES = [
         name: 'Title / annual',
         price: 'Starting from $12,000/yr',
         summary:
-            'Stay top of mind all year as the title association across the season, not a one-meetup flash.',
+            'The title sponsor for a full year, across the season.',
     },
 ] as const;
 
@@ -68,16 +68,15 @@ export function Sponsors() {
                 <Container className="relative z-10">
                     <div className="max-w-3xl">
                         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted">
-                            Category sponsorship
+                            Sponsorship
                         </p>
                         <h1 className="mt-4 text-5xl font-bold tracking-tight text-ink md:text-6xl">
                             Put your brand in a room that already has the{' '}
                             <Emphasis>problem you solve</Emphasis>
                         </h1>
                         <p className="mt-6 text-xl leading-relaxed text-muted">
-                            One flagship meetup a month in Austin. International and immigrant founders.
-                            Sponsorship is not Partners. This is a paid seat with clear inclusions and
-                            packages starting from the prices below.
+                            Reach international and immigrant founders in Austin at IFN meetups and
+                            workshops. Sponsorship is paid. Packages and starting prices are below.
                         </p>
                     </div>
                 </Container>
@@ -106,24 +105,20 @@ export function Sponsors() {
                         <div className="rounded-2xl border border-rule bg-paper p-8">
                             <h2 className="text-xl font-bold text-ink">Audience</h2>
                             <p className="mt-4 leading-relaxed text-muted">
-                                <span className="font-semibold text-ink">390+</span> people in
-                                the IFN community. Attendees: international/immigrant
-                                founders and operators, plus attorneys, investors, and operators who
-                                work with them. Meetups free; membership optional.
+                                <span className="font-semibold text-ink">500+</span> people in
+                                the IFN community. Attendees are international and immigrant
+                                founders and operators, plus the attorneys and investors who work
+                                with them. Meetups are free. Membership is optional.
                             </p>
                             <p className="mt-3 leading-relaxed text-muted">
-                                Cadence: usually{' '}
-                                <span className="font-semibold text-ink">4th Thursday</span> each month ·
-                                Station Austin / Capital Factory pattern · always{' '}
-                                <span className="font-semibold text-ink">confirm on Luma</span> (source
-                                of truth).
+                                Meetups are monthly, in downtown Austin. Dates are on Luma.
                             </p>
 
-                            <h2 className="mt-8 text-xl font-bold text-ink">What this is not</h2>
+                            <h2 className="mt-8 text-xl font-bold text-ink">Ground rules</h2>
                             <ul className="mt-4 space-y-3 leading-relaxed text-muted">
                                 <li>
-                                    Sponsorship means visibility at meetups and on the site. That
-                                    is advertising, not IFN endorsing a product or result.
+                                    Sponsorship buys visibility at meetups and on the site. IFN does
+                                    not endorse your product or promise results.
                                 </li>
                                 <li>
                                     We do not share attendee lists. Lead counts are never
@@ -140,8 +135,8 @@ export function Sponsors() {
                     Packages starting from
                 </h2>
                 <p className="mt-3 max-w-3xl text-lg leading-relaxed text-muted">
-                    Start with a single event or go year-long. Want the full matrix, Signal, content, or
-                    multi-event options? Request a more detailed rate card and we send the deck.
+                    Start with one event or sponsor the full year. For the full rate card, including
+                    Signal, content and multi-event options, ask us for the deck.
                 </p>
                 <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
                     {PACKAGES.map((pkg) => (
@@ -161,8 +156,8 @@ export function Sponsors() {
                 <div className="mx-auto max-w-2xl">
                     <h2 className="text-2xl font-bold text-ink">Request a package</h2>
                     <p className="mt-4 text-muted">
-                        Tell us category + package (Event, Workshop, Category Exclusive, or Title). A
-                        person from IFN replies with the full deck and available dates.
+                        Tell us your category and package. We reply with the full deck and open
+                        dates.
                     </p>
                     <ButtonLink
                         to="/contact?intent=sponsor"
@@ -173,7 +168,7 @@ export function Sponsors() {
                         Request sponsorship
                     </ButtonLink>
                     <p className="mt-6 text-sm text-muted">
-                        Looking for a working collaboration (not a paid buy)? See{' '}
+                        Want to work together without a paid package? See{' '}
                         <Link
                             to="/partners"
                             className="font-semibold text-ink underline underline-offset-4"

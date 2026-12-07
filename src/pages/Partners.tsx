@@ -134,7 +134,7 @@ export function Partners() {
                             Partners who help run the <Emphasis>room</Emphasis>
                         </h1>
                         <p className="text-xl text-muted leading-relaxed">
-                            Working relationships: venue, format, ops. Paid logo packages live on Sponsors.
+                            Our venue, format and technology partners. Paid packages are on Sponsors.
                         </p>
                     </div>
                 </Container>
@@ -198,8 +198,8 @@ export function Partners() {
                 <div className="max-w-2xl mx-auto">
                     <h2 className="text-2xl font-bold text-ink mb-4">Want to collaborate?</h2>
                     <p className="text-muted mb-8">
-                        Venues, format tools, and operators who support international founders in Austin.
-                        If you want a paid category seat (logo, shoutout, packages) → Sponsors.
+                        Do you run a venue, a format tool or a service for international founders in
+                        Austin? Tell us. Paid packages are on Sponsors.
                     </p>
                     <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
                         <ButtonLink to="/contact?intent=partner" variant="primary" size="lg" className="shadow-lg">

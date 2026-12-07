@@ -78,18 +78,16 @@ export function HowItWorks(_props?: HowItWorksProps) {
             title: 'Show up',
             body: (
                 <>
-                    Register on Luma first, then come to the room. Free. No membership required to
-                    walk in.
+                    Register on Luma, then come. It is free. You do not need to be a member.
                 </>
             ),
         },
         {
             key: 'paired',
-            title: 'Short paired conversations',
+            title: 'Short one-to-one talks',
             body: (
                 <>
-                    Our format partner runs structured one-to-ones so you leave having talked to
-                    people, not standing around hoping someone starts a conversation.
+                    Our format partner pairs you for short talks, one person at a time.
                 </>
             ),
         },
@@ -98,9 +96,8 @@ export function HowItWorks(_props?: HowItWorksProps) {
             title: 'Open room',
             body: (
                 <>
-                    Founders who already opened the bank account, filed the paperwork, made the
-                    first hire. Membership adds the private member channel, monthly members-only
-                    call, and first access to guides as they publish.
+                    Then the room opens. Talk to founders who already opened the bank account,
+                    filed the paperwork and made the first hire.
                 </>
             ),
         },
@@ -150,12 +147,11 @@ export function HowItWorks(_props?: HowItWorksProps) {
                     >
                         {/* Emphasis is a weight step inside Archivo, never a second
                             family and never colour alone (plan section 4.3). */}
-                        <span className="font-medium">How a night </span>
+                        <span className="font-medium">How a meetup </span>
                         <span className="font-extrabold">works</span>
                     </h2>
                     <p className="mt-6 text-lg leading-relaxed text-muted">
-                        Free monthly meetup. Structured one-to-ones, then open room. Membership is
-                        optional for the weeks between.
+                        It is free. Short one-to-one talks first, then an open room.
                     </p>
                 </motion.div>
 

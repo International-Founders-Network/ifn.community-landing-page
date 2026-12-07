@@ -384,8 +384,8 @@ export function JoinModal({ isOpen, onClose }: JoinModalProps) {
                             {step === 'form' ? (
                                 <form onSubmit={handleSubmit} className="space-y-5" data-clarity-mask="true">
                                     <p className="text-ink leading-relaxed">
-                                        Monthly, in person, in Austin, Texas, and running for more than six
-                                        months. Tell us who you are, and come to the next one.
+                                        Monthly meetups in Austin since January 2026. Tell us who you are,
+                                        then come to the next one.
                                     </p>
 
                                     <div className="flex flex-col gap-2">
@@ -520,11 +520,11 @@ export function JoinModal({ isOpen, onClose }: JoinModalProps) {
                                         aria-hidden="true"
                                     />
                                     <p className="text-ink leading-relaxed mb-2">
-                                        Your details are saved. This form does not send email, so nothing will arrive in
-                                        your inbox. There is nothing to wait for.
+                                        Saved. This form does not send email, so nothing will arrive in
+                                        your inbox.
                                     </p>
                                     <p className="text-ink leading-relaxed mb-6">
-                                        The next step is the meetup itself. Every date and sign-up is on Luma.
+                                        Your next step is the meetup. Every date is on Luma.
                                     </p>
 
                                     {/* Navigation, so it stays a real link. ButtonLink adds

@@ -262,16 +262,16 @@ interface Fact {
 const record: Fact[] = [
     {
         title: 'Every month, in person',
-        detail: 'Monthly meetups in Austin, with every date published openly on Luma and Meetup.',
+        detail: 'Every date is on Luma and Meetup.',
     },
     {
         title: 'Hosted in downtown Austin',
-        detail: 'A regular place to gather in the middle of the Austin startup community.',
+        detail: 'The address is on every event listing.',
         marked: true,
     },
     {
-        title: 'Structured one-to-one networking',
-        detail: 'Founders are paired for short conversations, so nobody spends the meetup standing alone.',
+        title: 'One-to-one introductions',
+        detail: 'You are paired for short talks, one person at a time.',
     },
 ];
 
@@ -370,7 +370,7 @@ export function FounderStory() {
                             is the last word of the line exactly as "first" was,
                             and it is the word the rail of facts beside this
                             prose actually evidences. */}
-                        Built from real founder <span className="font-extrabold">questions</span>
+                        Built from founder <span className="font-extrabold">questions</span>
                     </motion.h2>
 
                     {/* Row 2, column 1. The reading measure. */}
@@ -379,16 +379,14 @@ export function FounderStory() {
                         className="max-w-[62ch] space-y-7 text-[1.0625rem] leading-[1.6] text-ink lg:col-start-1 lg:row-start-2"
                     >
                         <p>
-                            IFN began as a room full of international founders in Austin. The membership, the resource
-                            library and this website came afterwards, built out of what people kept asking for in that
-                            room: how to handle a visa while running a company, how to open a U.S. bank account, how to
-                            raise from investors who have never heard of your last company, how to rebuild a
-                            professional network from nothing.
+                            IFN started as a meetup of international founders in Austin. The membership, the guides and
+                            this website came later. They grew from what people kept asking. How do I keep my visa while
+                            I run a company? How do I open a U.S. bank account? How do I raise from investors who never
+                            heard of my last company? How do I rebuild my network from zero?
                         </p>
                         <p>
-                            We are a small, founder-run organization, so we would rather show you what already exists
-                            than describe a plan. We host the meetups in downtown Austin, and the rest of IFN is built
-                            from the questions founders keep bringing into the room.
+                            We run the meetups in downtown Austin. Everything else at IFN comes from the questions
+                            founders bring to them.
                         </p>
                     </motion.div>
 

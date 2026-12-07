@@ -8,6 +8,7 @@ import { useEvents } from '../hooks/useEvents';
 import { ExternalActionLink } from './EventCard';
 import type { Event, EventRegistration } from './EventCard';
 import { describeMoment } from '../lib/eventTime';
+import { nextMeetupsLine } from '../lib/meetupCountCopy';
 import { LUMA_CALENDAR_URL } from '../data/socialLinks';
 import { upcomingWorkshops } from '../data/workshopsData';
 
@@ -198,9 +199,7 @@ export function EventsPreview() {
      * politeness, and it is mounted at all times rather than rendered
      * conditionally (accessibility floor item 5 in plan section 8).
      */
-    const status = shownCount === 0
-        ? 'The next date is not on the calendar yet.'
-        : `Showing the next ${shownCount} meetup${shownCount === 1 ? '' : 's'}.`;
+    const status = nextMeetupsLine(shownCount);
 
     const featuredMoment = featured ? describeMoment(featured) : null;
     const featuredRegistration = featured ? (featured.registrations ?? [])[0] : undefined;
@@ -258,9 +257,8 @@ export function EventsPreview() {
                         The next meetup in Austin
                     </h2>
                     <p className="mt-5 max-w-[65ch] text-lg leading-relaxed text-muted">
-                        One meetup a month, in person. Open to anyone building a company here, and
-                        to the investors, attorneys and operators who work with founders crossing
-                        borders. Free to attend, whether or not you are a member.
+                        Open to anyone building a company here, and to the investors, attorneys and
+                        operators who work with them. Free for everyone.
                     </p>
                 </div>
 
@@ -442,14 +440,14 @@ export function EventsPreview() {
                     light mode, so colour may never identify a link here. */}
                 {!loading && isStale && (
                     <p className="mt-10 max-w-[65ch] text-sm text-muted">
-                        Synced from Luma. That calendar is the source of truth.{' '}
+                        Dates can change.{' '}
                         <a
                             href={LUMA_CALENDAR_URL}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="font-medium text-ink underline decoration-rule underline-offset-4 transition-colors hover:decoration-ink focus-visible:outline-hidden focus-visible:[box-shadow:0_0_0_2px_var(--paper),0_0_0_4px_var(--ink)]"
                         >
-                            Luma has the current dates
+                            See the latest on Luma
                             <span className="sr-only"> (opens in a new tab)</span>
                         </a>
                         .
@@ -486,7 +484,7 @@ export function EventsPreview() {
                     Luma) still has an IFN workshop that has not ended. */}
                 {upcomingWorkshops().length > 0 && (
                     <div className="mt-10 max-w-[65ch] text-base text-muted">
-                        <p>Workshops are also scheduled in Austin.</p>
+                        <p>Workshops are also scheduled, in Austin and online.</p>
                         <p className="mt-1">
                             See dates and RSVP on the{' '}
                             <Link

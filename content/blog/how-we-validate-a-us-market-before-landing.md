@@ -1,6 +1,6 @@
 ---
 title: "How we validate a US market before landing"
-description: "Customer discovery and research founders at IFN Austin do from abroad, without fake local presence, before they book the trip."
+description: "The customer research founders at IFN Austin do from abroad, before they book the trip."
 date: 2026-10-20
 updated: null
 draft: true

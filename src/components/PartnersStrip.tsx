@@ -219,7 +219,7 @@ export function PartnersStrip() {
                             against "Founders". `--ink` on `--band`: 16.281
                             light, 16.318 dark. */}
                         <h2 className="mt-5 max-w-[22ch] text-[clamp(2rem,4.2vw,3.25rem)] leading-[1.02] font-medium tracking-[-0.025em] text-ink">
-                            <span className="font-extrabold">Three named partners</span>, and what
+                            <span className="font-extrabold">Our partners</span>, and what
                             each one does
                         </h2>
                     </motion.div>
@@ -257,8 +257,8 @@ export function PartnersStrip() {
                         variants={step}
                         className="mt-14 max-w-[65ch] text-[1.0625rem] leading-[1.6] text-ink md:mt-16"
                     >
-                        Station Austin hosts. Reuneo runs speed networking. Yani Partners is the technology
-                        partner for founders. These are working relationships, not paid placements. Nobody on this page bought their way onto it.
+                        Station Austin hosts the meetups. Reuneo runs the one-to-one format. Yani Partners is
+                        the technology partner for founders.
                     </motion.p>
 
                     {/* The Yani Partners related-party disclosure was removed here

@@ -206,7 +206,13 @@ export function Hero({ onJoinClick }: HeroProps) {
                             subtext below carry the repositioning instead. Every
                             number in this comment is therefore the original
                             measurement, still current, rather than a re-measured
-                            one. */}
+                            one.
+
+                            SUPERSEDED 2026-12-07: the tail changed to "help each
+                            other" per copy pack v2 block 1.1 (founder approved).
+                            The line counts above were taken with the old tail
+                            and must be re-measured for all three rotating words
+                            (the lead will measure). */}
                         <h1 className="mt-6 text-ink font-medium text-[clamp(2.75rem,6vw,5.25rem)] leading-[0.95] tracking-[-0.025em]">
                             Where{' '}
                             {/* THE SLOT.
@@ -288,8 +294,7 @@ export function Hero({ onJoinClick }: HeroProps) {
                                     </AnimatePresence>
                                 </span>
                             </span>{' '}
-                            <span className="font-extrabold">Founders</span> Connect, Grow, and
-                            Succeed
+                            <span className="font-extrabold">Founders</span> help each other
                         </h1>
 
                         {/* THE 7fr / 5fr SPLIT.
@@ -374,13 +379,18 @@ export function Hero({ onJoinClick }: HeroProps) {
                                     ValueProps and in the FAQ, where there is
                                     measure for it.
 
+                                    SUPERSEDED 2026-12-07: this subtext changed
+                                    per copy pack v2 block 1.3, and the hero H1
+                                    tail changed per block 1.1. The line counts
+                                    above predate both and must be re-measured
+                                    (the lead will measure).
+
                                     --ink rather than --muted: this is primary
                                     body copy, not a caption, and it measures
                                     17.965 on --paper in both modes. */}
                                 <p className="mt-6 max-w-[65ch] text-lg leading-relaxed text-ink">
-                                    Visas, U.S. banking, hiring, fundraising. Practical answers and
-                                    introductions from founders who have done it, starting in
-                                    Austin.
+                                    Visas, U.S. banking, hiring, fundraising. Answers and intros
+                                    from founders who have done it, starting in Austin.
                                 </p>
 
                                 <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
