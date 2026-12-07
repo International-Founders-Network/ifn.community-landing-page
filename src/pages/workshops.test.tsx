@@ -250,6 +250,27 @@ describe('auto-hide after each workshop ends', () => {
         expect(block.find('img')).toHaveLength(0);
     });
 
+    it('on Dec 6 2026 in Austin, the static render lists no past workshop (the Dec 3 bug)', () => {
+        // Noon America/Chicago (CST, UTC-6) on the day IFN Copy found the Dec 3
+        // session still under "Upcoming workshops" in the live static HTML.
+        const DEC_6_AUSTIN_NOON = new Date('2026-12-06T12:00:00-06:00');
+        at(DEC_6_AUSTIN_NOON);
+        const { $ } = render(<Workshops />, '/workshops');
+        expect(upcoming($).text()).not.toContain('Thu, Dec 3, 2026');
+        expect(registerLinks($)).toEqual([DEC_17_HREF]);
+        // Every card marked upcoming (what scripts/prerender.mjs checks) ends after now.
+        const marked = $('[data-listing-state="upcoming"]')
+            .map((_, node) => $(node).attr('data-listing-ends-at'))
+            .get();
+        expect(marked.length).toBeGreaterThan(0);
+        for (const iso of marked) expect(Date.parse(iso)).toBeGreaterThan(DEC_6_AUSTIN_NOON.getTime());
+    });
+
+    it('drops Dec 3 at 5:00 PM Austin wall time, its Luma end, not at a UTC day boundary', () => {
+        expect(upcomingWorkshops(new Date('2026-12-03T16:59:59-06:00')).map((w) => w.slug)).toContain('awlxti59');
+        expect(upcomingWorkshops(new Date('2026-12-03T17:00:00-06:00')).map((w) => w.slug)).not.toContain('awlxti59');
+    });
+
     it('falls back to start_at when Luma gives no end_at', () => {
         const noEnd: Workshop = { ...DEC_WORKSHOPS[0], end_at: undefined } as Workshop;
         expect(upcomingWorkshops(new Date('2026-12-03T19:59:59.999Z'), [noEnd])).toHaveLength(1);
