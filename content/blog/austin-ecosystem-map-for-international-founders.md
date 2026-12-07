@@ -1,6 +1,6 @@
 ---
 title: "Austin ecosystem map for international founders"
-description: "A peer sketch of the Austin startup scene for newcomers, and how they get warm intros."
+description: "A peer sketch of Station Austin, Capital Factory naming, IFN meetups, and how newcomers get warm intros without inventing a partner directory."
 date: 2026-10-07
 updated: null
 draft: true

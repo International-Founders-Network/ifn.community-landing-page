@@ -446,7 +446,7 @@
       ],
       "fallbackWidth": 1080,
       "sizes": "100vw",
-      "alt": "A wide circle of people seated in conversation across a daylit floor, several of them turned toward the camera and one standing at the back mid gesture, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
+      "alt": "A wide circle of people seated in conversation across a daylit floor, several of them turned toward the camera and one standing at the back mid gesture, with IFN meetup slides on screens and downtown Austin through a full height glass wall.",
       "loading": "eager",
       "fetchPriority": "high"
     },
@@ -561,7 +561,7 @@
         "NOTE FOR THE INTEGRATOR: this frame is 16:9 as before and its placement is unchanged, so the",
         "Suspense fallback height for the FounderStory section does not move in this round."
       ],
-      "alt": "Three people standing together in an open room, the one in the middle speaking with a raised hand, two of them holding drinks, with an IFN meetup slide on the screen behind them.",
+      "alt": "People standing together in an open room, the one in the middle speaking with a raised hand, some of them holding drinks, with an IFN meetup slide on the screen behind them.",
       "loading": "lazy",
       "fetchPriority": "auto"
     },
@@ -640,7 +640,7 @@
       ],
       "fallbackWidth": 960,
       "sizes": "(max-width: 639px) 100vw, 75vw",
-      "alt": "A circle of people talking across a wide open floor, photographed from behind the back row, with IFN meetup slides on two screens and downtown Austin through the windows.",
+      "alt": "A circle of people talking across a wide open floor, photographed from behind the back row, with IFN meetup slides on screens and downtown Austin through the windows.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -837,7 +837,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 33vw",
-      "alt": "An IFN meetup slide projected on a pull down screen in a quiet corner of the room, two potted plants beside it and the ceiling lights reflected in the polished floor.",
+      "alt": "An IFN meetup slide projected on a pull down screen in a quiet corner of the room, potted plants beside it and the ceiling lights reflected in the polished floor.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -883,7 +883,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 42vw",
-      "alt": "Two small groups of people talking across a large open room with rows of empty chairs around them, under a steel and ductwork ceiling, with lit IFN meetup slides on the screens and the city lights at the windows.",
+      "alt": "Small groups of people talking across a large open room with rows of empty chairs around them, under a steel and ductwork ceiling, with lit IFN meetup slides on the screens and the city lights at the windows.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -924,7 +924,7 @@
       ],
       "fallbackWidth": 704,
       "sizes": "(max-width: 639px) 100vw, 58vw",
-      "alt": "Three people standing and talking in an open room, two of them holding drinks, an IFN meetup slide on the screen behind them and another person standing further back beside the wall.",
+      "alt": "People standing and talking in an open room, some of them holding drinks, an IFN meetup slide on the screen behind them and another person standing further back beside the wall.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -968,7 +968,7 @@
       ],
       "fallbackWidth": 832,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A full circle of people seated in conversation on an open floor, several of them turned toward the camera, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
+      "alt": "People seated in a circle of chairs on an open floor, with International Founders Network slides on screens and city buildings through tall windows.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1156,7 +1156,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 33vw",
-      "alt": "Two leather armchairs set in front of a large illuminated wall emblem at night, an IFN meetup slide on a screen to each side, empty chairs across the polished floor and one person seated at the edge of the frame.",
+      "alt": "Leather armchairs set in front of a large illuminated wall emblem at night, an IFN meetup slide on a screen to each side, empty chairs across the polished floor and one person seated at the edge of the frame.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1309,7 +1309,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A speaker with a microphone facing a seated audience across an open floor, photographed from the back of the room, with a meetup slide on a screen and a wall emblem behind.",
+      "alt": "A speaker with a microphone stands in front of a large gear-shaped wall sign while people seated in rows listen, under industrial pendant lights.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1568,7 +1568,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people standing and talking in front of a wall of framed posters, one of them holding a drink.",
+      "alt": "People standing and talking in front of a wall of framed posters, one of them holding a drink.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1605,7 +1605,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people standing with arms crossed in conversation in front of framed posters on a grey wall.",
+      "alt": "People standing with arms crossed in conversation in front of framed posters on a grey wall.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1642,7 +1642,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people mid conversation in a room of hanging pendant lights, one gesturing with both hands, with other groups talking behind them.",
+      "alt": "People mid conversation in a room of hanging pendant lights, one gesturing with both hands, with other groups talking behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1716,7 +1716,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people facing the camera mid celebration in a meetup room, one seated with a laptop, others talking further back near framed posters.",
+      "alt": "People facing the camera mid celebration in a meetup room, one seated with a laptop, others talking further back near framed posters.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1794,7 +1794,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people talking across a counter in front of framed posters, with a leafy plant beside them.",
+      "alt": "People talking across a counter in front of framed posters, with a leafy plant beside them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2201,7 +2201,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with flags behind them.",
+      "alt": "Attendees standing together on a red carpet in front of a large gear-shaped wall sign, with flags on both sides.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2312,7 +2312,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "The host in a suit holds a microphone to open the evening beside an agenda slide, with the Capital Factory logo and a red carpet behind him.",
+      "alt": "A man in a navy suit and glasses stands at a podium with a microphone, next to a screen that reads agenda for today. People sit at round tables in the foreground. A large gear-shaped wall sign and an American flag stand on a red carpet behind him.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2460,7 +2460,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees seated at a table and one standing nearby, with a Connect to Wi-Fi poster on the wall behind them.",
+      "alt": "Attendees seated at a table and one standing nearby, with a Connect to Wi-Fi poster on the wall behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2497,7 +2497,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees at a table looking toward the speaker.",
+      "alt": "Attendees at a table looking toward the speaker.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2608,7 +2608,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A wider view of the room with attendees at several tables and a Baker Botts sign on a screen.",
+      "alt": "A wider view of the room with attendees at several tables and a sign on a screen.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2682,7 +2682,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A speaker in a blue polo holds a microphone and a phone in front of the agenda slide, the flags and the Capital Factory logo.",
+      "alt": "A man in a blue polo holds a microphone and a phone in front of a screen that reads agenda for today, with flags and a large gear-shaped wall sign behind him.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2756,7 +2756,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Four attendees in conversation around a table.",
+      "alt": "Attendees in conversation around a table.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2793,7 +2793,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking one on one, one of them wearing headphones around his neck.",
+      "alt": "Attendees talking one on one, one of them wearing headphones around his neck.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2830,7 +2830,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A wider view of the group photo, with an International Founders Network screen on the left and the Capital Factory logo behind the group.",
+      "alt": "Attendees standing together on a red carpet in front of a large gear-shaped wall sign, with an International Founders Network slide on a screen to the left and flags on both sides.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2871,7 +2871,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with a thank you slide, flags and screens on either side.",
+      "alt": "Meetup attendees standing in a row on a red carpet in front of a large gear-shaped wall sign, with flags beside them and thank-you slides on screens at both sides.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2986,7 +2986,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A speaker seated at a high table talks into a microphone, with two attendees standing nearby.",
+      "alt": "A speaker seated at a high table talks into a microphone, with attendees standing nearby.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3023,7 +3023,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Attendees at high tables listening, one seated and two standing, with empty tables in the foreground.",
+      "alt": "Attendees at high tables listening, one seated and others standing, with empty tables in the foreground.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3098,7 +3098,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "An attendee in a brown shirt speaks into a microphone at a high table, with a PAB and Station Austin screen behind him.",
+      "alt": "An attendee in a brown shirt speaks into a microphone at a high table, with a screen behind him.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3135,7 +3135,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "An attendee seated at a round table speaks into a microphone, with two other attendees behind him.",
+      "alt": "An attendee seated at a round table speaks into a microphone, with other attendees behind him.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3172,7 +3172,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking across a round wooden table, with a kitchen counter behind them.",
+      "alt": "Attendees talking across a round wooden table, with a kitchen counter behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3246,7 +3246,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking across a round table, one holding a phone.",
+      "alt": "Attendees talking across a round table, one holding a phone.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3283,7 +3283,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees in conversation at a round table, with empty tables stretching out behind them.",
+      "alt": "Attendees in conversation at a round table, with empty tables stretching out behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3320,7 +3320,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking one on one across a round table.",
+      "alt": "Attendees talking one on one across a round table.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3361,7 +3361,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking at a round table, with other conversations going on behind them.",
+      "alt": "Attendees talking at a round table, with other conversations going on behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3398,7 +3398,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees standing by a long table in a lounge area, facing the camera.",
+      "alt": "Attendees standing by a long table in a lounge area, facing the camera.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3435,7 +3435,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking at a round table in the foreground, with other attendees at tables behind them.",
+      "alt": "Attendees talking at a round table in the foreground, with other attendees at tables behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
