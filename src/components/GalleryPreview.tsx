@@ -285,7 +285,9 @@ function reveal(reduce: boolean | null, delay: number): MotionProps {
  */
 const LEAD_SLOTS: string[] = ['gallery-apr-group', 'gallery-apr-seated', 'gallery-apr-circle'];
 const STACKED_SLOTS: string[][] = [
-    ['gallery-apr-circle', 'gallery-apr-listening'],
+    // 2026-12-07: a current open-room conversation (pack v2 section 19) in place
+    // of a third look at the April circle the hero band already shows.
+    ['gallery-sep-talk', 'gallery-apr-circle'],
     ['gallery-feb-sign', 'gallery-jul-screen'],
 ];
 
@@ -359,7 +361,7 @@ export function GalleryPreview() {
                         the number of meetups there have been. The safe number of
                         numbers here is none. */}
                     <p className="mt-5 max-w-[62ch] text-[1.0625rem] leading-[1.6] text-muted">
-                        Photographs from the meetups in Austin. The rest are on the gallery page.
+                        Photos from IFN meetups in Austin. More on the gallery page.
                     </p>
                 </div>
 
@@ -432,7 +434,7 @@ export function GalleryPreview() {
                             to="/gallery"
                             className="inline-flex min-h-11 items-center rounded-none text-base font-medium text-ink underline decoration-rule underline-offset-4 transition-colors hover:decoration-ink focus-visible:outline-hidden focus-visible:[box-shadow:0_0_0_2px_var(--paper),0_0_0_4px_var(--ink)]"
                         >
-                            Meetup Photographs
+                            See meetup photos
                         </Link>
                     </div>
                 </div>

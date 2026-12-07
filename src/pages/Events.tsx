@@ -7,6 +7,8 @@ import { useEvents } from '../hooks/useEvents';
 import { EventCard, ExternalActionLink, type Event } from '../components/EventCard';
 import { LUMA_CALENDAR_URL } from '../data/socialLinks';
 import { upcomingWorkshops } from '../data/workshopsData';
+import { filterMatchLine } from '../lib/meetupCountCopy';
+import { Photo } from '../components/Photo';
 
 type WhenFilter = 'upcoming' | 'this-month' | 'past';
 type PlaceFilter = 'all' | 'austin' | 'elsewhere';
@@ -90,11 +92,11 @@ export function Events() {
     const count = visibleEvents.length;
     const summary = loading
         ? 'Loading the calendar.'
-        : `${count} ${count === 1 ? 'meetup' : 'meetups'} match these filters.`;
+        : filterMatchLine(count);
 
     return (
         <div className="pt-24 pb-20">
-            <section className="bg-band py-20 mb-16">
+            <section className="bg-band py-20">
                 <Container>
                     <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-10">
                         <div className="max-w-2xl">
@@ -106,9 +108,9 @@ export function Events() {
                                 Free monthly meetups in <Emphasis>Austin</Emphasis>
                             </h1>
                             <p className="text-xl text-muted leading-relaxed">
-                                International and immigrant founders. Structured one-to-ones. Station Austin.
-                                Dates live on Luma. That calendar is the source of truth. Free. No membership
-                                required to walk in.
+                                For international and immigrant founders. Short one-to-one talks, then an open
+                                room, at Station Austin. It is free. You do not need to be a member. Dates are
+                                on Luma.
                             </p>
                         </div>
 
@@ -147,6 +149,11 @@ export function Events() {
                 </Container>
             </section>
 
+            {/* The evening as conversations, not a stage: the /events band mirrors the
+                home hero band (2.4:1, full bleed, radius 0). It is the route's LCP at
+                desktop widths, so it is the one priority image here. */}
+            <Photo slot="events-band" sizes="100vw" priority className="mb-16" />
+
             <Container>
                 {isStale && !loading && (
                     <div
@@ -155,14 +162,14 @@ export function Events() {
                     >
                         <Info className="w-5 h-5 shrink-0 text-muted" aria-hidden="true" />
                         <p>
-                            Synced from Luma. That calendar is the source of truth.{' '}
+                            Dates can change.{' '}
                             <a
                                 href={LUMA_CALENDAR_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="font-semibold text-ink underline underline-offset-2 rounded-sm focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper"
                             >
-                                Open Luma
+                                See the latest on Luma
                                 <span className="sr-only"> (opens in a new tab)</span>
                             </a>
                             .
@@ -200,7 +207,7 @@ export function Events() {
                         <p className="text-ink text-lg font-semibold mb-2">Nothing here yet</p>
                         <p className="text-muted mb-8 max-w-md mx-auto">
                             {place === 'elsewhere'
-                                ? 'Every IFN meetup so far has been in Austin, Texas. That is the whole record, and we would rather show it than pad it.'
+                                ? 'Every IFN meetup so far has been in Austin, Texas.'
                                 : when === 'past'
                                     ? 'Our earlier meetups are not listed here. Luma keeps the full record.'
                                     : 'The next date is not published yet. New meetups appear on Luma first.'}
@@ -236,7 +243,7 @@ export function Events() {
                         <div className="relative">
                             <h2 className="text-3xl font-bold mb-4">Want a reminder?</h2>
                             <p className="text-muted max-w-xl mx-auto mb-8 text-lg">
-                                RSVP on Luma and you get their event emails. Or email{' '}
+                                Register on Luma to get its event emails. Questions? Email{' '}
                                 <a
                                     href="mailto:hello@ifn.community"
                                     className="font-semibold text-ink underline underline-offset-2"
@@ -255,7 +262,7 @@ export function Events() {
                                     to="/membership"
                                     className="inline-flex h-11 items-center justify-center rounded-xl px-5 text-sm font-bold text-ink underline underline-offset-4"
                                 >
-                                    Become a member (optional)
+                                    Become a member
                                 </Link>
                             </div>
                         </div>

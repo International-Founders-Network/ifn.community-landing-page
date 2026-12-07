@@ -105,7 +105,7 @@ function covers($: ReturnType<typeof load>) {
         .get();
 }
 
-const HERO_LINE = 'One problem per session, for international founders in Austin.';
+const HERO_LINE = 'One problem per session, for international founders in Austin and online.';
 
 const HOST_LINE =
     'IFN runs most sessions. To propose a practical 60 to 90 minute session, tell us the pillar, the problem you solve, and whether it is free, paid, or members-preferred.';
@@ -144,7 +144,7 @@ const STALE = [
     'in December',
 ];
 
-const HOME_MENTION = ['Workshops are also scheduled in Austin.', 'See dates and RSVP on the workshops page.'];
+const HOME_MENTION = ['Workshops are also scheduled, in Austin and online.', 'See dates and RSVP on the workshops page.'];
 const EVENTS_MENTION = 'Workshops are also scheduled. See dates on the workshops page.';
 
 describe('/workshops renders the synced Luma workshops', () => {
@@ -186,7 +186,7 @@ describe('/workshops renders the synced Luma workshops', () => {
             'Upcoming workshops',
             'What we cover',
             'Host a workshop',
-            'Members get better workshop access',
+            'Member pricing, when a workshop offers it',
         ]);
         expect(text).toContain(HOST_LINE);
         expect(text).toContain(MEMBERS_LINE);
@@ -220,7 +220,7 @@ describe('/workshops renders the synced Luma workshops', () => {
         const { text } = render(<Workshops />, '/workshops');
         expect(text).toContain('What we cover');
         expect(text).toContain('Host a workshop');
-        expect(text).toContain('Members get better workshop access');
+        expect(text).toContain('Member pricing, when a workshop offers it');
     });
 });
 
@@ -248,6 +248,27 @@ describe('auto-hide after each workshop ends', () => {
         expect(block.text().replace(/\s+/g, ' ').trim()).toBe('Upcoming workshops');
         expect(block.find('a')).toHaveLength(0);
         expect(block.find('img')).toHaveLength(0);
+    });
+
+    it('on Dec 6 2026 in Austin, the static render lists no past workshop (the Dec 3 bug)', () => {
+        // Noon America/Chicago (CST, UTC-6) on the day IFN Copy found the Dec 3
+        // session still under "Upcoming workshops" in the live static HTML.
+        const DEC_6_AUSTIN_NOON = new Date('2026-12-06T12:00:00-06:00');
+        at(DEC_6_AUSTIN_NOON);
+        const { $ } = render(<Workshops />, '/workshops');
+        expect(upcoming($).text()).not.toContain('Thu, Dec 3, 2026');
+        expect(registerLinks($)).toEqual([DEC_17_HREF]);
+        // Every card marked upcoming (what scripts/prerender.mjs checks) ends after now.
+        const marked = $('[data-listing-state="upcoming"]')
+            .map((_, node) => $(node).attr('data-listing-ends-at'))
+            .get();
+        expect(marked.length).toBeGreaterThan(0);
+        for (const iso of marked) expect(Date.parse(iso)).toBeGreaterThan(DEC_6_AUSTIN_NOON.getTime());
+    });
+
+    it('drops Dec 3 at 5:00 PM Austin wall time, its Luma end, not at a UTC day boundary', () => {
+        expect(upcomingWorkshops(new Date('2026-12-03T16:59:59-06:00')).map((w) => w.slug)).toContain('awlxti59');
+        expect(upcomingWorkshops(new Date('2026-12-03T17:00:00-06:00')).map((w) => w.slug)).not.toContain('awlxti59');
     });
 
     it('falls back to start_at when Luma gives no end_at', () => {
@@ -363,7 +384,7 @@ describe('meta and meetup data that must not move', () => {
         const seo = seoFor('/workshops');
         expect(seo.title).toBe('Workshops for international founders | IFN');
         expect(seo.description).toBe(
-            'Practical workshops for international founders in Austin. One problem per session: visas, banking, hiring, fundraising, and more. Dates and RSVP on Luma.',
+            'Practical workshops for international founders in Austin and online. One problem per session: visas, banking, hiring, fundraising. Dates and RSVP on Luma.',
         );
     });
 

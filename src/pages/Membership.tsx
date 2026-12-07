@@ -6,6 +6,7 @@ import { Button } from '../components/Button';
 import { ButtonLink } from '../components/ButtonLink';
 import { MEMBERSHIP_PRICE_STANDARD } from '../data/membershipData';
 import { LUMA_CALENDAR_URL } from '../data/socialLinks';
+import { Photo } from '../components/Photo';
 import {
     checkoutSessionStore,
     checkoutStatusUrl,
@@ -19,7 +20,7 @@ const PLAN_SLUG = 'founding-member';
 const GUEST_INCLUSIONS = [
     'Free monthly meetups in Austin (confirm dates on Luma)',
     'Open workshops when a session is open to guests',
-    'Public site resources you can browse anytime',
+    'The public site and the blog',
 ] as const;
 
 const MEMBER_INCLUSIONS = [
@@ -95,16 +96,16 @@ function MembershipNextStep({ check }: { check: MembershipCheck }) {
         case 'invite':
             return (
                 <div className="mt-6">
-                    <ButtonLink href={check.url} variant="primary" size="lg" className="shadow-lg">
-                        Join the Members Slack
+                    <ButtonLink href={check.url} variant="primary" size="lg">
+                        Join the private member channel
                     </ButtonLink>
                 </div>
             );
         case 'invite-pending':
             return (
                 <p className="mt-4 leading-relaxed text-muted">
-                    Your Slack invite is on its way. Email <HelloLink /> and we&apos;ll invite you
-                    within 1 business day.
+                    Your private member channel invite is on its way. If it does not arrive, email{' '}
+                    <HelloLink />.
                 </p>
             );
         case 'unverified':
@@ -201,10 +202,10 @@ export function Membership() {
 
     return (
         <div className="pt-24 pb-20">
-            <section className="relative mb-20 overflow-hidden bg-band py-20">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,var(--muted),transparent_70%)] opacity-10" />
-                <Container className="relative z-10">
-                    <div className="max-w-3xl">
+            <section className="mb-12 bg-band py-14 lg:py-12">
+                <Container>
+                    <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between">
+                    <div className="max-w-2xl">
                         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-muted">
                             Guest · Member · Founder in Residence
                         </p>
@@ -214,6 +215,24 @@ export function Membership() {
                         <p className="text-xl leading-relaxed text-muted">
                             Guest for free meetups. Member for year-round access. Founder in Residence when you want priority seats and warm intros. Application required.
                         </p>
+                        {/* Copy v4 A: phones only, jumps past the intro to the three tier cards. */}
+                        <a
+                            href="#tiers"
+                            className="mt-6 inline-flex min-h-11 items-center text-base font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper md:hidden"
+                        >
+                            Compare tiers
+                        </a>
+                    </div>
+                    {/* What the money joins: two founders at one table. Desktop LCP;
+                        on phones the same frame sits after the tier cards instead,
+                        so the cards stay first on a small screen. */}
+                    <Photo
+                        slot="gallery-nov-pair"
+                        sizes="(min-width: 1280px) 480px, 38vw"
+                        priority
+                        only="desktop"
+                        className="w-full max-w-[480px] shrink-0 lg:w-[38%]"
+                    />
                     </div>
                 </Container>
             </section>
@@ -262,7 +281,7 @@ export function Membership() {
                 <>
                     <Container className="mb-16">
                         {/* Guest | Member | FiR: exactly three tier cards. */}
-                        <div className="grid items-stretch gap-8 md:grid-cols-3">
+                        <div id="tiers" className="grid scroll-mt-28 items-stretch gap-8 md:grid-cols-3">
                             {/* Guest */}
                             <div className="flex h-full flex-col rounded-2xl border border-rule bg-paper p-8">
                                 <p className={EYEBROW_ROW} aria-hidden="true">
@@ -292,13 +311,15 @@ export function Membership() {
 
                             {/* Member (default / emphasized) */}
                             <div className="flex h-full flex-col rounded-2xl border border-ink bg-paper p-8 shadow-lg ring-1 ring-ink">
-                                <p className={EYEBROW_ROW}>Popular</p>
+                                <p className={EYEBROW_ROW} aria-hidden="true">
+                                    &nbsp;
+                                </p>
                                 <h2 className={TITLE_ROW}>Member</h2>
                                 <p className={PRICE_ROW}>{MEMBERSHIP_PRICE_STANDARD}/year</p>
                                 <p className={PRICE_DETAIL_ROW}>Plus applicable sales tax</p>
                                 <hr className={CARD_RULE} />
                                 <p className={BLURB_ROW}>
-                                    Year-round IFN. Channel, call, and member resources.
+                                    For the weeks between meetups.
                                 </p>
                                 <InclusionList items={MEMBER_INCLUSIONS} />
                                 <div className="mt-auto pt-8">
@@ -326,7 +347,7 @@ export function Membership() {
                                 <hr className={CARD_RULE} />
                                 <p className={BLURB_ROW}>
                                     Priority workshop seats, capped warm intros, one co-host
-                                    slot per year. Seats limited.
+                                    slot per year.
                                 </p>
                                 <InclusionList items={FIR_INCLUSIONS} />
                                 <div className="mt-auto pt-8">
@@ -358,10 +379,12 @@ export function Membership() {
                         <p className="mx-auto mt-8 max-w-2xl text-center text-sm leading-relaxed text-muted">
                             Billed yearly through Stripe. Applicable sales tax is added at checkout. Cancel anytime.
                         </p>
+                        <Photo slot="gallery-nov-pair" sizes="100vw" only="mobile" className="mt-12" />
                     </Container>
 
                     <Container className="mb-16">
-                        <div className="mx-auto max-w-2xl rounded-2xl border border-rule bg-paper p-8">
+                        <div className="mx-auto grid max-w-5xl items-start gap-8 md:grid-cols-2">
+                        <div className="border border-rule bg-paper p-8">
                             <h2 className="text-xl font-bold text-ink">After you join</h2>
                             <ol className="mt-4 list-decimal space-y-2 pl-5 leading-relaxed text-muted">
                                 <li>You&apos;ll get a receipt from Stripe.</li>
@@ -372,6 +395,12 @@ export function Membership() {
                                 </li>
                                 <li>Cancel anytime in Stripe, or email hello@ifn.community.</li>
                             </ol>
+                        </div>
+                        {/* Between meetups is people who already know each other. */}
+                        <div className="grid grid-cols-2 gap-3">
+                            <Photo slot="gallery-oct-conversation" sizes="(min-width: 768px) 240px, 50vw" />
+                            <Photo slot="gallery-nov-tables" sizes="(min-width: 768px) 240px, 50vw" />
+                        </div>
                         </div>
                     </Container>
                 </>

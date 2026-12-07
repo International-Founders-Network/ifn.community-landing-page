@@ -71,7 +71,11 @@ preload(heroBandPreloadHref, {
  *  fact. It is the light rung of the weight ladder instead. */
 const WORDS = ['International', 'Global', 'Immigrant'] as const;
 
-const WORD_INTERVAL_MS = 3000;
+/** One pass through the three words, then the headline settles on WORDS[0].
+ *  Since 2026-12-07 the rotation stops: an endless rotation is auto-updating
+ *  content with no pause control, which WCAG 2.2.2 allows only if it ends within
+ *  five seconds. Three steps at 1600ms is 4.8s, ending back on "International". */
+const WORD_INTERVAL_MS = 1600;
 
 export function Hero({ onJoinClick }: HeroProps) {
     const prefersReducedMotion = useReducedMotion();
@@ -85,8 +89,11 @@ export function Hero({ onJoinClick }: HeroProps) {
     useEffect(() => {
         if (prefersReducedMotion) return;
 
+        let steps = 0;
         const timer = setInterval(() => {
+            steps += 1;
             setIndex((prev) => (prev + 1) % WORDS.length);
+            if (steps >= WORDS.length) clearInterval(timer);
         }, WORD_INTERVAL_MS);
 
         return () => clearInterval(timer);
@@ -206,7 +213,13 @@ export function Hero({ onJoinClick }: HeroProps) {
                             subtext below carry the repositioning instead. Every
                             number in this comment is therefore the original
                             measurement, still current, rather than a re-measured
-                            one. */}
+                            one.
+
+                            SUPERSEDED 2026-12-07: the tail changed to "help each
+                            other" per copy pack v2 block 1.1 (founder approved).
+                            The line counts above were taken with the old tail
+                            and must be re-measured for all three rotating words
+                            (the lead will measure). */}
                         <h1 className="mt-6 text-ink font-medium text-[clamp(2.75rem,6vw,5.25rem)] leading-[0.95] tracking-[-0.025em]">
                             Where{' '}
                             {/* THE SLOT.
@@ -288,8 +301,7 @@ export function Hero({ onJoinClick }: HeroProps) {
                                     </AnimatePresence>
                                 </span>
                             </span>{' '}
-                            <span className="font-extrabold">Founders</span> Connect, Grow, and
-                            Succeed
+                            <span className="font-extrabold">Founders</span> help each other
                         </h1>
 
                         {/* THE 7fr / 5fr SPLIT.
@@ -374,13 +386,18 @@ export function Hero({ onJoinClick }: HeroProps) {
                                     ValueProps and in the FAQ, where there is
                                     measure for it.
 
+                                    SUPERSEDED 2026-12-07: this subtext changed
+                                    per copy pack v2 block 1.3, and the hero H1
+                                    tail changed per block 1.1. The line counts
+                                    above predate both and must be re-measured
+                                    (the lead will measure).
+
                                     --ink rather than --muted: this is primary
                                     body copy, not a caption, and it measures
                                     17.965 on --paper in both modes. */}
                                 <p className="mt-6 max-w-[65ch] text-lg leading-relaxed text-ink">
-                                    Visas, U.S. banking, hiring, fundraising. Practical answers and
-                                    introductions from founders who have done it, starting in
-                                    Austin.
+                                    Visas, U.S. banking, hiring, fundraising. Answers and intros
+                                    from founders who have done it, starting in Austin.
                                 </p>
 
                                 <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">

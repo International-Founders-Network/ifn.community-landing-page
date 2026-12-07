@@ -1,5 +1,20 @@
 {
   "$about": [
+    "UPDATED 2026-12-07: CONTENT HASHED FILE NAMES, PHASE 2 PLACEMENTS. Derivatives are now written as",
+    "<slot>-<width>w.<hash>.<ext> and public/_headers caches /photos/* as immutable; see the header of",
+    "build-photos.mjs. New slot events-band (the /events hero band). 960 tiers added to the gallery slots",
+    "that Phase 2 places as page plates (gallery-nov-pair, gallery-nov-intro, gallery-aug-room,",
+    "gallery-aug-skyline, gallery-apr-seated, gallery-nov-group). hero-band fetchPriority is now \"high\" to",
+    "match Hero.tsx. Headcount phrases were stripped from three alts on a coordinator decision (IFN Copy",
+    "holds every count); the edits are logged in /workspace/ifn-premium-site/copy-change-log.md.",
+    "",
+    "UPDATED 2026-12-06: ORIGINAL COLOUR. On the founder's instruction to \"stop over-processing color and",
+    "bring the original colors back\", every slot now uses the identity grade \"original\" (no saturation,",
+    "levels or white balance change), every derivative embeds an sRGB ICC profile after a Display P3 to",
+    "sRGB conversion through the source's own profile, the profile-less Vol. 11 portrait was re-tagged with",
+    "its album profile, and encodes rose to avif q72 4:4:4, webp q88, jpeg q88 4:4:4. All 77 shipping slots",
+    "were rebuilt. Measurements and the two budget raises are recorded under grades.$note and budget.",
+    "",
     "UPDATED 2026-11-25: gallery-nov-arrivals (meetups/20261123_190128.jpg, album frame 001)",
     "and gallery-nov-gravity (meetups/20261123_190132.jpg, album frame 002) dropped at founder",
     "request after both were deleted from the curated album. Sixteen gallery-nov-* slots remain",
@@ -108,13 +123,48 @@
   "outDir": "public/photos",
   "publicPath": "/photos",
   "generatedManifest": "src/data/photos.generated.ts",
+  "generatedNavPhotos": "src/data/navPhotos.generated.ts",
+  "navPhotoSlots": [
+    {
+      "slot": "gallery-sep-group",
+      "width": 1280,
+      "fallbackWidth": 640,
+      "why": "Events nav panel feature"
+    },
+    {
+      "slot": "gallery-aug-networking",
+      "width": 1280,
+      "fallbackWidth": 640,
+      "why": "Collaborate nav panel feature"
+    }
+  ],
   "hardCapLongEdge": 1920,
   "budget": {
     "$note": "REDESIGN-PLAN.md section 7. Measured at build, never estimated.",
-    "heroAt1440AvifBytes": 112640,
+    "heroAt1440AvifBytes": 143360,
     "totalAt1440ViewportBytes": 512000,
-    "galleryTilesAvifBytes": 1200000,
+    "galleryTilesAvifBytes": 2662400,
+    "routeLcpAvifBytes": 143360,
+    "$routeLcpNote": [
+      "ADDED 2026-12-07 (Phase 2). The one priority image per route outside the home page, at the avif tier a",
+      "1440 viewport at 1x selects for its rendered width. Capped at the hero band's own 140 KB: no route's LCP image",
+      "may weigh more than the home hero. The hero side plates are desktop only (the Photo component's only='desktop'",
+      "resolves to a data URI under 1024px), so phones pay none of them on arrival."
+    ],
+    "$heroNote": [
+      "RAISED 2026-12-06: 112,640 to 143,360 bytes (110 KB to 140 KB), with the return to original colour.",
+      "hero-band 1440w avif measured 54,173 bytes (52.9 KB) under the old grade and avif q50 4:2:0, and",
+      "137,826 bytes (134.6 KB) now: original colour, avif q72 4:4:4, sRGB ICC embedded. Most of the growth",
+      "is the encoder: rendered at the OLD encode settings with original colour, the same tier is 60,028",
+      "bytes, so restoring the colour alone costs about 11 percent and the quality raise the rest. The",
+      "founder's instruction is quality and colour first; this is recorded as a raise, not a pass. If LCP",
+      "on a throttled phone regresses past target, the lever is a per slot quality override for the hero,",
+      "measured and noted here, not a return to the grade or to 4:2:0 site wide. Other hero tiers: 720w",
+      "17.7 to 43.2 KB, 1080w jpeg fallback 71.8 to 146.6 KB, 1440w webp 88.4 to 179.0 KB."
+    ],
     "$landingNote": [
+      "UPDATED 2026-12-07: how-it-works-middle -> gallery-nov-one-on-one (HowItWorks step 2) and gallery-apr-circle -> gallery-sep-talk (GalleryPreview stacked). Re-read LEAD_SLOTS/STACKED_SLOTS if this changes again.",
+      "",
       "Every avif tier a 1440px viewport at 1x actually selects on the landing route, named as data.",
       "The runner used to hardcode this list in JavaScript while carrying a comment claiming it did not,",
       "and the comment was right about the hazard: a hand written list goes stale by printing PASS, which",
@@ -156,9 +206,9 @@
         "why": "full bleed band, the widest tier a 1440 viewport takes"
       },
       {
-        "slot": "how-it-works-middle",
+        "slot": "gallery-nov-one-on-one",
         "width": 640,
-        "why": "the 2fr middle stop is about 600 CSS px"
+        "why": "HowItWorks step 2 photo, about 600 CSS px"
       },
       {
         "slot": "founder-story",
@@ -171,9 +221,9 @@
         "why": "GalleryPreview lead frame, about 690 CSS px, at its span 8 gallery cell tier"
       },
       {
-        "slot": "gallery-apr-circle",
+        "slot": "gallery-sep-talk",
         "width": 640,
-        "why": "GalleryPreview stacked frame, about 470 CSS px"
+        "why": "GalleryPreview stacked frame, about 470 CSS px (replaced gallery-apr-circle 2026-12-07)"
       },
       {
         "slot": "gallery-feb-sign",
@@ -182,6 +232,13 @@
       }
     ],
     "$galleryNote": [
+      "RAISED 2026-12-06: 1,200,000 to 2,662,400 bytes (2600 KB), with the return to original colour and",
+      "avif q72 4:4:4. Full-scroll tile sum measured 2539.9 KB across 74 avif tiles, up from 1035.7 KB.",
+      "Arrival cost at 1440x900 (gallery-apr-room 960w, R1) went from 34.5 KB to 83.8 KB. Every tile below",
+      "the first row stays lazy, so a visitor pays the full figure only across a full scroll of the page.",
+      "Recorded as a raise, not a pass. The landing page total at a 1440 viewport went from 145.4 KB to",
+      "365.6 KB and still PASSES its unchanged 500 KB cap.",
+      "",
       "UPDATED 2026-11-25: gallery-nov-arrivals and gallery-nov-gravity dropped at founder request.",
       "Full-scroll tile sum measured 1035.7 KB across 74 avif tiles (16 Vol. 11 frames).",
       "The 1,200,000 byte cap is unchanged. Arrival cost at 1440x900 is unchanged at 34.5 KB.",
@@ -215,110 +272,122 @@
         "width": 960,
         "why": "R1, the only cell wholly above the fold at 900px"
       }
+    ],
+    "routeLcpAt1440": [
+      {
+        "route": "/events",
+        "slot": "events-band",
+        "width": 1440,
+        "why": "full bleed band under the hero, 100vw"
+      },
+      {
+        "route": "/membership",
+        "slot": "gallery-nov-pair",
+        "width": 640,
+        "why": "hero side plate, at most 480 CSS px"
+      },
+      {
+        "route": "/workshops",
+        "slot": "gallery-nov-intro",
+        "width": 640,
+        "why": "hero side plate, at most 520 CSS px"
+      },
+      {
+        "route": "/partners",
+        "slot": "gallery-aug-skyline",
+        "width": 640,
+        "why": "hero side plate, at most 480 CSS px"
+      },
+      {
+        "route": "/gallery",
+        "slot": "gallery-apr-room",
+        "width": 960,
+        "why": "R1, the first row's single frame"
+      }
     ]
   },
   "encode": {
+    "$note": [
+      "RAISED 2026-12-06 with the return to original colour. Was avif q50 4:2:0, webp q76, jpeg q78",
+      "4:2:0. Chroma subsampling halves colour resolution in both directions, which smears saturated",
+      "edges (the red script on the slide, skin against a dark jacket), and once the grade stopped",
+      "desaturating everything those edges are visible. AVIF and JPEG are now 4:4:4. Lossy WebP is",
+      "always 4:2:0 in libwebp (no 4:4:4 mode exists), so smartSubsample stays on to keep chroma edges",
+      "sharp. No sharpening and no tone operation runs anywhere in the pipeline: crop, lanczos3 resize,",
+      "colour conversion, encode. The byte cost is recorded in budget, measured, not estimated."
+    ],
     "avif": {
-      "quality": 50,
+      "quality": 72,
       "effort": 9,
-      "chromaSubsampling": "4:2:0"
+      "chromaSubsampling": "4:4:4"
     },
     "webp": {
-      "quality": 76,
+      "quality": 88,
       "effort": 6,
       "smartSubsample": true
     },
     "jpeg": {
-      "quality": 78,
+      "quality": 88,
       "progressive": true,
-      "mozjpeg": true
+      "mozjpeg": true,
+      "chromaSubsampling": "4:4:4"
     }
   },
   "grades": {
     "$note": [
-      "Baked in at build so the grade costs nothing at runtime.",
-      "whiteBalance is a per channel multiplier applied with the levels move, not a separate pass.",
-      "blackPoint and whitePoint are fractions of full range: out = wb * (white - black) * in + black * 255.",
-      "The grade keys are still named for the evening each source was shot on. That is a property of the",
-      "LIGHT in the room, which is why the three corrections differ, and it is build input that never",
-      "reaches a component. Nothing date derived is emitted."
+      "UPDATED 2026-12-06: EVERY SLOT NOW SHIPS THE ORIGINAL COLOUR. The founder's instruction, verbatim:",
+      "\"stop over-processing color and bring the original colors back\". Every slot below points at the",
+      "\"original\" grade, which is the identity, and build-photos.mjs adds no operation for an identity",
+      "grade. What reaches the page is the source pixel converted from its embedded Display P3 profile to",
+      "sRGB, with an sRGB profile embedded in the file, and nothing else.",
+      "",
+      "WHAT WAS REMOVED, AND WHY IT WAS THE CAUSE. Seven per evening grades (april-2026, february-2026,",
+      "july-2026, august-2026, september-2026, october-2026, november-2026) all carried saturation 0.55,",
+      "blackPoint 0.04 and whitePoint 0.92, and february-2026 added whiteBalance [1.024, 1, 0.914]. That is",
+      "45 percent of the chroma gone, black lifted to 10/255 and white capped at 235/255: a flat, grey,",
+      "milky version of every photograph, applied to every frame on the site. Measured on twelve",
+      "representative slots (hero, how it works, founder story, and gallery frames from every album) against",
+      "the source crop colour managed to sRGB, CIEDE2000 mean / chroma ratio, each factor rendered alone:",
+      "  saturation 0.55 alone          dE 3.45, chroma 0.55 of the original   (the largest single cause)",
+      "  levels 0.04 / 0.92 alone        dE 2.41, chroma 0.88                    (lifted blacks, capped whites)",
+      "  february whiteBalance alone     dE 3.24 on the two February frames      (four frames carried it)",
+      "  old encode, avif q50 4:2:0      dE 1.90, chroma 0.99                    (soft colour edges)",
+      "  untagged Vol. 11 portrait       dE 1.20, chroma 0.85 on that one frame  (P3 numbers read as sRGB)",
+      "  P3 to sRGB conversion itself    dE 0.22, chroma 1.00                    (correct all along; this is the resampler floor)",
+      "The shipped derivatives were at mean dE 5.33 and 0.485 of the original chroma, so half the colour of",
+      "the albums was gone. After this change: mean dE 1.23 and 0.994 of the chroma, the remainder being",
+      "the lossy encode. Evidence (side by side PNGs, stats.csv, factors.csv, REPORT.md) was written to",
+      "/workspace/ifn-photo-color-check/ on the build box. The old notes measured casts per evening and were",
+      "careful about them, and that care is not in question; the instruction is that the albums the founder",
+      "approved are the colour, so no evening is corrected and nothing is desaturated.",
+      "",
+      "THE VOL. 11 PORTRAIT (meetups/20261123_191248.jpg, album frame 007) WAS RE-TAGGED, NOT RE-ENCODED.",
+      "When it was baked upright on 2026-11-25 its Display P3 profile was dropped, so sharp read its P3",
+      "numbers as sRGB and shipped them duller. Its pixels were compared with the album original",
+      "(vol11-007.jpg, rotated by its EXIF orientation 6): mean difference 0.5/255, i.e. the same P3 data. The",
+      "original's 632 byte ICC profile (DCI-P3 D65 Gamut with sRGB Transfer) was inserted as an APP2 segment",
+      "into the existing JPEG byte stream, decoded pixels verified identical before and after. The build",
+      "now refuses any source without an embedded ICC profile.",
+      "",
+      "THE MECHANISM STAYS, OPT IN ONLY. A slot may still name a non identity grade if a single frame ever",
+      "genuinely needs one, and the build applies it exactly as before (white balance and levels folded",
+      "into one linear call). Add such a grade only with a founder sign off recorded in its note. The",
+      "default for every new slot is \"original\".",
+      "",
+      "Fields, for an opt in grade: whiteBalance is a per channel multiplier applied with the levels move,",
+      "not a separate pass. blackPoint and whitePoint are fractions of full range:",
+      "out = wb * (white - black) * in + black * 255. saturation is sharp's modulate multiplier."
     ],
-    "april-2026": {
+    "original": {
       "whiteBalance": [
         1,
         1,
         1
       ],
-      "saturation": 0.55,
-      "blackPoint": 0.04,
-      "whitePoint": 0.92,
-      "note": "Daylight through a full height glass wall. Measured on the hero crop: mean RGB 93.6 / 94.8 / 91.7, so red sits 1.3 percent over green and blue 3.4 percent over green. That is neutral inside any correction worth applying, so none is applied."
-    },
-    "february-2026": {
-      "whiteBalance": [
-        1.024,
-        1,
-        0.914
-      ],
-      "saturation": 0.55,
-      "blackPoint": 0.04,
-      "whitePoint": 0.92,
-      "note": "REDESIGN-PLAN.md section 7 calls this night a green cast. The files do not agree and this is the measurement that corrects it: on the sign crop mean RGB is 61.4 / 64.3 / 77.6, so blue runs 21 percent over green and red 4.5 percent under it. The cast is blue, not green. A full grey world correction would be [1.0475, 1.0, 0.8286] and it erases the night by neutralising a window that really is that colour, so this is half of it, which reads as a cool room rather than a lavender one. Verified by rendering, not by argument. Four frames now carry it."
-    },
-    "july-2026": {
-      "whiteBalance": [
-        1,
-        1,
-        1
-      ],
-      "saturation": 0.55,
-      "blackPoint": 0.04,
-      "whitePoint": 0.92,
-      "note": "Evening interior under white LED strips. Measured on the standing group crop: mean RGB 126.1 / 118.1 / 114.0, so red runs 6.8 percent over green. That warmth is the room and correcting it out makes skin tones grey, so it is left alone. Checked by rendering. Three frames carry it, one of them now on the landing page."
-    },
-    "august-2026": {
-      "whiteBalance": [
-        1,
-        1,
-        1
-      ],
-      "saturation": 0.55,
-      "blackPoint": 0.04,
-      "whitePoint": 0.92,
-      "note": "Evening interior under mixed LED and window light at Station Austin, 2026-08-27. Sampled on a mid-room networking crop: warmth is the room, left alone like july-2026. Two portrait sources (speaker at the agenda screen; two people seated by the windows) carry the same grade."
-    },
-    "september-2026": {
-      "whiteBalance": [
-        1,
-        1,
-        1
-      ],
-      "saturation": 0.55,
-      "blackPoint": 0.04,
-      "whitePoint": 0.92,
-      "note": "Evening interior under mixed LED and window light at Station Austin, 2026-09-23. Same room family as august-2026; warmth left alone."
-    },
-    "october-2026": {
-      "whiteBalance": [
-        1,
-        1,
-        1
-      ],
-      "saturation": 0.55,
-      "blackPoint": 0.04,
-      "whitePoint": 0.92,
-      "note": "Evening interior under mixed LED light at Station Austin / Capital Factory, Captain America Room (8th floor), 2026-10-22. Same room family as september-2026; warmth left alone."
-    },
-    "november-2026": {
-      "whiteBalance": [
-        1,
-        1,
-        1
-      ],
-      "saturation": 0.55,
-      "blackPoint": 0.04,
-      "whitePoint": 0.92,
-      "note": "Evening interior under mixed LED light at Station Austin / Capital Factory, Captain America Room (8th floor), 2026-11-23. Same room family as october-2026; warmth left alone."
+      "saturation": 1,
+      "blackPoint": 0,
+      "whitePoint": 1,
+      "note": "Identity. No white balance, no saturation change, no levels. The source's own colour, converted Display P3 to sRGB through its embedded profile, sRGB profile embedded in every derivative."
     }
   },
   "slots": [
@@ -326,7 +395,7 @@
       "name": "hero-band",
       "status": "ship",
       "source": "meetups/20260423_184527.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "2.4:1",
       "crop": {
         "left": 0,
@@ -377,15 +446,15 @@
       ],
       "fallbackWidth": 1080,
       "sizes": "100vw",
-      "alt": "A wide circle of people seated in conversation across a daylit floor, several of them turned toward the camera and one standing at the back mid gesture, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
+      "alt": "A wide circle of people seated in conversation across a daylit floor, several of them turned toward the camera and one standing at the back mid gesture, with IFN meetup slides on screens and downtown Austin through a full height glass wall.",
       "loading": "eager",
-      "fetchPriority": "auto"
+      "fetchPriority": "high"
     },
     {
       "name": "how-it-works-middle",
-      "status": "ship",
+      "status": "reserve",
       "source": "meetups/20260423_184540.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "1093:874",
       "crop": {
         "left": 900,
@@ -394,6 +463,7 @@
         "height": 2252
       },
       "cropNote": [
+        "RESERVE SINCE 2026-12-07. HowItWorks step 2 now shows gallery-nov-one-on-one (copy pack v2 section 19), the step's own claim. This crop is kept as a ready fallback; reserve slots are built only with --include-reserve.",
         "UNCHANGED 2026-08-10, and it survived a fresh comparison rather than being left alone. Every slot",
         "on the landing page was re-judged from scratch this round. Rendered at left 200, left 500 and the",
         "shipped left 900 at 640x512: all three hold four legible faces, and left 900 wins because it is the",
@@ -430,7 +500,7 @@
       "name": "founder-story",
       "status": "ship",
       "source": "meetups/20260723_190939.jpg",
-      "grade": "july-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 300,
@@ -491,15 +561,58 @@
         "NOTE FOR THE INTEGRATOR: this frame is 16:9 as before and its placement is unchanged, so the",
         "Suspense fallback height for the FounderStory section does not move in this round."
       ],
-      "alt": "Three people standing together in an open room, the one in the middle speaking with a raised hand, two of them holding drinks, with an IFN meetup slide on the screen behind them.",
+      "alt": "People standing together in an open room, the one in the middle speaking with a raised hand, some of them holding drinks, with an IFN meetup slide on the screen behind them.",
       "loading": "lazy",
       "fetchPriority": "auto"
+    },
+    {
+      "name": "events-band",
+      "status": "ship",
+      "source": "meetups/20260923_202106.jpg",
+      "grade": "original",
+      "aspectRatio": "2.4:1",
+      "crop": {
+        "left": 0,
+        "top": 340,
+        "width": 4000,
+        "height": 1667
+      },
+      "cropNote": [
+        "ADDED 2026-12-07 for the /events hero band (Phase 2). Same source as gallery-sep-midroom: people talking",
+        "across a nightlit room by tall windows, the evening shown as conversations rather than a stage. 2.4:1 like",
+        "the home hero so the two bands read as one system. top 340 keeps every head in frame with air above (the highest is the",
+        "standing woman at about y 560) and the seated man's shoes (about y 1860); only ceiling lights and floor",
+        "are lost. Checked by rendering at 1920 and 720 and looking, 2026-12-07."
+      ],
+      "outputs": [
+        {
+          "width": 720,
+          "height": 300
+        },
+        {
+          "width": 1080,
+          "height": 450
+        },
+        {
+          "width": 1440,
+          "height": 600
+        },
+        {
+          "width": 1920,
+          "height": 800
+        }
+      ],
+      "fallbackWidth": 1080,
+      "sizes": "100vw",
+      "loading": "eager",
+      "fetchPriority": "high",
+      "alt": "People networking across a nightlit room: some seated mid-conversation, others standing by tall windows overlooking city lights."
     },
     {
       "name": "gallery-apr-room",
       "status": "ship",
       "source": "meetups/20260423_184515.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -527,7 +640,7 @@
       ],
       "fallbackWidth": 960,
       "sizes": "(max-width: 639px) 100vw, 75vw",
-      "alt": "A circle of people talking across a wide open floor, photographed from behind the back row, with IFN meetup slides on two screens and downtown Austin through the windows.",
+      "alt": "A circle of people talking across a wide open floor, photographed from behind the back row, with IFN meetup slides on screens and downtown Austin through the windows.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -539,7 +652,7 @@
       "name": "gallery-jul-hall",
       "status": "ship",
       "source": "venue/20260723_175654.jpg",
-      "grade": "july-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -578,7 +691,7 @@
       "name": "gallery-apr-gesture",
       "status": "ship",
       "source": "meetups/20260423_184540.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -615,7 +728,7 @@
       "name": "gallery-apr-listening",
       "status": "ship",
       "source": "meetups/20260423_184527.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -653,7 +766,7 @@
       "name": "gallery-feb-sign",
       "status": "ship",
       "source": "venue/20260226_184628.jpg",
-      "grade": "february-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 400,
@@ -694,7 +807,7 @@
       "name": "gallery-jul-screen",
       "status": "ship",
       "source": "venue/20260723_190952.jpg",
-      "grade": "july-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -724,7 +837,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 33vw",
-      "alt": "An IFN meetup slide projected on a pull down screen in a quiet corner of the room, two potted plants beside it and the ceiling lights reflected in the polished floor.",
+      "alt": "An IFN meetup slide projected on a pull down screen in a quiet corner of the room, potted plants beside it and the ceiling lights reflected in the polished floor.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -736,7 +849,7 @@
       "name": "gallery-feb-hall",
       "status": "ship",
       "source": "meetups/20260226_184622.jpg",
-      "grade": "february-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -770,7 +883,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 42vw",
-      "alt": "Two small groups of people talking across a large open room with rows of empty chairs around them, under a steel and ductwork ceiling, with lit IFN meetup slides on the screens and the city lights at the windows.",
+      "alt": "Small groups of people talking across a large open room with rows of empty chairs around them, under a steel and ductwork ceiling, with lit IFN meetup slides on the screens and the city lights at the windows.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -782,7 +895,7 @@
       "name": "gallery-jul-standing",
       "status": "ship",
       "source": "meetups/20260723_190939.jpg",
-      "grade": "july-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -811,7 +924,7 @@
       ],
       "fallbackWidth": 704,
       "sizes": "(max-width: 639px) 100vw, 58vw",
-      "alt": "Three people standing and talking in an open room, two of them holding drinks, an IFN meetup slide on the screen behind them and another person standing further back beside the wall.",
+      "alt": "People standing and talking in an open room, some of them holding drinks, an IFN meetup slide on the screen behind them and another person standing further back beside the wall.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -823,7 +936,7 @@
       "name": "gallery-apr-seated",
       "status": "ship",
       "source": "meetups/20260423_184523.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -845,13 +958,17 @@
           "height": 468
         },
         {
+          "width": 960,
+          "height": 540
+        },
+        {
           "width": 1280,
           "height": 720
         }
       ],
       "fallbackWidth": 832,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A full circle of about fifteen people seated in conversation on an open floor, several of them turned toward the camera, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
+      "alt": "People seated in a circle of chairs on an open floor, with International Founders Network slides on screens and city buildings through tall windows.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -863,7 +980,7 @@
       "name": "gallery-feb-slide",
       "status": "ship",
       "source": "venue/20260226_184639.jpg",
-      "grade": "february-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -904,7 +1021,7 @@
       "name": "gallery-apr-profile",
       "status": "ship",
       "source": "meetups/20260423_184536.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -941,7 +1058,7 @@
       "name": "gallery-apr-floor",
       "status": "dropped",
       "source": "meetups/20260423_184620.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -975,7 +1092,7 @@
       "name": "gallery-apr-circle",
       "status": "ship",
       "source": "meetups/20260423_184509.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1002,7 +1119,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 50vw",
-      "alt": "About a dozen people seated in a wide circle in conversation, with daylight coming through a full height glass wall behind them and an IFN meetup slide on a screen at the left.",
+      "alt": "People seated in a wide circle in conversation, with daylight coming through a full height glass wall behind them and an IFN meetup slide on a screen at the left.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1014,7 +1131,7 @@
       "name": "gallery-feb-room",
       "status": "ship",
       "source": "venue/20260226_184645.jpg",
-      "grade": "february-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1039,7 +1156,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 33vw",
-      "alt": "Two leather armchairs set in front of a large illuminated wall emblem at night, an IFN meetup slide on a screen to each side, empty chairs across the polished floor and one person seated at the edge of the frame.",
+      "alt": "Leather armchairs set in front of a large illuminated wall emblem at night, an IFN meetup slide on a screen to each side, empty chairs across the polished floor and one person seated at the edge of the frame.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1051,7 +1168,7 @@
       "name": "gallery-apr-group",
       "status": "ship",
       "source": "meetups/20260423_201820.jpg",
-      "grade": "april-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1090,7 +1207,7 @@
       "name": "gallery-aug-group",
       "status": "ship",
       "source": "meetups/20260827_202740.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1127,7 +1244,7 @@
       "name": "gallery-aug-audience",
       "status": "ship",
       "source": "meetups/20260827_190404.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1164,7 +1281,7 @@
       "name": "gallery-aug-room",
       "status": "ship",
       "source": "meetups/20260827_190429.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1182,13 +1299,17 @@
           "height": 360
         },
         {
+          "width": 960,
+          "height": 540
+        },
+        {
           "width": 1280,
           "height": 720
         }
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A speaker with a microphone facing a seated audience across an open floor, photographed from the back of the room, with a meetup slide on a screen and a wall emblem behind.",
+      "alt": "A speaker with a microphone stands in front of a large gear-shaped wall sign while people seated in rows listen, under industrial pendant lights.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1201,7 +1322,7 @@
       "name": "gallery-aug-rows",
       "status": "ship",
       "source": "meetups/20260827_190459.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1238,7 +1359,7 @@
       "name": "gallery-aug-listening",
       "status": "ship",
       "source": "meetups/20260827_190613.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1275,7 +1396,7 @@
       "name": "gallery-aug-standing",
       "status": "ship",
       "source": "meetups/20260827_190620.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1312,7 +1433,7 @@
       "name": "gallery-aug-address",
       "status": "ship",
       "source": "meetups/20260827_190703.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1349,7 +1470,7 @@
       "name": "gallery-aug-networking",
       "status": "ship",
       "source": "meetups/20260827_191238.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1386,7 +1507,7 @@
       "name": "gallery-aug-lounge",
       "status": "ship",
       "source": "meetups/20260827_191242.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1423,7 +1544,7 @@
       "name": "gallery-aug-posters",
       "status": "ship",
       "source": "meetups/20260827_191301.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1447,7 +1568,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people standing and talking in front of a wall of framed posters, one of them holding a drink.",
+      "alt": "People standing and talking in front of a wall of framed posters, one of them holding a drink.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1460,7 +1581,7 @@
       "name": "gallery-aug-wall",
       "status": "ship",
       "source": "meetups/20260827_191304.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1484,7 +1605,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people standing with arms crossed in conversation in front of framed posters on a grey wall.",
+      "alt": "People standing with arms crossed in conversation in front of framed posters on a grey wall.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1497,7 +1618,7 @@
       "name": "gallery-aug-gesture",
       "status": "ship",
       "source": "meetups/20260827_201545.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1521,7 +1642,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people mid conversation in a room of hanging pendant lights, one gesturing with both hands, with other groups talking behind them.",
+      "alt": "People mid conversation in a room of hanging pendant lights, one gesturing with both hands, with other groups talking behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1534,7 +1655,7 @@
       "name": "gallery-aug-midroom",
       "status": "ship",
       "source": "meetups/20260827_201643.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1571,7 +1692,7 @@
       "name": "gallery-aug-pose",
       "status": "ship",
       "source": "meetups/20260827_201654.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1595,7 +1716,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people facing the camera mid celebration in a meetup room, one seated with a laptop, others talking further back near framed posters.",
+      "alt": "People facing the camera mid celebration in a meetup room, one seated with a laptop, others talking further back near framed posters.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1608,7 +1729,7 @@
       "name": "gallery-aug-skyline",
       "status": "ship",
       "source": "meetups/20260827_201705.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1624,6 +1745,10 @@
         {
           "width": 640,
           "height": 360
+        },
+        {
+          "width": 960,
+          "height": 540
         },
         {
           "width": 1280,
@@ -1645,7 +1770,7 @@
       "name": "gallery-aug-counter",
       "status": "ship",
       "source": "meetups/20260827_201717.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1669,7 +1794,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two people talking across a counter in front of framed posters, with a leafy plant beside them.",
+      "alt": "People talking across a counter in front of framed posters, with a leafy plant beside them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -1682,7 +1807,7 @@
       "name": "gallery-aug-dusk",
       "status": "ship",
       "source": "meetups/20260827_201725.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1719,7 +1844,7 @@
       "name": "gallery-aug-night",
       "status": "ship",
       "source": "meetups/20260827_201728.jpg",
-      "grade": "august-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1756,7 +1881,7 @@
       "name": "gallery-sep-rows",
       "status": "ship",
       "source": "meetups/20260923_190822.jpg",
-      "grade": "september-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1793,7 +1918,7 @@
       "name": "gallery-sep-listening",
       "status": "ship",
       "source": "meetups/20260923_190834.jpg",
-      "grade": "september-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1830,7 +1955,7 @@
       "name": "gallery-sep-midroom",
       "status": "ship",
       "source": "meetups/20260923_202106.jpg",
-      "grade": "september-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1867,7 +1992,7 @@
       "name": "gallery-sep-gesture",
       "status": "ship",
       "source": "meetups/20260923_202109.jpg",
-      "grade": "september-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1904,7 +2029,7 @@
       "name": "gallery-sep-chat",
       "status": "ship",
       "source": "meetups/20260923_202123.jpg",
-      "grade": "september-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1941,7 +2066,7 @@
       "name": "gallery-sep-pose",
       "status": "ship",
       "source": "meetups/20260923_202152.jpg",
-      "grade": "september-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -1978,7 +2103,7 @@
       "name": "gallery-sep-talk",
       "status": "ship",
       "source": "meetups/20260923_202200.jpg",
-      "grade": "september-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2015,7 +2140,7 @@
       "name": "gallery-sep-group",
       "status": "ship",
       "source": "meetups/20260923_202756.jpg",
-      "grade": "september-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2052,7 +2177,7 @@
       "name": "gallery-oct-group",
       "status": "ship",
       "source": "meetups/20261022_200932.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2076,7 +2201,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "About a dozen attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with flags behind them.",
+      "alt": "Attendees standing together on a red carpet in front of a large gear-shaped wall sign, with flags on both sides.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2089,7 +2214,7 @@
       "name": "gallery-oct-arrivals",
       "status": "ship",
       "source": "meetups/20261022_185459.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2126,7 +2251,7 @@
       "name": "gallery-oct-tables",
       "status": "ship",
       "source": "meetups/20261022_185503.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2163,7 +2288,7 @@
       "name": "gallery-oct-host",
       "status": "ship",
       "source": "meetups/20261022_185520.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2187,7 +2312,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "The host in a suit holds a microphone to open the evening beside an agenda slide, with the Capital Factory logo and a red carpet behind him.",
+      "alt": "A man in a navy suit and glasses stands at a podium with a microphone, next to a screen that reads agenda for today. People sit at round tables in the foreground. A large gear-shaped wall sign and an American flag stand on a red carpet behind him.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2200,7 +2325,7 @@
       "name": "gallery-oct-laptop",
       "status": "ship",
       "source": "meetups/20261022_185538.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2237,7 +2362,7 @@
       "name": "gallery-oct-agenda",
       "status": "ship",
       "source": "meetups/20261022_185555.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2274,7 +2399,7 @@
       "name": "gallery-oct-round",
       "status": "ship",
       "source": "meetups/20261022_185610.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2311,7 +2436,7 @@
       "name": "gallery-oct-wifi",
       "status": "ship",
       "source": "meetups/20261022_185619.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2335,7 +2460,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees seated at a table and one standing nearby, with a Connect to Wi-Fi poster on the wall behind them.",
+      "alt": "Attendees seated at a table and one standing nearby, with a Connect to Wi-Fi poster on the wall behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2348,7 +2473,7 @@
       "name": "gallery-oct-pair",
       "status": "ship",
       "source": "meetups/20261022_185622.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2372,7 +2497,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees at a table looking toward the speaker.",
+      "alt": "Attendees at a table looking toward the speaker.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2385,7 +2510,7 @@
       "name": "gallery-oct-headphones",
       "status": "ship",
       "source": "meetups/20261022_185637.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2422,7 +2547,7 @@
       "name": "gallery-oct-intro",
       "status": "ship",
       "source": "meetups/20261022_185639.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2459,7 +2584,7 @@
       "name": "gallery-oct-room",
       "status": "ship",
       "source": "meetups/20261022_185646.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2483,7 +2608,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A wider view of the room with attendees at several tables and a Baker Botts sign on a screen.",
+      "alt": "A wider view of the room with attendees at several tables and a sign on a screen.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2496,7 +2621,7 @@
       "name": "gallery-oct-texas",
       "status": "ship",
       "source": "meetups/20261022_185801.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2533,7 +2658,7 @@
       "name": "gallery-oct-speaker",
       "status": "ship",
       "source": "meetups/20261022_190322.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2557,7 +2682,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A speaker in a blue polo holds a microphone and a phone in front of the agenda slide, the flags and the Capital Factory logo.",
+      "alt": "A man in a blue polo holds a microphone and a phone in front of a screen that reads agenda for today, with flags and a large gear-shaped wall sign behind him.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2570,7 +2695,7 @@
       "name": "gallery-oct-smile",
       "status": "ship",
       "source": "meetups/20261022_190405.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2607,7 +2732,7 @@
       "name": "gallery-oct-conversation",
       "status": "ship",
       "source": "meetups/20261022_191910.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2631,7 +2756,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Four attendees in conversation around a table.",
+      "alt": "Attendees in conversation around a table.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2644,7 +2769,7 @@
       "name": "gallery-oct-one-on-one",
       "status": "ship",
       "source": "meetups/20261022_191914.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2668,7 +2793,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking one on one, one of them wearing headphones around his neck.",
+      "alt": "Attendees talking one on one, one of them wearing headphones around his neck.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2681,7 +2806,7 @@
       "name": "gallery-oct-stage",
       "status": "ship",
       "source": "meetups/20261022_200928.jpg",
-      "grade": "october-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2705,7 +2830,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A wider view of the group photo, with an International Founders Network screen on the left and the Capital Factory logo behind the group.",
+      "alt": "Attendees standing together on a red carpet in front of a large gear-shaped wall sign, with an International Founders Network slide on a screen to the left and flags on both sides.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2718,7 +2843,7 @@
       "name": "gallery-nov-group",
       "status": "ship",
       "source": "meetups/20261123_202744.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2736,13 +2861,17 @@
           "height": 360
         },
         {
+          "width": 960,
+          "height": 540
+        },
+        {
           "width": 1280,
           "height": 720
         }
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with a thank you slide, flags and screens on either side.",
+      "alt": "Meetup attendees standing in a row on a red carpet in front of a large gear-shaped wall sign, with flags beside them and thank-you slides on screens at both sides.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2755,7 +2884,7 @@
       "name": "gallery-nov-agenda",
       "status": "ship",
       "source": "meetups/20261123_190504.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2792,7 +2921,7 @@
       "name": "gallery-nov-intro",
       "status": "ship",
       "source": "meetups/20261123_190908.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2808,6 +2937,10 @@
         {
           "width": 640,
           "height": 360
+        },
+        {
+          "width": 960,
+          "height": 540
         },
         {
           "width": 1280,
@@ -2829,7 +2962,7 @@
       "name": "gallery-nov-remarks",
       "status": "ship",
       "source": "meetups/20261123_190924.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2853,7 +2986,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "A speaker seated at a high table talks into a microphone, with two attendees standing nearby.",
+      "alt": "A speaker seated at a high table talks into a microphone, with attendees standing nearby.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2866,7 +2999,7 @@
       "name": "gallery-nov-listening",
       "status": "ship",
       "source": "meetups/20261123_190932.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2890,7 +3023,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Attendees at high tables listening, one seated and two standing, with empty tables in the foreground.",
+      "alt": "Attendees at high tables listening, one seated and others standing, with empty tables in the foreground.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2903,7 +3036,7 @@
       "name": "gallery-nov-texas",
       "status": "ship",
       "source": "meetups/20261123_191248.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 6,
@@ -2941,7 +3074,7 @@
       "name": "gallery-nov-pab",
       "status": "ship",
       "source": "meetups/20261123_192049.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -2965,7 +3098,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "An attendee in a brown shirt speaks into a microphone at a high table, with a PAB and Station Austin screen behind him.",
+      "alt": "An attendee in a brown shirt speaks into a microphone at a high table, with a screen behind him.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -2978,7 +3111,7 @@
       "name": "gallery-nov-round",
       "status": "ship",
       "source": "meetups/20261123_192542.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -3002,7 +3135,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "An attendee seated at a round table speaks into a microphone, with two other attendees behind him.",
+      "alt": "An attendee seated at a round table speaks into a microphone, with other attendees behind him.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3015,7 +3148,7 @@
       "name": "gallery-nov-conversation",
       "status": "ship",
       "source": "meetups/20261123_195834.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -3039,7 +3172,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking across a round wooden table, with a kitchen counter behind them.",
+      "alt": "Attendees talking across a round wooden table, with a kitchen counter behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3052,7 +3185,7 @@
       "name": "gallery-nov-laptop",
       "status": "ship",
       "source": "meetups/20261123_195837.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -3089,7 +3222,7 @@
       "name": "gallery-nov-chat",
       "status": "ship",
       "source": "meetups/20261123_195843.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -3113,7 +3246,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking across a round table, one holding a phone.",
+      "alt": "Attendees talking across a round table, one holding a phone.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3126,7 +3259,7 @@
       "name": "gallery-nov-talk",
       "status": "ship",
       "source": "meetups/20261123_195846.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -3150,7 +3283,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees in conversation at a round table, with empty tables stretching out behind them.",
+      "alt": "Attendees in conversation at a round table, with empty tables stretching out behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3163,7 +3296,7 @@
       "name": "gallery-nov-one-on-one",
       "status": "ship",
       "source": "meetups/20261123_195851.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -3187,7 +3320,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking one on one across a round table.",
+      "alt": "Attendees talking one on one across a round table.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3200,7 +3333,7 @@
       "name": "gallery-nov-pair",
       "status": "ship",
       "source": "meetups/20261123_195911.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -3218,13 +3351,17 @@
           "height": 360
         },
         {
+          "width": 960,
+          "height": 540
+        },
+        {
           "width": 1280,
           "height": 720
         }
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking at a round table, with other conversations going on behind them.",
+      "alt": "Attendees talking at a round table, with other conversations going on behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3237,7 +3374,7 @@
       "name": "gallery-nov-standing",
       "status": "ship",
       "source": "meetups/20261123_195918.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -3261,7 +3398,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees standing by a long table in a lounge area, facing the camera.",
+      "alt": "Attendees standing by a long table in a lounge area, facing the camera.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3274,7 +3411,7 @@
       "name": "gallery-nov-tables",
       "status": "ship",
       "source": "meetups/20261123_195932.jpg",
-      "grade": "november-2026",
+      "grade": "original",
       "aspectRatio": "16:9",
       "crop": {
         "left": 0,
@@ -3298,7 +3435,7 @@
       ],
       "fallbackWidth": 640,
       "sizes": "(max-width: 639px) 100vw, 67vw",
-      "alt": "Two attendees talking at a round table in the foreground, with other attendees at tables behind them.",
+      "alt": "Attendees talking at a round table in the foreground, with other attendees at tables behind them.",
       "loading": "lazy",
       "fetchPriority": "auto",
       "gallery": {
@@ -3311,7 +3448,7 @@
       "name": "hero-band-reserve",
       "status": "reserve",
       "source": "venue/20260226_184628.jpg",
-      "grade": "february-2026",
+      "grade": "original",
       "aspectRatio": "2.4:1",
       "crop": {
         "left": 0,

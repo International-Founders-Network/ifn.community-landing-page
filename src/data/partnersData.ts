@@ -82,8 +82,8 @@ export const PARTNERS: Partner[] = [
     {
         id: 'station-austin',
         name: 'Station Austin',
-        category: 'Venue Partner',
-        description: 'The center of gravity for entrepreneurs in Texas, hosting IFN meetups and connecting our community with Austin\'s broader startup ecosystem.',
+        category: 'Venue partner',
+        description: 'Hosts IFN meetups in downtown Austin.',
         website: 'https://stationaustin.org',
         /* The official lockup, copied byte-for-byte from STATION Austin's own
            logo kit (`SVG/STATIONAustinTM Logo Orange.svg`), not redrawn.
@@ -111,8 +111,8 @@ export const PARTNERS: Partner[] = [
     {
         id: 'reuneo',
         name: 'Reuneo',
-        category: 'Speed-Networking Partner',
-        description: 'Powers the speed-networking format at IFN meetups, pairing founders into quality 1-1 connections in place of standing-around small talk.',
+        category: 'Speed-networking partner',
+        description: 'Runs the one-to-one format at IFN meetups. Founders are paired for short talks.',
         website: 'https://reuneo.app',
         /* Reuneo publishes no logo kit, so this is their own brand mark taken
            once from the site icon at https://reuneo.com/assets/web_svg_3.svg and

@@ -27,29 +27,26 @@ const FOOTER_LINKS: { id: string; heading: string; links: FooterLink[] }[] = [
         id: 'community',
         heading: 'Community',
         links: [
-            { name: 'Monthly Meetups', href: '/events' },
+            { name: 'Meetups', href: '/events' },
             // The gallery goes in THIS group and not in a fifth one. The nav
             // below renders `md:grid-cols-4` against exactly four groups, so a
             // fifth heading would wrap a lone column onto its own row on every
             // one of the eighteen routes. It belongs beside the meetups in any
             // case: it is a record of the evenings, not a resource.
-            //
-            // The label is byte for byte the label used on the home page, in
-            // EventsPreview. One label per intent, and both render on `/`.
-            { name: 'Meetup Photographs', href: '/gallery' },
+            { name: 'Meetup photos', href: '/gallery' },
             { name: 'Membership', href: '/membership' },
             { name: 'Workshops', href: '/workshops' },
             { name: 'Blog', href: '/blog' },
-            { name: 'About Us', href: '/about' },
+            { name: 'About', href: '/about' },
             { name: 'Contact', href: '/contact' },
-            { name: 'Code of Conduct', href: '/code-of-conduct' },
+            { name: 'Code of conduct', href: '/code-of-conduct' },
         ],
     },
     {
         id: 'resources',
         heading: 'Resources',
         links: [
-            { name: 'Founder Resources', href: '/resources' },
+            { name: 'Resources', href: '/resources' },
             { name: 'Events on Luma', href: LUMA_CALENDAR_URL, external: true },
         ],
     },
@@ -68,8 +65,8 @@ const FOOTER_LINKS: { id: string; heading: string; links: FooterLink[] }[] = [
         id: 'legal',
         heading: 'Legal',
         links: [
-            { name: 'Privacy Policy', href: '/privacy-policy' },
-            { name: 'Terms of Service', href: '/terms-and-conditions' },
+            { name: 'Privacy policy', href: '/privacy-policy' },
+            { name: 'Terms of service', href: '/terms-and-conditions' },
         ],
     },
 ];
@@ -127,7 +124,7 @@ const FOCUS_RING =
  * `min-h-11` holds the 44px touch floor.
  */
 const LINK_CLASSES =
-    'inline-flex min-h-11 items-center rounded-none text-sm text-ink ' +
+    'inline-flex min-h-11 min-w-11 items-center rounded-none text-sm text-ink ' +
     'decoration-1 underline-offset-4 hover:underline ' +
     FOCUS_RING;
 
@@ -155,7 +152,7 @@ export function Footer() {
                     <div className="space-y-5 lg:col-span-5">
                         <Link
                             to="/"
-                            className={`inline-flex items-center rounded-none ${FOCUS_RING}`}
+                            className={`inline-flex min-h-11 min-w-11 items-center rounded-none ${FOCUS_RING}`}
                         >
                             <span className="font-['MuseoModerno'] text-3xl font-black tracking-tighter text-ink">
                                 IFN<span className="text-accent">.</span>
@@ -178,8 +175,8 @@ export function Footer() {
                             disagreeing on every route. */}
                         <p className="max-w-sm leading-relaxed text-ink">
                             A practical network for international founders building in the U.S.,
-                            starting in Austin. IFN helps founders navigate visas, U.S. banking,
-                            hiring, fundraising, and building a network from zero.
+                            starting in Austin. Founders who have done it share answers and intros
+                            on visas, U.S. banking, hiring and fundraising.
                         </p>
                         {/*
                          * THE VENUE PARTNER IS NO LONGER REFERRED TO HERE AT
@@ -208,8 +205,7 @@ export function Footer() {
                          * more than the repetition costs.
                          */}
                         <p className="max-w-sm text-sm text-muted">
-                            Monthly meetups in Austin, with practical resources and optional
-                            membership.
+                            Free monthly meetups in Austin. Optional membership.
                         </p>
                     </div>
 

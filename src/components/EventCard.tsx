@@ -156,6 +156,10 @@ export function EventCard({ event, index, upcomingOnly = false }: EventCardProps
             transition={{ duration: 0.5, delay: Math.min(index, 5) * 0.08, ease: [0.16, 1, 0.3, 1] }}
             viewport={{ once: true }}
             className="group flex h-full flex-col overflow-hidden border border-rule bg-paper transition-colors duration-200 hover:border-edge"
+            // Read by scripts/prerender.mjs, which refuses to bake a card shown as
+            // upcoming whose end has already passed at build time.
+            data-listing-state={isPast ? 'past' : 'upcoming'}
+            data-listing-ends-at={(event as Event & { end_at?: string }).end_at ?? event.start_at}
         >
             {/* Cover */}
             <div className="relative h-48 overflow-hidden bg-band">
@@ -164,6 +168,10 @@ export function EventCard({ event, index, upcomingOnly = false }: EventCardProps
                         src={event.cover_url}
                         // Decorative: the poster repeats the title, which is the heading below.
                         alt=""
+                        // Intrinsic size hint so the box is reserved before the bytes land.
+                        // The h-48 frame and object-cover decide the rendered size.
+                        width={1200}
+                        height={630}
                         className="h-full w-full object-cover"
                         loading="lazy"
                     />
