@@ -14,13 +14,34 @@
  *   node scripts/build-photos.mjs --include-reserve   also build reserve slots
  *   node scripts/build-photos.mjs --out-dir /tmp/x    render somewhere else (no TS manifest)
  *   node scripts/build-photos.mjs --check         validate the manifest, encode nothing
+ *   node scripts/build-photos.mjs --jobs 4        encode N slots concurrently (default 4)
+ *   node scripts/build-photos.mjs --adopt-existing   trust one existing hashed file per tier (seed the cache)
+ *
+ * ENCODE CACHE. node_modules/.cache/build-photos.json maps a key over every
+ * input of one derivative (source bytes, crop, grade, output size, format and
+ * encode settings) to the hashed file it produced. A rerun that changes only
+ * alt text, slot status or placement therefore re-encodes nothing. Delete the
+ * cache file to force a full re-encode. --adopt-existing seeds it from files
+ * already on disk (exactly one <slot>-<width>w.*.<ext> per tier); use it only
+ * when those files are known to come from the current encode settings.
+ *
+ * CONTENT HASHED FILE NAMES (2026-12-07). Every derivative is written as
+ * <slot>-<width>w.<hash>.<ext>, where <hash> is the first 10 hex characters of
+ * the SHA-256 of the encoded bytes. A recolour or re-encode therefore ships
+ * under a new URL, so public/_headers can cache /photos/* as immutable and no
+ * returning visitor keeps an old file. Nothing may build a /photos/ path by
+ * hand: components read URLs from src/data/photos.generated.ts, and the nav
+ * reads src/data/navPhotos.generated.ts. After a full run into public/photos,
+ * every file there that this run did not write is deleted, so superseded
+ * derivatives (and dropped slots) never keep shipping.
  *
  * Deliberately NOT wired into `npm run build`. Netlify builds from git with its
  * own integration; the derivatives are committed, so a deploy needs neither sharp
  * nor a re-encode. `npm run build` copies public/photos into dist unchanged.
  */
 
-import { mkdir, readFile, writeFile, stat } from 'node:fs/promises'
+import { createHash } from 'node:crypto'
+import { mkdir, readFile, readdir, stat, unlink, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
@@ -31,13 +52,15 @@ const repoRoot = path.resolve(scriptDir, '..')
 // ---------------------------------------------------------------- arguments
 
 function parseArgs(argv) {
-  const args = { includeReserve: false, outDir: null, check: false, manifest: 'scripts/photos.manifest.json' }
+  const args = { includeReserve: false, outDir: null, check: false, jobs: 4, adoptExisting: false, manifest: 'scripts/photos.manifest.json' }
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i]
     if (arg === '--include-reserve') args.includeReserve = true
     else if (arg === '--check') args.check = true
     else if (arg === '--out-dir') args.outDir = argv[++i]
     else if (arg === '--manifest') args.manifest = argv[++i]
+    else if (arg === '--adopt-existing') args.adoptExisting = true
+    else if (arg === '--jobs') args.jobs = Math.max(1, Number.parseInt(argv[++i], 10) || 1)
     else if (arg === '--help' || arg === '-h') { printUsage(); process.exit(0) }
     else fail(`Unknown argument: ${arg}`)
   }
@@ -45,7 +68,7 @@ function parseArgs(argv) {
 }
 
 function printUsage() {
-  console.log('node scripts/build-photos.mjs [--include-reserve] [--out-dir DIR] [--manifest FILE] [--check]')
+  console.log('node scripts/build-photos.mjs [--include-reserve] [--out-dir DIR] [--manifest FILE] [--check] [--jobs N]')
 }
 
 function fail(message) {
@@ -245,9 +268,10 @@ function encoder(pipeline, format, encode) {
 
 const EXTENSION = { avif: 'avif', webp: 'webp', jpeg: 'jpg' }
 
-async function buildSlot(slot, manifest, { sourceRoot, outDir }) {
+async function buildSlot(slot, manifest, { sourceRoot, outDir, cache, existing, adoptExisting }) {
   const grade = manifest.grades[slot.grade]
   const sourcePath = path.join(sourceRoot, slot.source)
+  const sourceHash = createHash('sha256').update(await readFile(sourcePath)).digest('hex')
   const files = []
 
   for (const out of slot.outputs) {
@@ -258,8 +282,6 @@ async function buildSlot(slot, manifest, { sourceRoot, outDir }) {
     const formats = out.width === slot.fallbackWidth ? ['avif', 'webp', 'jpeg'] : ['avif', 'webp']
 
     for (const format of formats) {
-      const file = `${slot.name}-${out.width}w.${EXTENSION[format]}`
-      const target = path.join(outDir, file)
 
       // extract at source resolution, then resize. Cropping after the downscale
       // would throw away resolution the crop box was chosen against.
@@ -278,10 +300,28 @@ async function buildSlot(slot, manifest, { sourceRoot, outDir }) {
         .resize(out.width, out.height, { fit: 'fill', kernel: 'lanczos3' })
         .withIccProfile('srgb')
 
-      await encoder(pipeline, format, manifest.encode).toFile(target)
-
-      const { size } = await stat(target)
-      files.push({ slot: slot.name, file, format, width: out.width, height: out.height, bytes: size })
+      const cacheKey = createHash('sha256')
+        .update(JSON.stringify([sourceHash, slot.crop, grade, out, format, manifest.encode[format], 'srgb-icc', 'lanczos3']))
+        .digest('hex')
+      const prefix = `${slot.name}-${out.width}w.`
+      const suffix = `.${EXTENSION[format]}`
+      let cached = cache[cacheKey] && existing.has(cache[cacheKey]) ? cache[cacheKey] : null
+      if (!cached && adoptExisting) {
+        const matches = [...existing].filter((name) => name.startsWith(prefix) && name.endsWith(suffix) && name.split('.').length === 3)
+        if (matches.length === 1) cached = matches[0]
+      }
+      if (cached) {
+        cache[cacheKey] = cached
+        const { size } = await stat(path.join(outDir, cached))
+        files.push({ slot: slot.name, file: cached, format, width: out.width, height: out.height, bytes: size })
+        continue
+      }
+      const buffer = await encoder(pipeline, format, manifest.encode).toBuffer()
+      const hash = createHash('sha256').update(buffer).digest('hex').slice(0, 10)
+      const file = `${prefix}${hash}${suffix}`
+      await writeFile(path.join(outDir, file), buffer)
+      cache[cacheKey] = file
+      files.push({ slot: slot.name, file, format, width: out.width, height: out.height, bytes: buffer.length })
     }
   }
 
@@ -307,6 +347,24 @@ async function buildSlot(slot, manifest, { sourceRoot, outDir }) {
 
 function tsString(value) {
   return JSON.stringify(value)
+}
+
+/**
+ * The public URL of one derivative, read from what this run actually wrote.
+ * The hash is in the file name, so a URL can never be assembled from the slot
+ * name and width alone; a missing derivative is a build bug and fails loudly.
+ */
+function urlLookup(built, publicPath) {
+  const byKey = new Map()
+  for (const { files } of built) {
+    for (const file of files) byKey.set(`${file.slot}|${file.width}|${file.format}`, `${publicPath}/${file.file}`)
+  }
+  return (slotName, width, ext) => {
+    const format = ext === 'jpg' ? 'jpeg' : ext
+    const url = byKey.get(`${slotName}|${width}|${format}`)
+    if (!url) throw new Error(`no ${format} derivative at ${width}w for slot ${slotName}`)
+    return url
+  }
 }
 
 /**
@@ -338,6 +396,7 @@ function tsString(value) {
  * rather than assume 640.
  */
 function generateGallery(built, manifest, publicPath) {
+  const urlOf = urlLookup(built, publicPath)
   const frames = built
     .filter(({ slot }) => slot.gallery !== undefined)
     .map(({ slot, files }) => {
@@ -360,7 +419,7 @@ function generateGallery(built, manifest, publicPath) {
 
   if (frames.length === 0) return null
 
-  const url = (name, width, ext) => tsString(`${publicPath}/${name}-${width}w.${ext}`)
+  const url = (name, width, ext) => tsString(urlOf(name, width, ext))
   const source = frames
     .map((frame) =>
       [
@@ -398,13 +457,14 @@ function generateTypeScript(built, manifest) {
   const publicPath = manifest.publicPath.replace(/\/$/, '')
   const slotNames = built.map(({ slot }) => slot.name)
   const gallery = generateGallery(built, manifest, publicPath)
+  const urlOf = urlLookup(built, publicPath)
 
   const entries = built.map(({ slot, files }) => {
     const byWidth = slot.outputs.map((out) => ({
       width: out.width,
       height: out.height,
-      avif: `${publicPath}/${slot.name}-${out.width}w.avif`,
-      webp: `${publicPath}/${slot.name}-${out.width}w.webp`,
+      avif: urlOf(slot.name, out.width, 'avif'),
+      webp: urlOf(slot.name, out.width, 'webp'),
     }))
     const fallback = slot.outputs.find((out) => out.width === slot.fallbackWidth)
     const srcset = (format) =>
@@ -418,7 +478,7 @@ function generateTypeScript(built, manifest) {
       `    sizes: ${tsString(slot.sizes)},`,
       `    loading: ${tsString(slot.loading ?? 'lazy')},`,
       `    fetchPriority: ${tsString(slot.fetchPriority ?? 'auto')},`,
-      `    src: ${tsString(`${publicPath}/${slot.name}-${slot.fallbackWidth}w.jpg`)},`,
+      `    src: ${tsString(urlOf(slot.name, slot.fallbackWidth, 'jpg'))},`,
       `    width: ${fallback.width},`,
       `    height: ${fallback.height},`,
       `    aspectRatio: ${tsString(slot.aspectRatio)},`,
@@ -611,6 +671,56 @@ export const galleryTileBytesAvif = ${gallery.tileBytesAvif}
 `
 }
 
+/**
+ * The two nav panel features, as a module of its own. The nav ships in the
+ * entry chunk and photos.generated.ts (every alt, every srcset) does not, so the
+ * nav used to assemble /photos/ paths by hand. With hashed names it cannot, and
+ * a hand built path to a dropped slot used to 404 silently; now a slot named in
+ * manifest.navPhotoSlots that is not built fails here.
+ */
+function generateNavPhotos(built, manifest) {
+  const publicPath = manifest.publicPath.replace(/\/$/, '')
+  const urlOf = urlLookup(built, publicPath)
+  const rows = (manifest.navPhotoSlots ?? []).map(({ slot, width, fallbackWidth }) => {
+    if (!built.some((b) => b.slot.name === slot)) fail(`navPhotoSlots names ${slot}, which this run did not build`)
+    return [
+      `  ${tsString(slot)}: {`,
+      `    avif: ${tsString(urlOf(slot, width, 'avif'))},`,
+      `    webp: ${tsString(urlOf(slot, width, 'webp'))},`,
+      `    jpg: ${tsString(urlOf(slot, fallbackWidth, 'jpg'))},`,
+      `  },`,
+    ].join('\n')
+  })
+  return `// GENERATED FILE. Do not edit by hand.
+// Written by scripts/build-photos.mjs from manifest.navPhotoSlots. Regenerate with: npm run photos
+// Hashed URLs for the two nav panel feature photos. Kept out of photos.generated.ts on purpose:
+// the nav ships in the entry chunk.
+
+export type NavPhotoUrls = { avif: string; webp: string; jpg: string }
+
+export const navPhotos: Record<string, NavPhotoUrls> = {
+${rows.join('\n')}
+}
+`
+}
+
+/**
+ * Deletes every file in the output directory that this run did not write.
+ * Runs only on a full build into the manifest's own outDir, so a partial or
+ * scratch build can never prune the shipping set.
+ */
+async function pruneStale(outDir, built) {
+  const keep = new Set(built.flatMap(({ files }) => files.map((file) => file.file)))
+  const removed = []
+  for (const name of await readdir(outDir)) {
+    if (!keep.has(name)) {
+      await unlink(path.join(outDir, name))
+      removed.push(name)
+    }
+  }
+  return removed
+}
+
 // ---------------------------------------------------------------- reporting
 
 function formatBytes(bytes) {
@@ -619,8 +729,8 @@ function formatBytes(bytes) {
 
 function report(built, manifest, args) {
   console.log('')
-  console.log('  slot                          file                                   format   bytes')
-  console.log('  ' + '-'.repeat(88))
+  console.log('  slot                          file                                            format   bytes')
+  console.log('  ' + '-'.repeat(97))
   let grandTotal = 0
   for (const { slot, files } of built) {
     for (const file of files) {
@@ -628,16 +738,16 @@ function report(built, manifest, args) {
       console.log(
         '  ' +
           slot.name.padEnd(30) +
-          file.file.padEnd(39) +
+          file.file.padEnd(48) +
           file.format.padEnd(9) +
           formatBytes(file.bytes).padStart(9),
       )
     }
     const slotTotal = files.reduce((sum, file) => sum + file.bytes, 0)
-    console.log('  ' + ''.padEnd(30) + `slot total`.padEnd(48) + formatBytes(slotTotal).padStart(9))
+    console.log('  ' + ''.padEnd(30) + `slot total`.padEnd(57) + formatBytes(slotTotal).padStart(9))
   }
-  console.log('  ' + '-'.repeat(88))
-  console.log('  ' + 'all derivatives on disk'.padEnd(78) + formatBytes(grandTotal).padStart(9))
+  console.log('  ' + '-'.repeat(97))
+  console.log('  ' + 'all derivatives on disk'.padEnd(87) + formatBytes(grandTotal).padStart(9))
 
   if (args.outDir) return
 
@@ -687,6 +797,24 @@ function report(built, manifest, args) {
     )
     for (const { row, file } of resolved) {
       console.log(`      ${`${row.slot} ${row.width}w`.padEnd(34)}${formatBytes(file.bytes).padStart(9)}   ${row.why}`)
+    }
+  }
+
+  // Each route's one priority image (Phase 2, 2026-12-07), at the avif tier a
+  // 1440 viewport at 1x selects. Same MISSING rule as the landing list.
+  const routes = manifest.budget.routeLcpAt1440 ?? []
+  if (routes.length > 0) {
+    const cap = manifest.budget.routeLcpAvifBytes
+    console.log('')
+    console.log('  route LCP images at 1440 viewport 1x')
+    for (const row of routes) {
+      const file = find(row.slot, row.width, 'avif')
+      if (!file) {
+        console.log(`    ${row.route.padEnd(14)}${`${row.slot} ${row.width}w`.padEnd(34)}  MISSING`)
+        continue
+      }
+      const verdict = cap === undefined ? '' : file.bytes <= cap ? '  PASS' : '  MISS'
+      console.log(`    ${row.route.padEnd(14)}${`${row.slot} ${row.width}w`.padEnd(34)}${formatBytes(file.bytes).padStart(9)}${verdict}`)
     }
   }
 
@@ -776,19 +904,41 @@ async function main() {
 
   await mkdir(outDir, { recursive: true })
 
-  const built = []
-  for (const slot of selected) {
-    process.stdout.write(`build-photos: encoding ${slot.name} from ${slot.source} ... `)
-    const files = await buildSlot(slot, manifest, { sourceRoot, outDir })
-    built.push({ slot, files })
-    console.log(`${files.length} files`)
+  // A small pool: each slot is independent, and AVIF at effort 9 is the slow
+  // part. Results are put back in manifest order so the generated files and
+  // the report do not depend on which encode finished first.
+  const cachePath = path.join(repoRoot, 'node_modules/.cache/build-photos.json')
+  const cache = JSON.parse(await readFile(cachePath, 'utf8').catch(() => '{}'))
+  const existing = new Set(await readdir(outDir))
+  const results = new Array(selected.length)
+  let next = 0
+  async function worker() {
+    while (next < selected.length) {
+      const index = next++
+      const slot = selected[index]
+      const files = await buildSlot(slot, manifest, { sourceRoot, outDir, cache, existing, adoptExisting: args.adoptExisting })
+      results[index] = { slot, files }
+      console.log(`build-photos: encoded ${slot.name} from ${slot.source}, ${files.length} files`)
+    }
   }
+  await Promise.all(Array.from({ length: Math.min(args.jobs, selected.length) }, worker))
+  await mkdir(path.dirname(cachePath), { recursive: true })
+  await writeFile(cachePath, JSON.stringify(cache, null, 1), 'utf8')
+  const built = results
 
   if (!args.outDir) {
     const target = path.join(repoRoot, manifest.generatedManifest)
     await mkdir(path.dirname(target), { recursive: true })
     await writeFile(target, generateTypeScript(built, manifest), 'utf8')
     console.log(`build-photos: wrote ${manifest.generatedManifest}`)
+    if (manifest.generatedNavPhotos) {
+      await writeFile(path.join(repoRoot, manifest.generatedNavPhotos), generateNavPhotos(built, manifest), 'utf8')
+      console.log(`build-photos: wrote ${manifest.generatedNavPhotos}`)
+    }
+    if (!args.includeReserve) {
+      const removed = await pruneStale(outDir, built)
+      console.log(`build-photos: pruned ${removed.length} file(s) this run did not write`)
+    }
   } else {
     console.log('build-photos: --out-dir given, skipping the generated TypeScript manifest.')
   }

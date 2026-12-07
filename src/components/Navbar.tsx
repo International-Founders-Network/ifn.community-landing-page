@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { ButtonLink } from './ButtonLink';
+import { navPhotos } from '../data/navPhotos.generated';
 
 
 // Primary nav IA (openspec/changes/nav-ia-grouped-menu, revision 3; visuals
@@ -27,16 +28,14 @@ import { ButtonLink } from './ButtonLink';
 // Desktop and mobile both render from this one table so they cannot drift.
 type NavLinkItem = { name: string; href: string };
 
-// A gallery frame already in public/photos, named by its slot and the width of
-// its tile tier (see galleryFrames in src/data/photos.generated.ts). The paths
-// are built here rather than read from that module because the nav ships in
-// the entry chunk and the module, with every alt text, does not. Every tier is
-// 16:9 and carries avif, webp and a jpeg fallback, so one pattern covers them.
+// A gallery frame already in public/photos, named by its slot. Its URLs come
+// from src/data/navPhotos.generated.ts, a small module written by
+// scripts/build-photos.mjs for exactly these frames (manifest.navPhotoSlots),
+// because the nav ships in the entry chunk and photos.generated.ts, with every
+// alt text, does not. Since 2026-12-07 the file names carry a content hash, so a
+// path can no longer be built here by hand; a slot missing from the generated
+// module fails the build instead of 404ing.
 type NavPhoto = { slot: string; tile: number };
-
-function photoPath(photo: NavPhoto, width: number, ext: 'avif' | 'webp' | 'jpg'): string {
-    return `/photos/gallery-${photo.slot}-${width}w.${ext}`;
-}
 
 // Every row has its own icon, so no two rows read as the same drawing
 // (revision 7).
@@ -136,21 +135,14 @@ const NAV_ITEMS: NavItem[] = [
  * the meaning. Panels mount only when opened, so `lazy` keeps it off the first
  * load.
  */
-function NavPicture({
-    photo,
-    width,
-    className,
-}: {
-    photo: NavPhoto;
-    width: number;
-    className: string;
-}) {
+function NavPicture({ photo, className }: { photo: NavPhoto; className: string }) {
+    const urls = navPhotos[`gallery-${photo.slot}`];
     return (
         <picture aria-hidden="true">
-            <source type="image/avif" srcSet={photoPath(photo, width, 'avif')} />
-            <source type="image/webp" srcSet={photoPath(photo, width, 'webp')} />
+            <source type="image/avif" srcSet={urls.avif} />
+            <source type="image/webp" srcSet={urls.webp} />
             <img
-                src={photoPath(photo, photo.tile, 'jpg')}
+                src={urls.jpg}
                 alt=""
                 width={16}
                 height={9}
@@ -463,7 +455,6 @@ function DesktopGroup({
                         <div className="relative overflow-hidden bg-ink">
                             <NavPicture
                                 photo={group.feature}
-                                width={1280}
                                 className="absolute inset-0 size-full object-cover"
                             />
                             {/* A bottom scrim so the --paper intro reads on any
@@ -667,6 +658,20 @@ export function Navbar() {
                             </div>
                         </div>
                     </NavigationMenu.Root>
+
+                    {/* The member action stays visible on phones (2026-12-07). Before
+                        this it lived only inside the closed menu, so 11 of 12 routes
+                        showed no member CTA in the first mobile screen. Same label as
+                        the desktop pill, 44px tall, hidden on /membership itself. */}
+                    {pathname !== '/membership' && (
+                        <ButtonLink
+                            to="/membership"
+                            size="sm"
+                            className="md:hidden ml-auto mr-1 whitespace-nowrap rounded-full px-4"
+                        >
+                            Become a member
+                        </ButtonLink>
+                    )}
 
                     {/* Mobile Menu Button */}
                     <button

@@ -2,6 +2,7 @@ import { Container } from '../components/Container';
 import { ButtonLink } from '../components/ButtonLink';
 import { Emphasis } from '../components/Emphasis';
 import { Link } from 'react-router-dom';
+import { Photo } from '../components/Photo';
 
 /**
  * /sponsors: category sponsorship with starting-at floors (Venkat Q2).
@@ -64,9 +65,10 @@ const PACKAGES = [
 export function Sponsors() {
     return (
         <div className="pt-24 pb-20">
-            <section className="relative mb-16 overflow-hidden bg-band py-20">
-                <Container className="relative z-10">
-                    <div className="max-w-3xl">
+            <section className="mb-16 bg-band py-20 lg:py-14">
+                <Container>
+                    <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between">
+                    <div className="max-w-2xl">
                         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted">
                             Sponsorship
                         </p>
@@ -78,6 +80,16 @@ export function Sponsors() {
                             Reach international and immigrant founders in Austin at IFN meetups and
                             workshops. Sponsorship is paid. Packages and starting prices are below.
                         </p>
+                    </div>
+                    {/* Reach, shown honestly: a seated room listening. Desktop LCP; phones
+                        see this frame above the audience box instead. */}
+                    <Photo
+                        slot="gallery-aug-room"
+                        sizes="(min-width: 1280px) 480px, 38vw"
+                        priority
+                        only="desktop"
+                        className="w-full max-w-[480px] shrink-0 lg:w-[38%]"
+                    />
                     </div>
                 </Container>
             </section>
@@ -102,6 +114,7 @@ export function Sponsors() {
                     </div>
 
                     <aside className="lg:col-span-5">
+                        <Photo slot="gallery-aug-room" sizes="100vw" only="mobile" className="mb-6" />
                         <div className="rounded-2xl border border-rule bg-paper p-8">
                             <h2 className="text-xl font-bold text-ink">Audience</h2>
                             <p className="mt-4 leading-relaxed text-muted">
@@ -126,6 +139,8 @@ export function Sponsors() {
                                 </li>
                             </ul>
                         </div>
+                        {/* Recognition is the thank-you slide at the end of a night. */}
+                        <Photo slot="gallery-aug-group" sizes="(min-width: 1024px) 40vw, 100vw" className="mt-6" />
                     </aside>
                 </div>
             </Container>
