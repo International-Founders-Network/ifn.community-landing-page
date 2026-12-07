@@ -67,8 +67,9 @@ function kit(ctx) {
         /** dash: [on, off] in unscaled units for dotted or dashed lines; omitted, the line is solid. */
         line: (x1, y1, x2, y2, { accent = false, hairline = false, width, dash } = {}) =>
             `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${accent ? ctx.accent : hairline ? RULE : INK}" stroke-width="${width ?? (hairline ? hair : sw)}" stroke-linecap="${dash ? 'butt' : 'square'}"${dash ? ` stroke-dasharray="${dash.map((v) => v * ctx.k).join(' ')}"` : ''}/>`,
-        path: (d, { accent = false, fill = 'none' } = {}) =>
-            `<path d="${d}" fill="${fill}" stroke="${accent ? ctx.accent : INK}" stroke-width="${accent ? sw * 2 : sw}" stroke-linejoin="miter" stroke-linecap="square"/>`,
+        /** hairline and dash work as on line(): a faint grey stroke, optionally dashed. */
+        path: (d, { accent = false, fill = 'none', hairline = false, dash } = {}) =>
+            `<path d="${d}" fill="${fill}" stroke="${accent ? ctx.accent : hairline ? RULE : INK}" stroke-width="${accent ? sw * 2 : hairline ? hair : sw}" stroke-linejoin="miter" stroke-linecap="${dash ? 'butt' : 'square'}"${dash ? ` stroke-dasharray="${dash.map((v) => v * ctx.k).join(' ')}"` : ''}/>`,
         rect: (x, y, w, h, { fill = PAPER, stroke = INK, accent = false } = {}) =>
             `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${accent ? ctx.accent : stroke}" stroke-width="${accent ? sw * 2 : sw}"/>`,
         /** Ruled lines inside a sheet: the "notes" texture, hairline grey. */
@@ -776,6 +777,133 @@ ${d.bar(last + bw / 2 - 30, y + bh / 2 - 30, 60, 60)}
 ${d.text(last + bw / 2, y + bh + 70, 'Payroll', { anchor: 'middle' })}
 ${card(520, 150, -5, [700, 470])}
 ${card(860, 110, 4, [1080, 450])}`
+    },
+
+    /** Austin to a house marked Home, door half open; the path stops short and a faint line loops back. */
+    'home-return'(d) {
+        const ax = 260
+        const ay = 600
+        const hx = 1100
+        const hy = 420
+        const hw = 260
+        const base = 680
+        const roof = 130
+        const doorX = 1140
+        const doorW = 84
+        const doorY = 510
+        const leafX = doorX + doorW - 44
+        const arcEnd = 1030
+        return `
+${d.disc(1200, 500, 300)}
+${d.ring(ax, ay, 40, PAPER)}
+${d.dot(ax, ay, 12)}
+${d.text(ax, ay - 74, 'Austin', { anchor: 'middle' })}
+${d.path(`M${ax + 40} ${ay - 6} Q660 160 ${arcEnd} ${base}`)}
+${d.path(`M${arcEnd - 20} ${base + 24} Q640 900 ${ax} ${ay + 44}`, { hairline: true, dash: [14, 10] })}
+${d.rect(hx, hy, hw, base - hy)}
+${d.path(`M${hx} ${hy} L${hx + hw / 2} ${hy - roof} L${hx + hw} ${hy} Z`, { fill: PAPER })}
+${d.rect(doorX, doorY, doorW, base - doorY, { fill: BAND })}
+${d.path(`M${leafX} ${doorY - 12} L${doorX + doorW} ${doorY} L${doorX + doorW} ${base} L${leafX} ${base + 12} Z`, { accent: true, fill: PAPER })}
+${d.text(hx + hw / 2, base + 74, 'Home', { anchor: 'middle' })}`
+    },
+
+    /** A deck card, two bubbles with the same thought in different marks, a stack of closed envelopes. */
+    'second-language'(d) {
+        const sx = 600
+        const sy = 480
+        const sw = 400
+        const sh = 240
+        const bw = 280
+        const bh = 180
+        const by = 170
+        const bubble = (x, tailX) =>
+            d.path(`M${x} ${by} L${x + bw} ${by} L${x + bw} ${by + bh} L${tailX + 26} ${by + bh} L${tailX} ${sy - 40} L${tailX - 6} ${by + bh} L${x} ${by + bh} Z`, { fill: PAPER })
+        const rows = [
+            [3, 2, 4],
+            [4, 3],
+        ]
+        const sq = 12
+        const step = 19
+        const groupGap = 22
+        /** The same rhythm in both bubbles: dashes on the left, small squares on the right. */
+        const marks = (x, squares) =>
+            rows
+                .map((groups, r) => {
+                    const y = by + 66 + r * 56
+                    let cx = x + 40
+                    return groups
+                        .map((n) => {
+                            const w = n * step - (step - sq)
+                            const out = squares
+                                ? Array.from({ length: n }, (_, i) => `<rect x="${cx + i * step}" y="${y - sq / 2}" width="${sq}" height="${sq}" fill="${INK}"/>`).join('')
+                                : d.line(cx, y, cx + w, y)
+                            cx += w + groupGap
+                            return out
+                        })
+                        .join('')
+                })
+                .join('')
+        const env = (x, y, accent) => {
+            const ew = 190
+            const eh = 120
+            return `${d.rect(x, y, ew, eh, { accent })}${d.path(`M${x} ${y} L${x + ew / 2} ${y + eh * 0.55} L${x + ew} ${y}`, { accent })}`
+        }
+        return `
+${d.disc(800, 450, 340)}
+${d.rect(sx, sy, sw, sh)}
+${d.lines(sx + 40, sy + 70, sw - 80, 3, 50)}
+${bubble(460, 640)}
+${marks(460, false)}
+${bubble(860, 940)}
+${marks(860, true)}
+${env(1240, 600, false)}
+${env(1222, 572, false)}
+${env(1204, 544, true)}`
+    },
+
+    /** A small shop with a key on a hook by the door; one path loops back in, one leads to another building. */
+    'next-generation'(d) {
+        const fx = 240
+        const fy = 340
+        const fw = 340
+        const base = 640
+        const awningDrop = 76
+        const doorX = fx + 140
+        const doorW = 90
+        const doorY = fy + awningDrop + 60
+        const dc = doorX + doorW / 2
+        const hookX = fx + 284
+        const hookY = fy + 170
+        const bowR = 18
+        const keyTop = hookY + 6
+        const kc = keyTop + bowR
+        const shaftEnd = kc + bowR + 64
+        const ribs = [0.25, 0.5, 0.75]
+            .map((t) => d.line(fx + fw * t, fy + 6, fx - 26 + (fw + 52) * t, fy + awningDrop, { hairline: true }))
+            .join('')
+        const hook = `${d.rect(hookX - 16, hookY - 30, 32, 12)}${d.line(hookX, hookY - 18, hookX, hookY + 14)}`
+        const bit = `M${hookX} ${shaftEnd - 26} L${hookX + 20} ${shaftEnd - 26} L${hookX + 20} ${shaftEnd - 12} L${hookX + 12} ${shaftEnd - 12} L${hookX + 12} ${shaftEnd} L${hookX} ${shaftEnd}`
+        const key = `${d.path(`M${hookX - bowR} ${kc} A${bowR} ${bowR} 0 1 0 ${hookX + bowR} ${kc} A${bowR} ${bowR} 0 1 0 ${hookX - bowR} ${kc} Z`, { accent: true })}${d.path(`M${hookX} ${kc + bowR} L${hookX} ${shaftEnd} ${bit}`, { accent: true })}`
+        const bx = 1120
+        const bw = 200
+        const by = 360
+        const bDoorW = 64
+        const bdc = bx + bw / 2
+        return `
+${d.disc(430, 480, 300)}
+${d.rect(fx, fy, fw, base - fy)}
+${d.path(`M${fx} ${fy + 6} L${fx - 26} ${fy + awningDrop} L${fx + fw + 26} ${fy + awningDrop} L${fx + fw} ${fy + 6} Z`, { fill: PAPER })}
+${ribs}
+${d.rect(doorX, doorY, doorW, base - doorY)}
+${hook}
+${key}
+${d.path(`M${dc} ${base} C${dc + 30} ${base + 120} ${dc - 170} ${base + 150} ${dc - 170} ${base + 80} C${dc - 170} ${base + 30} ${dc - 70} ${base + 10} ${dc - 24} ${base}`)}
+${d.path(`M${dc} ${base} C${dc + 90} ${base + 120} ${bdc - 120} ${base + 120} ${bdc} ${base}`)}
+${d.rect(bx, by, bw, base - by)}
+${d.line(bx - 14, by, bx + bw + 14, by)}
+${d.rect(bx + 34, by + 50, 44, 44)}
+${d.rect(bx + bw - 78, by + 50, 44, 44)}
+${d.rect(bdc - bDoorW / 2, base - 120, bDoorW, 120)}`
     },
 }
 

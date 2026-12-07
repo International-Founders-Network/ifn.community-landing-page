@@ -19,13 +19,8 @@
         "instagram": false
       },
       "publicInBuild": false,
-      "imagesReady": false,
-      "imagesMissing": [
-        "public/blog/when-the-next-generation-does-not-want-the-family-business-hero.webp",
-        "public/blog/when-the-next-generation-does-not-want-the-family-business-hero-800.webp",
-        "public/blog/when-the-next-generation-does-not-want-the-family-business-thumb.webp",
-        "public/blog/when-the-next-generation-does-not-want-the-family-business-og.png"
-      ],
+      "imagesReady": true,
+      "imagesMissing": [],
       "images": {
         "hero": "/blog/when-the-next-generation-does-not-want-the-family-business-hero.webp",
         "hero800": "/blog/when-the-next-generation-does-not-want-the-family-business-hero-800.webp",
@@ -53,13 +48,8 @@
         "instagram": false
       },
       "publicInBuild": false,
-      "imagesReady": false,
-      "imagesMissing": [
-        "public/blog/investor-nos-when-you-pitch-in-your-second-language-hero.webp",
-        "public/blog/investor-nos-when-you-pitch-in-your-second-language-hero-800.webp",
-        "public/blog/investor-nos-when-you-pitch-in-your-second-language-thumb.webp",
-        "public/blog/investor-nos-when-you-pitch-in-your-second-language-og.png"
-      ],
+      "imagesReady": true,
+      "imagesMissing": [],
       "images": {
         "hero": "/blog/investor-nos-when-you-pitch-in-your-second-language-hero.webp",
         "hero800": "/blog/investor-nos-when-you-pitch-in-your-second-language-hero-800.webp",
@@ -87,13 +77,8 @@
         "instagram": false
       },
       "publicInBuild": false,
-      "imagesReady": false,
-      "imagesMissing": [
-        "public/blog/going-home-to-build-when-home-does-not-welcome-you-back-hero.webp",
-        "public/blog/going-home-to-build-when-home-does-not-welcome-you-back-hero-800.webp",
-        "public/blog/going-home-to-build-when-home-does-not-welcome-you-back-thumb.webp",
-        "public/blog/going-home-to-build-when-home-does-not-welcome-you-back-og.png"
-      ],
+      "imagesReady": true,
+      "imagesMissing": [],
       "images": {
         "hero": "/blog/going-home-to-build-when-home-does-not-welcome-you-back-hero.webp",
         "hero800": "/blog/going-home-to-build-when-home-does-not-welcome-you-back-hero-800.webp",
