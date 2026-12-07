@@ -215,6 +215,13 @@ export function Membership() {
                         <p className="text-xl leading-relaxed text-muted">
                             Guest for free meetups. Member for year-round access. Founder in Residence when you want priority seats and warm intros. Application required.
                         </p>
+                        {/* Copy v4 A: phones only, jumps past the intro to the three tier cards. */}
+                        <a
+                            href="#tiers"
+                            className="mt-6 inline-flex min-h-11 items-center text-base font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper md:hidden"
+                        >
+                            Compare tiers
+                        </a>
                     </div>
                     {/* What the money joins: two founders at one table. Desktop LCP;
                         on phones the same frame sits after the tier cards instead,
@@ -274,7 +281,7 @@ export function Membership() {
                 <>
                     <Container className="mb-16">
                         {/* Guest | Member | FiR: exactly three tier cards. */}
-                        <div className="grid items-stretch gap-8 md:grid-cols-3">
+                        <div id="tiers" className="grid scroll-mt-28 items-stretch gap-8 md:grid-cols-3">
                             {/* Guest */}
                             <div className="flex h-full flex-col rounded-2xl border border-rule bg-paper p-8">
                                 <p className={EYEBROW_ROW} aria-hidden="true">

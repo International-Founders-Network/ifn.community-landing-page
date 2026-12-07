@@ -71,6 +71,16 @@ export function NotFound() {
                         <p className="text-muted">Ask us anything directly.</p>
                     </li>
                 </ul>
+                {/* Copy v4 C. */}
+                <p className="mt-10 text-lg text-muted leading-relaxed">
+                    Looking for membership?{' '}
+                    <Link
+                        to="/membership"
+                        className="font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
+                    >
+                        Become a member
+                    </Link>
+                </p>
             </div>
         </Container>
     );
