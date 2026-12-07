@@ -612,7 +612,7 @@ function RailLink() {
         <Link
             to="/resources"
             className={cn(
-                'mt-7 inline-flex items-center gap-2 self-start',
+                'mt-7 inline-flex min-h-11 items-center gap-2 self-start',
                 'text-sm font-semibold text-ink underline underline-offset-4',
                 'decoration-rule transition-colors hover:decoration-ink',
                 FOCUS_RING,

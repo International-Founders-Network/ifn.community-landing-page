@@ -124,7 +124,7 @@ const FOCUS_RING =
  * `min-h-11` holds the 44px touch floor.
  */
 const LINK_CLASSES =
-    'inline-flex min-h-11 items-center rounded-none text-sm text-ink ' +
+    'inline-flex min-h-11 min-w-11 items-center rounded-none text-sm text-ink ' +
     'decoration-1 underline-offset-4 hover:underline ' +
     FOCUS_RING;
 
@@ -152,7 +152,7 @@ export function Footer() {
                     <div className="space-y-5 lg:col-span-5">
                         <Link
                             to="/"
-                            className={`inline-flex items-center rounded-none ${FOCUS_RING}`}
+                            className={`inline-flex min-h-11 min-w-11 items-center rounded-none ${FOCUS_RING}`}
                         >
                             <span className="font-['MuseoModerno'] text-3xl font-black tracking-tighter text-ink">
                                 IFN<span className="text-accent">.</span>

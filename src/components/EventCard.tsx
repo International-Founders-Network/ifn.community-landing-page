@@ -168,6 +168,10 @@ export function EventCard({ event, index, upcomingOnly = false }: EventCardProps
                         src={event.cover_url}
                         // Decorative: the poster repeats the title, which is the heading below.
                         alt=""
+                        // Intrinsic size hint so the box is reserved before the bytes land.
+                        // The h-48 frame and object-cover decide the rendered size.
+                        width={1200}
+                        height={630}
                         className="h-full w-full object-cover"
                         loading="lazy"
                     />

@@ -551,7 +551,7 @@ export function Navbar() {
                         reserves the pill for discrete controls. */}
                     <Link
                         to="/"
-                        className={`inline-flex min-h-11 items-center rounded-none ${FOCUS_RING}`}
+                        className={`inline-flex min-h-11 min-w-11 items-center rounded-none ${FOCUS_RING}`}
                     >
                         {/* The period is the wordmark's accent, one of the three
                             roles the accent is licensed to in plan section 2, and
