@@ -1,6 +1,6 @@
 ---
 title: "Austin ecosystem map for international founders"
-description: "A peer sketch of Station Austin, Capital Factory naming, IFN meetups, and how newcomers get warm intros without inventing a partner directory."
+description: "A peer sketch of Station Austin, IFN meetups, and how newcomers in Austin get warm intros."
 date: 2026-10-07
 updated: null
 draft: true
@@ -29,11 +29,9 @@ That question comes up often enough that it deserves its own post. This is a pee
 
 When Austin founders say "let's meet downtown," they often mean 701 Brazos St.
 
-The venue IFN uses for its monthly meetup is **Station Austin** (styled STATION Austin on its own site), at [stationaustin.org](https://stationaustin.org). Station Austin is powered by Capital Factory. In 2026, Capital Factory spun out STATION Austin as a nonprofit to carry the community and programming side of the work.
+The venue IFN uses for its monthly meetup is **Station Austin** (styled STATION Austin on its own site), at [stationaustin.org](https://stationaustin.org).
 
-You will hear people use both names for the same address. Someone who has been in Austin for years may say "Capital Factory" out of habit, while someone newer says "Station." If you are meeting someone there, confirm the address and the floor or room, not just the name.
-
-Capital Factory still comes up when people talk about investment and the accelerator history tied to that building. If those conversations matter to you, ask people who have direct experience rather than relying on secondhand summaries.
+If you are meeting someone at Station Austin, confirm the address and the floor or room.
 
 ## Who is in the room
 
