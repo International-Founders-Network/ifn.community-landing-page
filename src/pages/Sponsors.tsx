@@ -81,14 +81,13 @@ export function Sponsors() {
                             workshops. Sponsorship is paid. Packages and starting prices are below.
                         </p>
                     </div>
-                    {/* Reach, shown plainly: rows of founders seated and listening. Desktop
-                        LCP; phones see this frame above the audience box instead. Chosen
+                    {/* Reach, shown plainly: rows of founders seated and listening. Not the
+                        LCP (the three-line H1 is, measured 2026-12-07), so it stays lazy; phones see this frame above the audience box instead. Chosen
                         over gallery-aug-room (pack v2 s.19) on 2026-12-07 because that frame
                         centres the old venue wall sign. */}
                     <Photo
                         slot="gallery-aug-rows"
                         sizes="(min-width: 1280px) 480px, 38vw"
-                        priority
                         only="desktop"
                         className="w-full max-w-[480px] shrink-0 lg:w-[38%]"
                     />

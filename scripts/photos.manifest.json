@@ -293,12 +293,6 @@
         "why": "hero side plate, at most 520 CSS px"
       },
       {
-        "route": "/sponsors",
-        "slot": "gallery-aug-rows",
-        "width": 640,
-        "why": "hero side plate, at most 480 CSS px"
-      },
-      {
         "route": "/partners",
         "slot": "gallery-aug-skyline",
         "width": 640,
