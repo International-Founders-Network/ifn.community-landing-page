@@ -58,7 +58,7 @@ export type Photo = {
 export const photos: Record<PhotoSlot, Photo> = {
   "hero-band": {
     slot: "hero-band",
-    alt: "A wide circle of people seated in conversation across a daylit floor, several of them turned toward the camera and one standing at the back mid gesture, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
+    alt: "A wide circle of people seated in conversation across a daylit floor, several of them turned toward the camera and one standing at the back mid gesture, with IFN meetup slides on screens and downtown Austin through a full height glass wall.",
     sizes: "100vw",
     loading: "eager",
     fetchPriority: "high",
@@ -78,7 +78,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "founder-story": {
     slot: "founder-story",
-    alt: "Three people standing together in an open room, the one in the middle speaking with a raised hand, two of them holding drinks, with an IFN meetup slide on the screen behind them.",
+    alt: "People standing together in an open room, the one in the middle speaking with a raised hand, some of them holding drinks, with an IFN meetup slide on the screen behind them.",
     sizes: "(max-width: 1023px) 100vw, 904px",
     loading: "lazy",
     fetchPriority: "auto",
@@ -118,7 +118,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-apr-room": {
     slot: "gallery-apr-room",
-    alt: "A circle of people talking across a wide open floor, photographed from behind the back row, with IFN meetup slides on two screens and downtown Austin through the windows.",
+    alt: "A circle of people talking across a wide open floor, photographed from behind the back row, with IFN meetup slides on screens and downtown Austin through the windows.",
     sizes: "(max-width: 639px) 100vw, 75vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -208,7 +208,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-jul-screen": {
     slot: "gallery-jul-screen",
-    alt: "An IFN meetup slide projected on a pull down screen in a quiet corner of the room, two potted plants beside it and the ceiling lights reflected in the polished floor.",
+    alt: "An IFN meetup slide projected on a pull down screen in a quiet corner of the room, potted plants beside it and the ceiling lights reflected in the polished floor.",
     sizes: "(max-width: 639px) 100vw, 33vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -226,7 +226,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-feb-hall": {
     slot: "gallery-feb-hall",
-    alt: "Two small groups of people talking across a large open room with rows of empty chairs around them, under a steel and ductwork ceiling, with lit IFN meetup slides on the screens and the city lights at the windows.",
+    alt: "Small groups of people talking across a large open room with rows of empty chairs around them, under a steel and ductwork ceiling, with lit IFN meetup slides on the screens and the city lights at the windows.",
     sizes: "(max-width: 639px) 100vw, 42vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -244,7 +244,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-jul-standing": {
     slot: "gallery-jul-standing",
-    alt: "Three people standing and talking in an open room, two of them holding drinks, an IFN meetup slide on the screen behind them and another person standing further back beside the wall.",
+    alt: "People standing and talking in an open room, some of them holding drinks, an IFN meetup slide on the screen behind them and another person standing further back beside the wall.",
     sizes: "(max-width: 639px) 100vw, 58vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -262,7 +262,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-apr-seated": {
     slot: "gallery-apr-seated",
-    alt: "A full circle of people seated in conversation on an open floor, several of them turned toward the camera, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
+    alt: "People seated in a circle of chairs on an open floor, with International Founders Network slides on screens and city buildings through tall windows.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -335,7 +335,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-feb-room": {
     slot: "gallery-feb-room",
-    alt: "Two leather armchairs set in front of a large illuminated wall emblem at night, an IFN meetup slide on a screen to each side, empty chairs across the polished floor and one person seated at the edge of the frame.",
+    alt: "Leather armchairs set in front of a large illuminated wall emblem at night, an IFN meetup slide on a screen to each side, empty chairs across the polished floor and one person seated at the edge of the frame.",
     sizes: "(max-width: 639px) 100vw, 33vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -407,7 +407,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-aug-room": {
     slot: "gallery-aug-room",
-    alt: "A speaker with a microphone facing a seated audience across an open floor, photographed from the back of the room, with a meetup slide on a screen and a wall emblem behind.",
+    alt: "A speaker with a microphone stands in front of a large gear-shaped wall sign while people seated in rows listen, under industrial pendant lights.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -534,7 +534,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-aug-posters": {
     slot: "gallery-aug-posters",
-    alt: "Two people standing and talking in front of a wall of framed posters, one of them holding a drink.",
+    alt: "People standing and talking in front of a wall of framed posters, one of them holding a drink.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -552,7 +552,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-aug-wall": {
     slot: "gallery-aug-wall",
-    alt: "Two people standing with arms crossed in conversation in front of framed posters on a grey wall.",
+    alt: "People standing with arms crossed in conversation in front of framed posters on a grey wall.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -570,7 +570,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-aug-gesture": {
     slot: "gallery-aug-gesture",
-    alt: "Two people mid conversation in a room of hanging pendant lights, one gesturing with both hands, with other groups talking behind them.",
+    alt: "People mid conversation in a room of hanging pendant lights, one gesturing with both hands, with other groups talking behind them.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -606,7 +606,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-aug-pose": {
     slot: "gallery-aug-pose",
-    alt: "Two people facing the camera mid celebration in a meetup room, one seated with a laptop, others talking further back near framed posters.",
+    alt: "People facing the camera mid celebration in a meetup room, one seated with a laptop, others talking further back near framed posters.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -643,7 +643,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-aug-counter": {
     slot: "gallery-aug-counter",
-    alt: "Two people talking across a counter in front of framed posters, with a leafy plant beside them.",
+    alt: "People talking across a counter in front of framed posters, with a leafy plant beside them.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -841,7 +841,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-oct-group": {
     slot: "gallery-oct-group",
-    alt: "Attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with flags behind them.",
+    alt: "Attendees standing together on a red carpet in front of a large gear-shaped wall sign, with flags on both sides.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -895,7 +895,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-oct-host": {
     slot: "gallery-oct-host",
-    alt: "The host in a suit holds a microphone to open the evening beside an agenda slide, with the Capital Factory logo and a red carpet behind him.",
+    alt: "A man in a navy suit and glasses stands at a podium with a microphone, next to a screen that reads agenda for today. People sit at round tables in the foreground. A large gear-shaped wall sign and an American flag stand on a red carpet behind him.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -967,7 +967,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-oct-wifi": {
     slot: "gallery-oct-wifi",
-    alt: "Two attendees seated at a table and one standing nearby, with a Connect to Wi-Fi poster on the wall behind them.",
+    alt: "Attendees seated at a table and one standing nearby, with a Connect to Wi-Fi poster on the wall behind them.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -985,7 +985,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-oct-pair": {
     slot: "gallery-oct-pair",
-    alt: "Two attendees at a table looking toward the speaker.",
+    alt: "Attendees at a table looking toward the speaker.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1039,7 +1039,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-oct-room": {
     slot: "gallery-oct-room",
-    alt: "A wider view of the room with attendees at several tables and a Baker Botts sign on a screen.",
+    alt: "A wider view of the room with attendees at several tables and a sign on a screen.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1075,7 +1075,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-oct-speaker": {
     slot: "gallery-oct-speaker",
-    alt: "A speaker in a blue polo holds a microphone and a phone in front of the agenda slide, the flags and the Capital Factory logo.",
+    alt: "A man in a blue polo holds a microphone and a phone in front of a screen that reads agenda for today, with flags and a large gear-shaped wall sign behind him.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1111,7 +1111,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-oct-conversation": {
     slot: "gallery-oct-conversation",
-    alt: "Four attendees in conversation around a table.",
+    alt: "Attendees in conversation around a table.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1129,7 +1129,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-oct-one-on-one": {
     slot: "gallery-oct-one-on-one",
-    alt: "Two attendees talking one on one, one of them wearing headphones around his neck.",
+    alt: "Attendees talking one on one, one of them wearing headphones around his neck.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1147,7 +1147,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-oct-stage": {
     slot: "gallery-oct-stage",
-    alt: "A wider view of the group photo, with an International Founders Network screen on the left and the Capital Factory logo behind the group.",
+    alt: "Attendees standing together on a red carpet in front of a large gear-shaped wall sign, with an International Founders Network slide on a screen to the left and flags on both sides.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1165,7 +1165,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-group": {
     slot: "gallery-nov-group",
-    alt: "Attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with a thank you slide, flags and screens on either side.",
+    alt: "Meetup attendees standing in a row on a red carpet in front of a large gear-shaped wall sign, with flags beside them and thank-you slides on screens at both sides.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1221,7 +1221,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-remarks": {
     slot: "gallery-nov-remarks",
-    alt: "A speaker seated at a high table talks into a microphone, with two attendees standing nearby.",
+    alt: "A speaker seated at a high table talks into a microphone, with attendees standing nearby.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1239,7 +1239,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-listening": {
     slot: "gallery-nov-listening",
-    alt: "Attendees at high tables listening, one seated and two standing, with empty tables in the foreground.",
+    alt: "Attendees at high tables listening, one seated and others standing, with empty tables in the foreground.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1275,7 +1275,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-pab": {
     slot: "gallery-nov-pab",
-    alt: "An attendee in a brown shirt speaks into a microphone at a high table, with a PAB and Station Austin screen behind him.",
+    alt: "An attendee in a brown shirt speaks into a microphone at a high table, with a screen behind him.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1293,7 +1293,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-round": {
     slot: "gallery-nov-round",
-    alt: "An attendee seated at a round table speaks into a microphone, with two other attendees behind him.",
+    alt: "An attendee seated at a round table speaks into a microphone, with other attendees behind him.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1311,7 +1311,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-conversation": {
     slot: "gallery-nov-conversation",
-    alt: "Two attendees talking across a round wooden table, with a kitchen counter behind them.",
+    alt: "Attendees talking across a round wooden table, with a kitchen counter behind them.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1347,7 +1347,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-chat": {
     slot: "gallery-nov-chat",
-    alt: "Two attendees talking across a round table, one holding a phone.",
+    alt: "Attendees talking across a round table, one holding a phone.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1365,7 +1365,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-talk": {
     slot: "gallery-nov-talk",
-    alt: "Two attendees in conversation at a round table, with empty tables stretching out behind them.",
+    alt: "Attendees in conversation at a round table, with empty tables stretching out behind them.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1383,7 +1383,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-one-on-one": {
     slot: "gallery-nov-one-on-one",
-    alt: "Two attendees talking one on one across a round table.",
+    alt: "Attendees talking one on one across a round table.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1401,7 +1401,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-pair": {
     slot: "gallery-nov-pair",
-    alt: "Two attendees talking at a round table, with other conversations going on behind them.",
+    alt: "Attendees talking at a round table, with other conversations going on behind them.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1420,7 +1420,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-standing": {
     slot: "gallery-nov-standing",
-    alt: "Two attendees standing by a long table in a lounge area, facing the camera.",
+    alt: "Attendees standing by a long table in a lounge area, facing the camera.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1438,7 +1438,7 @@ export const photos: Record<PhotoSlot, Photo> = {
   },
   "gallery-nov-tables": {
     slot: "gallery-nov-tables",
-    alt: "Two attendees talking at a round table in the foreground, with other attendees at tables behind them.",
+    alt: "Attendees talking at a round table in the foreground, with other attendees at tables behind them.",
     sizes: "(max-width: 639px) 100vw, 67vw",
     loading: "lazy",
     fetchPriority: "auto",
@@ -1634,7 +1634,7 @@ export type GalleryFrame = {
 export const galleryFrames: GalleryFrame[] = [
   {
     slot: "gallery-apr-room",
-    alt: "A circle of people talking across a wide open floor, photographed from behind the back row, with IFN meetup slides on two screens and downtown Austin through the windows.",
+    alt: "A circle of people talking across a wide open floor, photographed from behind the back row, with IFN meetup slides on screens and downtown Austin through the windows.",
     tile: { width: 960, height: 540,
       src: "/photos/gallery-apr-room-960w.027dd49e39.jpg",
       avif: "/photos/gallery-apr-room-960w.c8a8313073.avif",
@@ -1689,7 +1689,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-jul-screen",
-    alt: "An IFN meetup slide projected on a pull down screen in a quiet corner of the room, two potted plants beside it and the ceiling lights reflected in the polished floor.",
+    alt: "An IFN meetup slide projected on a pull down screen in a quiet corner of the room, potted plants beside it and the ceiling lights reflected in the polished floor.",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-jul-screen-640w.eb1b0ba24b.jpg",
       avif: "/photos/gallery-jul-screen-640w.744ad513af.avif",
@@ -1700,7 +1700,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-feb-hall",
-    alt: "Two small groups of people talking across a large open room with rows of empty chairs around them, under a steel and ductwork ceiling, with lit IFN meetup slides on the screens and the city lights at the windows.",
+    alt: "Small groups of people talking across a large open room with rows of empty chairs around them, under a steel and ductwork ceiling, with lit IFN meetup slides on the screens and the city lights at the windows.",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-feb-hall-640w.32c37f82fd.jpg",
       avif: "/photos/gallery-feb-hall-640w.3896ddc8e9.avif",
@@ -1711,7 +1711,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-jul-standing",
-    alt: "Three people standing and talking in an open room, two of them holding drinks, an IFN meetup slide on the screen behind them and another person standing further back beside the wall.",
+    alt: "People standing and talking in an open room, some of them holding drinks, an IFN meetup slide on the screen behind them and another person standing further back beside the wall.",
     tile: { width: 704, height: 396,
       src: "/photos/gallery-jul-standing-704w.5a8fe64dda.jpg",
       avif: "/photos/gallery-jul-standing-704w.b6b528a69d.avif",
@@ -1722,7 +1722,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-apr-seated",
-    alt: "A full circle of people seated in conversation on an open floor, several of them turned toward the camera, with IFN meetup slides on two screens and downtown Austin through a full height glass wall.",
+    alt: "People seated in a circle of chairs on an open floor, with International Founders Network slides on screens and city buildings through tall windows.",
     tile: { width: 832, height: 468,
       src: "/photos/gallery-apr-seated-832w.119552ba97.jpg",
       avif: "/photos/gallery-apr-seated-832w.146bf5b30d.avif",
@@ -1766,7 +1766,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-feb-room",
-    alt: "Two leather armchairs set in front of a large illuminated wall emblem at night, an IFN meetup slide on a screen to each side, empty chairs across the polished floor and one person seated at the edge of the frame.",
+    alt: "Leather armchairs set in front of a large illuminated wall emblem at night, an IFN meetup slide on a screen to each side, empty chairs across the polished floor and one person seated at the edge of the frame.",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-feb-room-640w.6721e87eb2.jpg",
       avif: "/photos/gallery-feb-room-640w.09e8bdca94.avif",
@@ -1812,7 +1812,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-aug-room",
-    alt: "A speaker with a microphone facing a seated audience across an open floor, photographed from the back of the room, with a meetup slide on a screen and a wall emblem behind.",
+    alt: "A speaker with a microphone stands in front of a large gear-shaped wall sign while people seated in rows listen, under industrial pendant lights.",
     subjectScale: "lg",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-aug-room-640w.a2e9d6dfb8.jpg",
@@ -1896,7 +1896,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-aug-posters",
-    alt: "Two people standing and talking in front of a wall of framed posters, one of them holding a drink.",
+    alt: "People standing and talking in front of a wall of framed posters, one of them holding a drink.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-aug-posters-640w.808a644ee9.jpg",
@@ -1908,7 +1908,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-aug-wall",
-    alt: "Two people standing with arms crossed in conversation in front of framed posters on a grey wall.",
+    alt: "People standing with arms crossed in conversation in front of framed posters on a grey wall.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-aug-wall-640w.c178d1d448.jpg",
@@ -1920,7 +1920,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-aug-gesture",
-    alt: "Two people mid conversation in a room of hanging pendant lights, one gesturing with both hands, with other groups talking behind them.",
+    alt: "People mid conversation in a room of hanging pendant lights, one gesturing with both hands, with other groups talking behind them.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-aug-gesture-640w.67400273f9.jpg",
@@ -1944,7 +1944,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-aug-pose",
-    alt: "Two people facing the camera mid celebration in a meetup room, one seated with a laptop, others talking further back near framed posters.",
+    alt: "People facing the camera mid celebration in a meetup room, one seated with a laptop, others talking further back near framed posters.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-aug-pose-640w.921e9296b3.jpg",
@@ -1968,7 +1968,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-aug-counter",
-    alt: "Two people talking across a counter in front of framed posters, with a leafy plant beside them.",
+    alt: "People talking across a counter in front of framed posters, with a leafy plant beside them.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-aug-counter-640w.e1a4edf7f1.jpg",
@@ -2100,7 +2100,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-oct-group",
-    alt: "Attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with flags behind them.",
+    alt: "Attendees standing together on a red carpet in front of a large gear-shaped wall sign, with flags on both sides.",
     subjectScale: "lg",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-oct-group-640w.680e442be8.jpg",
@@ -2136,7 +2136,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-oct-host",
-    alt: "The host in a suit holds a microphone to open the evening beside an agenda slide, with the Capital Factory logo and a red carpet behind him.",
+    alt: "A man in a navy suit and glasses stands at a podium with a microphone, next to a screen that reads agenda for today. People sit at round tables in the foreground. A large gear-shaped wall sign and an American flag stand on a red carpet behind him.",
     subjectScale: "lg",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-oct-host-640w.08dd03755f.jpg",
@@ -2184,7 +2184,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-oct-wifi",
-    alt: "Two attendees seated at a table and one standing nearby, with a Connect to Wi-Fi poster on the wall behind them.",
+    alt: "Attendees seated at a table and one standing nearby, with a Connect to Wi-Fi poster on the wall behind them.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-oct-wifi-640w.f0e38ae4dd.jpg",
@@ -2196,7 +2196,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-oct-pair",
-    alt: "Two attendees at a table looking toward the speaker.",
+    alt: "Attendees at a table looking toward the speaker.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-oct-pair-640w.98dc759d7c.jpg",
@@ -2232,7 +2232,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-oct-room",
-    alt: "A wider view of the room with attendees at several tables and a Baker Botts sign on a screen.",
+    alt: "A wider view of the room with attendees at several tables and a sign on a screen.",
     subjectScale: "lg",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-oct-room-640w.03e33ea1ae.jpg",
@@ -2256,7 +2256,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-oct-speaker",
-    alt: "A speaker in a blue polo holds a microphone and a phone in front of the agenda slide, the flags and the Capital Factory logo.",
+    alt: "A man in a blue polo holds a microphone and a phone in front of a screen that reads agenda for today, with flags and a large gear-shaped wall sign behind him.",
     subjectScale: "lg",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-oct-speaker-640w.d2f266a49a.jpg",
@@ -2280,7 +2280,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-oct-conversation",
-    alt: "Four attendees in conversation around a table.",
+    alt: "Attendees in conversation around a table.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-oct-conversation-640w.97fd56d1b2.jpg",
@@ -2292,7 +2292,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-oct-one-on-one",
-    alt: "Two attendees talking one on one, one of them wearing headphones around his neck.",
+    alt: "Attendees talking one on one, one of them wearing headphones around his neck.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-oct-one-on-one-640w.679b24a88b.jpg",
@@ -2304,7 +2304,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-oct-stage",
-    alt: "A wider view of the group photo, with an International Founders Network screen on the left and the Capital Factory logo behind the group.",
+    alt: "Attendees standing together on a red carpet in front of a large gear-shaped wall sign, with an International Founders Network slide on a screen to the left and flags on both sides.",
     subjectScale: "lg",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-oct-stage-640w.e4901dde63.jpg",
@@ -2316,7 +2316,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-group",
-    alt: "Attendees standing together for a group photo on a red carpet in front of the Capital Factory logo, with a thank you slide, flags and screens on either side.",
+    alt: "Meetup attendees standing in a row on a red carpet in front of a large gear-shaped wall sign, with flags beside them and thank-you slides on screens at both sides.",
     subjectScale: "lg",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-group-640w.b0e67e0196.jpg",
@@ -2352,7 +2352,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-remarks",
-    alt: "A speaker seated at a high table talks into a microphone, with two attendees standing nearby.",
+    alt: "A speaker seated at a high table talks into a microphone, with attendees standing nearby.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-remarks-640w.3d8ecc1960.jpg",
@@ -2364,7 +2364,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-listening",
-    alt: "Attendees at high tables listening, one seated and two standing, with empty tables in the foreground.",
+    alt: "Attendees at high tables listening, one seated and others standing, with empty tables in the foreground.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-listening-640w.236efcefdd.jpg",
@@ -2388,7 +2388,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-pab",
-    alt: "An attendee in a brown shirt speaks into a microphone at a high table, with a PAB and Station Austin screen behind him.",
+    alt: "An attendee in a brown shirt speaks into a microphone at a high table, with a screen behind him.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-pab-640w.ca41e959de.jpg",
@@ -2400,7 +2400,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-round",
-    alt: "An attendee seated at a round table speaks into a microphone, with two other attendees behind him.",
+    alt: "An attendee seated at a round table speaks into a microphone, with other attendees behind him.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-round-640w.b06d2c25a2.jpg",
@@ -2412,7 +2412,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-conversation",
-    alt: "Two attendees talking across a round wooden table, with a kitchen counter behind them.",
+    alt: "Attendees talking across a round wooden table, with a kitchen counter behind them.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-conversation-640w.c6cea22614.jpg",
@@ -2436,7 +2436,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-chat",
-    alt: "Two attendees talking across a round table, one holding a phone.",
+    alt: "Attendees talking across a round table, one holding a phone.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-chat-640w.1c36655700.jpg",
@@ -2448,7 +2448,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-talk",
-    alt: "Two attendees in conversation at a round table, with empty tables stretching out behind them.",
+    alt: "Attendees in conversation at a round table, with empty tables stretching out behind them.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-talk-640w.1790ac5373.jpg",
@@ -2460,7 +2460,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-one-on-one",
-    alt: "Two attendees talking one on one across a round table.",
+    alt: "Attendees talking one on one across a round table.",
     subjectScale: "sm",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-one-on-one-640w.c0713e85b8.jpg",
@@ -2472,7 +2472,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-pair",
-    alt: "Two attendees talking at a round table, with other conversations going on behind them.",
+    alt: "Attendees talking at a round table, with other conversations going on behind them.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-pair-640w.21a3ccae86.jpg",
@@ -2484,7 +2484,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-standing",
-    alt: "Two attendees standing by a long table in a lounge area, facing the camera.",
+    alt: "Attendees standing by a long table in a lounge area, facing the camera.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-standing-640w.e8824cd6f0.jpg",
@@ -2496,7 +2496,7 @@ export const galleryFrames: GalleryFrame[] = [
   },
   {
     slot: "gallery-nov-tables",
-    alt: "Two attendees talking at a round table in the foreground, with other attendees at tables behind them.",
+    alt: "Attendees talking at a round table in the foreground, with other attendees at tables behind them.",
     subjectScale: "md",
     tile: { width: 640, height: 360,
       src: "/photos/gallery-nov-tables-640w.8a586481e6.jpg",
