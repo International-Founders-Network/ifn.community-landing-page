@@ -434,7 +434,7 @@ export function GalleryPreview() {
                             to="/gallery"
                             className="inline-flex min-h-11 items-center rounded-none text-base font-medium text-ink underline decoration-rule underline-offset-4 transition-colors hover:decoration-ink focus-visible:outline-hidden focus-visible:[box-shadow:0_0_0_2px_var(--paper),0_0_0_4px_var(--ink)]"
                         >
-                            Meetup Photographs
+                            See meetup photos
                         </Link>
                     </div>
                 </div>
