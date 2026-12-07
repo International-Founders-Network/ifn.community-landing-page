@@ -1,4 +1,4 @@
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Container } from '../components/Container';
@@ -165,6 +165,18 @@ export function Contact() {
                                         hello@ifn.community
                                     </a>
                                     .
+                                </p>
+                            )}
+                            {/* Copy v4 B: general intro only; a FiR applicant is already applying. */}
+                            {!isFirIntent && (
+                                <p className="mt-4 text-lg text-muted leading-relaxed">
+                                    Want year-round access?{' '}
+                                    <Link
+                                        to="/membership"
+                                        className="font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
+                                    >
+                                        Become a member
+                                    </Link>
                                 </p>
                             )}
                         </div>
