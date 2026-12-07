@@ -127,12 +127,11 @@ export function CodeOfConduct() {
                             >
                                 hello@ifn.community
                             </a>
-                            . That address reaches the founding team directly.
+                            . That address reaches IFN organizers.
                         </p>
                         <p className="mt-4 text-lg leading-relaxed text-muted">
-                            IFN is run by a small team, so we will not pretend there is a duty desk waiting.
-                            What we can promise is that every report is read, kept private, and answered by a
-                            person. Depending on what happened, we take one of these three steps:
+                            Every report is read, kept private, and answered by a person. Depending on what
+                            happened, we take one of these three steps:
                         </p>
                         <ol className="mt-8 list-none space-y-4 p-0">
                             {ENFORCEMENT_LADDER.map((step, index) => (
