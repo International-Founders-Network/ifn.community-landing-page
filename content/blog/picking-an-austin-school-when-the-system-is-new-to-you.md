@@ -31,7 +31,7 @@ Many families arrive expecting to choose a school the way they would choose a do
 
 The [Texas Education Agency](https://tea.texas.gov/about-tea/contact-us/general-inquiry/enrollment-public-school) describes enrollment as something districts and campuses handle locally. Families generally enroll in the district where they live, or they choose another public option such as a charter school. Each district sets its own attendance zones, so your street address maps to a specific campus, usually called your zoned school.
 
-The Austin area spans more than one school district. Some founders are surprised to learn that an address with an Austin mailing label sits in a different district altogether. So the first question is which district your address is in. Questions about specific schools come after that.
+The Austin area is served by more than one school district, and some addresses inside Austin sit outside Austin ISD. So the first question is which district your address is in. Questions about specific schools come after that.
 
 Inside Austin ISD, the district's [enrollment process page](https://www.austinisd.org/enrollment/process) says students who live within district boundaries are guaranteed a seat at their zoned school. That seat is the floor. Anything beyond it takes a request or an application:
 
@@ -40,7 +40,7 @@ Inside Austin ISD, the district's [enrollment process page](https://www.austinis
 - **Charter schools** are public options with their own enrollment processes.
 - **Private schools** sit outside the public system and set their own admissions and timelines.
 
-Families also register or re-register every year. That catches some founders off guard once the first year feels settled.
+In Austin ISD, families also register or re-register every year. That catches some founders off guard once the first year feels settled.
 
 ## Questions peers wish they had asked sooner
 

@@ -47,15 +47,15 @@ They may not know how things work. Do you order at the counter or sit down? Is t
 
 And they may not know what anything is called. A dish, a service, or a product with no English description is easy to skip.
 
-Owners who picked one of these gaps and explained it plainly say they got fewer confused questions afterward. Some added a short line under the sign saying what the shop does. Some put a note in the window saying walk-ins are welcome. Some kept the original names on the menu and added a sentence of description beside each one. None of them talk about it as a big change. What they mention is that fewer people stand at the door unsure.
+Owners who picked one of these gaps and explained it plainly say it seemed to help. Some added a short line under the sign saying what the shop does. Some put a note in the window saying walk-ins are welcome. Some kept the original names on the menu and added a sentence of description beside each one. None of them talk about it as a big change.
 
 ## Showing up on the block
 
 The other half of being visible happens outside the shop.
 
-Peers mention neighborhood associations as a place to be seen once and remembered. Going to a meeting, listening more than talking, and saying what your shop is can do more than people expect. Nearby businesses come up too. The owners next door get asked for directions and recommendations all day, and many have never been inside the shop beside them. Some owners in the room started by walking over to say hello. Later they sent customers each other's way when it made sense.
+Peers mention neighborhood associations as a place to be seen once and remembered. That can mean going to a meeting, listening more than talking, and saying what your shop is. Nearby businesses come up too. The owners next door get asked for directions and recommendations all day, and many have never been inside the shop beside them. Some owners in the room started by walking over to say hello. Later they sent customers each other's way when it made sense.
 
-Schools and community events are the other common thread. A table at a neighborhood event, helping with something a local school is running, or simply turning up to things on the block puts a face to the storefront. Owners say the face matters. Locals who have met the owner once tend to walk in differently.
+Schools and community events are the other common thread. A table at a neighborhood event, helping with something a local school is running, or simply turning up to things on the block puts a face to the storefront. Owners say the face matters. Some owners feel that locals who have met them once walk in differently.
 
 Nobody describes this as fast. It is ordinary neighborly work, done over seasons.
 
@@ -63,7 +63,7 @@ Nobody describes this as fast. It is ordinary neighborly work, done over seasons
 
 A worry that comes up often is about losing the place. Owners fear that explaining means watering down: English names on everything, a menu built for strangers, regulars who stop feeling at home.
 
-Peers who have been through it describe a narrower change. They translate the welcome and leave the business alone. The food, the service, the music, and the language at the counter stay as they are. The changes are at the front door: a sign a stranger can read, a menu line that says what a dish is, a greeting that tells a newcomer they came to the right place. Regulars rarely notice. New people do.
+Peers who have been through it describe a narrower change. They translate the welcome and leave the business alone. The food, the service, the music, and the language at the counter stay as they are. The changes are at the front door: a sign a stranger can read, a menu line that says what a dish is, a greeting that tells a newcomer they came to the right place. Owners who made these changes say their regulars did not seem to mind.
 
 Some owners point out that curiosity is often what brings a new customer in, and a shop that is clearly itself gives people something to be curious about.
 
@@ -71,7 +71,7 @@ Becoming visible to new customers can also raise a different question. Some owne
 
 ## Online is part of the block now
 
-Many neighbors find a shop on their phone before they notice it on the sidewalk. The advice in the room is plain: keep your basic listing details accurate and current wherever your business shows up online. That means the right hours, the right address, a phone number someone answers, and a short line in English about what the place is. Holiday hours and closures matter too. A locked door during listed hours is a hard first impression to undo.
+Some neighbors find a shop on their phone first. The advice in the room is plain: keep your basic listing details accurate and current wherever your business shows up online. That means the right hours, the right address, a phone number someone answers, and a short line in English about what the place is. Holiday hours and closures matter too. A locked door during listed hours is a hard first impression to undo.
 
 Peers keep this part simple and honest. The room does not trade tricks for getting attention online.
 
