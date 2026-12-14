@@ -1,6 +1,108 @@
 {
   "posts": [
     {
+      "slug": "invisible-to-the-neighborhood-immigrant-shops-in-austin",
+      "title": "Invisible to the neighborhood: immigrant shops in Austin",
+      "date": "2026-12-17",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "smb",
+        "austin",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": false,
+      "imagesMissing": [
+        "public/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-hero.webp",
+        "public/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-hero-800.webp",
+        "public/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-thumb.webp",
+        "public/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-og.png"
+      ],
+      "images": {
+        "hero": "/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-hero.webp",
+        "hero800": "/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-hero-800.webp",
+        "thumb": "/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-thumb.webp",
+        "og": "/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-og.png"
+      },
+      "imageAlt": "Diagram: a small storefront with an awning on a quiet street, its door marked in crimson, and a short path from the sidewalk curving toward it."
+    },
+    {
+      "slug": "picking-an-austin-school-when-the-system-is-new-to-you",
+      "title": "Picking an Austin school when the system is new to you",
+      "date": "2026-12-16",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "landing-in-austin",
+        "family",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": false,
+      "imagesMissing": [
+        "public/blog/picking-an-austin-school-when-the-system-is-new-to-you-hero.webp",
+        "public/blog/picking-an-austin-school-when-the-system-is-new-to-you-hero-800.webp",
+        "public/blog/picking-an-austin-school-when-the-system-is-new-to-you-thumb.webp",
+        "public/blog/picking-an-austin-school-when-the-system-is-new-to-you-og.png"
+      ],
+      "images": {
+        "hero": "/blog/picking-an-austin-school-when-the-system-is-new-to-you-hero.webp",
+        "hero800": "/blog/picking-an-austin-school-when-the-system-is-new-to-you-hero-800.webp",
+        "thumb": "/blog/picking-an-austin-school-when-the-system-is-new-to-you-thumb.webp",
+        "og": "/blog/picking-an-austin-school-when-the-system-is-new-to-you-og.png"
+      },
+      "imageAlt": "Diagram: a house outline linked by a line to a school building outline, with a dashed boundary around both and a small calendar page to one side."
+    },
+    {
+      "slug": "when-you-cannot-find-one-reliable-skilled-person-to-hire",
+      "title": "When you cannot find one reliable skilled person to hire",
+      "date": "2026-12-15",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "hiring",
+        "smb",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": false,
+      "imagesMissing": [
+        "public/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-hero.webp",
+        "public/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-hero-800.webp",
+        "public/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-thumb.webp",
+        "public/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-og.png"
+      ],
+      "images": {
+        "hero": "/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-hero.webp",
+        "hero800": "/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-hero-800.webp",
+        "thumb": "/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-thumb.webp",
+        "og": "/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-og.png"
+      },
+      "imageAlt": "Diagram: an empty workbench with one stool, a row of small doors along the top, and a single path in crimson leading from one door to the bench."
+    },
+    {
       "slug": "when-the-next-generation-does-not-want-the-family-business",
       "title": "When the next generation does not want the family business",
       "date": "2026-12-10",
