@@ -121,6 +121,43 @@ export function toWorkshopRecords(items) {
 }
 
 /**
+ * WORKSHOPS.JSON KEEPS PAST WORKSHOPS.
+ *
+ * lu.ma/claudeworkshops lists a workshop under "upcoming" only until it ends,
+ * so a sync that reads only upcoming entries drops a workshop as soon as it
+ * is over. The Dec 15, 2026 sync did exactly that to the Dec 3 and Dec 14
+ * workshops. workshops.json is the record of IFN's workshops, past and
+ * upcoming: the pages decide what is upcoming at render time from `end_at`
+ * (upcomingWorkshops in src/data/workshopsData.ts), and
+ * src/pages/workshops.test.tsx expects the December workshops to stay in the
+ * file until the last one ends.
+ *
+ * So the workshops job reads the calendar's past entries too, and merges
+ * everything it found with what the file already holds. A fresh record from
+ * Luma wins; a record Luma no longer returns (for example one that fell off
+ * the past list) is kept as it was last written. The file is only replaced by
+ * what Luma returns when there is no readable previous file.
+ */
+export function mergeWorkshopHistory(previous, fresh) {
+    const byId = new Map();
+    for (const record of Array.isArray(previous) ? previous : []) {
+        if (record && typeof record.id === 'string' && record.id && record.start_at) byId.set(record.id, record);
+    }
+    for (const record of fresh) byId.set(record.id, record);
+    return [...byId.values()].sort((a, b) => Date.parse(a.start_at) - Date.parse(b.start_at));
+}
+
+/** The records already in workshops.json, or [] when it is missing or unreadable. */
+export function readWorkshopHistory(file) {
+    try {
+        const parsed = JSON.parse(fs.readFileSync(file, 'utf8'));
+        return Array.isArray(parsed) ? parsed : [];
+    } catch {
+        return [];
+    }
+}
+
+/**
  * FAILURE ISOLATION BETWEEN CALENDARS.
  *
  * Each job scrapes one calendar and owns one output file. A job that throws, or
