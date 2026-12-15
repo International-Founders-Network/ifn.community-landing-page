@@ -26,5 +26,8 @@
   { "slug": "bringing-an-established-small-business-to-austin", "scene": "storefront", "titleFragment": "Bringing your business" },
   { "slug": "finding-us-advisors-and-a-first-board", "scene": "advisors", "titleFragment": "Advisors and a first board" },
   { "slug": "what-people-do-not-say-after-the-startup-dies", "scene": "after-close", "titleFragment": "After the startup closes" },
-  { "slug": "the-week-before-payroll-when-the-invoices-are-still-out", "scene": "payroll-week", "titleFragment": "The week before payroll" }
+  { "slug": "the-week-before-payroll-when-the-invoices-are-still-out", "scene": "payroll-week", "titleFragment": "The week before payroll" },
+  { "slug": "going-home-to-build-when-home-does-not-welcome-you-back", "scene": "home-return", "titleFragment": "Going home to build" },
+  { "slug": "investor-nos-when-you-pitch-in-your-second-language", "scene": "second-language", "titleFragment": "Investor nos in a second language" },
+  { "slug": "when-the-next-generation-does-not-want-the-family-business", "scene": "next-generation", "titleFragment": "When the next generation says no" }
 ]
