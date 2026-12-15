@@ -722,16 +722,28 @@ recurrence claim is carried by copy.
   no individual**, because consent to appear in a photograph is not consent to
   be named in markup, and it **names no venue**, because the venue is stated by
   the events feed where it can be kept current.
-- Grade is baked in at build: per-night white balance, saturation to about 0.55,
-  black point lifted 4%, white point pulled to 92%. No duotone, no heavy
-  stylisation. The amateurness of these photographs is the credibility.
-- **Weight, measured rather than budgeted.** The home page at a 1440 viewport at
-  1x fetches **136.6KB** of AVIF (hero band 47.8KB at the 1440 tier, middle stop
-  18.8KB at 640, FounderStory 31.7KB at 960 since its placement widened to
-  904 CSS px, and the three GalleryPreview tiles at 8.7, 16.3 and 13.4KB)
-  against a 500KB page budget, and the hero band clears its own 110KB cap at
-  47.8KB. The gallery grid renders the 640px tile tier ONLY, which is 155.1KB of
-  AVIF for all ten frames against a 256KB manifest budget; the 1280px `view`
+- **Original colour, no grade (since 2026-12-06).** Every derivative ships the
+  colour of the founder-approved album: the phone's Display P3 source is
+  converted to sRGB through its embedded profile, an sRGB ICC profile is embedded
+  in every AVIF, WebP and JPEG, and nothing else touches tone or colour. The
+  earlier grade (saturation 0.55, black point lifted 4%, white point pulled to
+  92%, a per-night white balance) was removed on the founder's instruction to
+  "stop over-processing color and bring the original colors back"; it was most of
+  the gap between the site and the albums. The grade mechanism survives in the
+  manifest as an opt-in only. No duotone, no stylisation. The amateurness of
+  these photographs is the credibility.
+- Encodes are AVIF q72 4:4:4, WebP q88, JPEG q88 4:4:4 (no chroma subsampling
+  where the format allows it).
+- **Weight, measured rather than budgeted (re-measured 2026-12-06 after the
+  return to original colour and the q72 4:4:4 encodes).** The home page at a
+  1440 viewport at 1x fetches **365.6KB** of AVIF (hero band 134.6KB at the 1440
+  tier, middle stop 44.9KB at 640, FounderStory 60.3KB at 960, and the three
+  GalleryPreview tiles at 65.1, 40.9 and 19.7KB) against a 500KB page budget.
+  The hero band's own cap was raised from 110KB to 140KB in the manifest, with
+  the measurement, rather than buying the bytes back with colour. The gallery
+  grid renders one tile tier per frame ONLY, 2539.9KB of AVIF across all 74
+  frames on a full scroll (cap raised to 2600KB), lazy below the first row; the
+  1280px `view`
   tier is fetched only when a reader opens a frame. **The list of slots that
   sums to the page figure lives in the manifest** under `budget.landingAt1440`,
   because the runner used to name them in JavaScript and went stale twice in one

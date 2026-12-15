@@ -1,4 +1,4 @@
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Container } from '../components/Container';
@@ -48,6 +48,7 @@ function RequiredMark() {
 export function Contact() {
     const [searchParams] = useSearchParams();
     const intent = (searchParams.get('intent') || '').toLowerCase();
+    const isFirIntent = intent === 'founder-in-residence' || intent === 'fir';
     const intentPrefill =
         intent === 'sponsor' || intent === 'sponsors'
             ? 'I am interested in sponsoring an IFN meetup. Category / package preference: '
@@ -55,7 +56,7 @@ export function Contact() {
               ? 'I want to propose or host an IFN workshop. Topic / format: '
               : intent === 'partner' || intent === 'partners'
                 ? 'I want to propose a collaboration with IFN (venue / format / ops): '
-                : intent === 'founder-in-residence' || intent === 'fir'
+                : isFirIntent
                   ? 'I want to apply for Founder in Residence. Brief background and why: '
                   : intent === 'membership' || intent === 'member'
                     ? 'I have a question about IFN membership: '
@@ -149,16 +150,35 @@ export function Contact() {
                             <h1 className="text-4xl sm:text-5xl font-bold text-ink mb-5 tracking-tight leading-tight">
                                 Contact <Emphasis>IFN</Emphasis>
                             </h1>
-                            <p className="text-lg text-muted leading-relaxed">
-                                Need a reply? Email{' '}
-                                <a
-                                    href="mailto:hello@ifn.community"
-                                    className="font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
-                                >
-                                    hello@ifn.community
-                                </a>
-                                . The form saves a message for organizers. It does not email anyone.
-                            </p>
+                            {isFirIntent ? (
+                                <p className="text-lg text-muted leading-relaxed">
+                                    Applying for Founder in Residence? Save your application below. An
+                                    organizer reviews each application.
+                                </p>
+                            ) : (
+                                <p className="text-lg text-muted leading-relaxed">
+                                    For a reply, email{' '}
+                                    <a
+                                        href="mailto:hello@ifn.community"
+                                        className="font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
+                                    >
+                                        hello@ifn.community
+                                    </a>
+                                    .
+                                </p>
+                            )}
+                            {/* Copy v4 B: general intro only; a FiR applicant is already applying. */}
+                            {!isFirIntent && (
+                                <p className="mt-4 text-lg text-muted leading-relaxed">
+                                    Want year-round access?{' '}
+                                    <Link
+                                        to="/membership"
+                                        className="font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
+                                    >
+                                        Become a member
+                                    </Link>
+                                </p>
+                            )}
                         </div>
 
                         <div>
@@ -175,7 +195,7 @@ export function Contact() {
                                         <h3 className="font-semibold text-ink">Email</h3>
                                         <a
                                             href="mailto:hello@ifn.community"
-                                            className="text-muted underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-ink transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper rounded-sm"
+                                            className="inline-flex min-h-11 items-center text-muted underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-ink transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper rounded-sm"
                                         >
                                             hello@ifn.community
                                         </a>
@@ -210,14 +230,14 @@ export function Contact() {
                                          * new information rather than a repeat.
                                          */}
                                         <p className="text-muted">
-                                            One in-person meetup a month, hosted by our venue partner in downtown
-                                            Austin. Dates and sign-up are published on Luma.
+                                            One meetup a month in downtown Austin. Dates and sign-up are on
+                                            Luma.
                                         </p>
                                         <a
                                             href={LUMA_CALENDAR_URL}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="mt-2 inline-flex items-center gap-1 font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper rounded-sm"
+                                            className="mt-2 inline-flex min-h-11 items-center gap-1 font-semibold text-ink underline decoration-rule underline-offset-4 hover:decoration-ink transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-paper rounded-sm"
                                         >
                                             See upcoming dates on Luma
                                             <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -285,8 +305,9 @@ export function Contact() {
                                 <div>
                                     <h2 className="text-xl font-bold text-ink">Save a message</h2>
                                     <p className="mt-1 text-sm text-muted">
-                                        Optional form. Saves for organizers; does not email anyone. Prefer a
-                                        reply? Use hello@ifn.community. An asterisk (*) marks a required field.
+                                        This form saves your message for IFN organizers. It does not send
+                                        email. For a reply, use hello@ifn.community. Fields marked * are
+                                        required.
                                     </p>
                                 </div>
 
@@ -410,7 +431,7 @@ export function Contact() {
                                     fullWidth
                                     disabled={isSubmitting}
                                     aria-busy={isSubmitting}
-                                    className="gap-2 shadow-lg"
+                                    className="gap-2"
                                 >
                                     {isSubmitting ? 'Saving…' : 'Save a message'}
                                     <Send className="w-4 h-4" aria-hidden="true" />

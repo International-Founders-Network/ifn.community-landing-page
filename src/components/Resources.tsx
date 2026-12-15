@@ -247,15 +247,13 @@ export function Resources() {
                         A practical <Emphasis>library</Emphasis> for international founders
                     </h1>
                     <p className="text-lg text-muted leading-relaxed">
-                        Written for people building a company in a country they did not grow up in:
-                        registering the business, opening a United States bank account, understanding
-                        visa options, and finding the first customers here. Pick who you are and where
-                        you are, and see what the library covers.
+                        For people building a company in a country they did not grow up in.
+                        Registering the business, opening a U.S. bank account, visa options, first
+                        customers. Pick your founder type and stage to see what is covered.
                     </p>
                     <p className="mt-6 text-base text-muted leading-relaxed border-t border-rule pt-6">
-                        Most of these guides are still being written. We work through them in the
-                        order the questions come up at our monthly meetups in Austin, and members
-                        receive each one as it is finished.
+                        Most of these guides are still being written. We write them in the order
+                        founders ask at the Austin meetups. Finished guides are for members.
                     </p>
                 </div>
 
@@ -470,9 +468,8 @@ export function Resources() {
                                                             Nothing in this stage is published yet
                                                         </h3>
                                                         <p className="text-muted leading-relaxed">
-                                                            These are the guides we are writing, in the order the
-                                                            questions come up at the monthly meetups in Austin.
-                                                            Members read each one first.{' '}
+                                                            We are writing these now. Finished guides are for
+                                                            members.{' '}
                                                             <Link to="/membership" className={TEXT_LINK}>
                                                                 See what membership includes
                                                             </Link>
@@ -546,7 +543,7 @@ export function Resources() {
                                                             footer={!resource.link && libraryLinks.length === 0 && (
                                                                 <p className={STATUS_TEXT}>
                                                                     <Clock size={16} aria-hidden="true" />
-                                                                    {resource.isComingSoon ? 'Being written' : 'Not published yet'}
+                                                                    Being written
                                                                 </p>
                                                             )}
                                                         />

@@ -97,9 +97,9 @@ export interface RouteSeo {
  */
 export const ROUTE_SEO: Record<string, RouteSeo> = {
     '/': {
-        title: 'International Founders Network | Austin meetups',
+        title: `${SITE_NAME} | Building in the U.S.`,
         description:
-            'Free in-person meetups for international and immigrant founders in Austin. Optional membership. Next date on Luma.',
+            'A practical network for international founders building in the U.S. Free monthly meetups in Austin. Optional membership.',
         indexable: true,
         priority: 1.0,
         changefreq: 'weekly',
@@ -107,7 +107,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     '/about': {
         title: `About IFN | ${SITE_NAME}`,
         description:
-            'Built in Austin for founders who came from somewhere else. Free monthly meetups. Optional membership. No equity. No invented claims.',
+            'For founders building a company in a country they did not grow up in. Free monthly meetups in Austin since January 2026. No equity.',
         indexable: true,
         priority: 0.8,
         changefreq: 'monthly',
@@ -115,15 +115,15 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     '/events': {
         title: 'Monthly founder meetups in Austin | IFN',
         description:
-            'Free monthly meetups for international founders in Austin. Register on Luma. That calendar is the source of truth.',
+            'Free monthly meetups for international founders in downtown Austin. Short one-to-one talks, then an open room. Register on Luma.',
         indexable: true,
         priority: 0.9,
         changefreq: 'weekly',
     },
     '/membership': {
-        title: `Membership | IFN.community`,
+        title: `Membership | ${SITE_NAME}`,
         description:
-            'Guest meetups are free. Member is $149/year plus applicable sales tax. Founder in Residence starts from $1,800/year plus applicable sales tax, by application.',
+            'Guest is free. Member is $149/year plus applicable sales tax. Founder in Residence is by application. Starting from $1,800/year.',
         indexable: true,
         priority: 0.8,
         changefreq: 'monthly',
@@ -131,7 +131,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     '/resources': {
         title: 'Resources for international founders | IFN',
         description:
-            'A resource library for international and immigrant founders: incorporating in the US as a non-resident, banking, visas, fundraising, and the first hires.',
+            'Guides for international founders on U.S. company setup, banking, visas, hiring and fundraising. Being written now. Finished guides are for members.',
         indexable: true,
         priority: 0.8,
         changefreq: 'monthly',
@@ -139,7 +139,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     '/gallery': {
         title: `Meetup photos | ${SITE_NAME}`,
         description:
-            'Photographs from IFN’s monthly international founder meetups in Austin.',
+            'Photos from IFN meetups for international founders in Austin.',
         indexable: true,
         priority: 0.5,
         changefreq: 'monthly',
@@ -147,7 +147,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     '/partners': {
         title: `Partners | ${SITE_NAME}`,
         description:
-            'Working collaborators who help run IFN meetups in Austin: Station Austin, Reuneo, Yani Partners. Not paid sponsorship.',
+            'Station Austin hosts IFN meetups. Reuneo runs the one-to-one format. Yani Partners is the technology partner for founders.',
         indexable: true,
         priority: 0.6,
         changefreq: 'monthly',
@@ -155,15 +155,15 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     '/workshops': {
         title: 'Workshops for international founders | IFN',
         description:
-            'Practical workshops for international founders in Austin. One problem per session: visas, banking, hiring, fundraising, and more. Dates and RSVP on Luma.',
+            'Practical workshops for international founders in Austin and online. One problem per session: visas, banking, hiring, fundraising. Dates and RSVP on Luma.',
         indexable: true,
         priority: 0.7,
         changefreq: 'monthly',
     },
     '/sponsors': {
-        title: 'Sponsor IFN meetups in Austin | IFN',
+        title: 'Sponsor IFN | International founders in Austin',
         description:
-            'Sponsor Austin’s monthly international founder meetups. Event from $1,000. Category exclusive from $3,500. Title from $12,000/year. 390+ people in the IFN community.',
+            'Sponsor IFN in Austin. Event from $1,000. Workshop from $2,000. Category Exclusive from $3,500. Title from $12,000/year. 500+ people in the IFN community.',
         indexable: true,
         priority: 0.7,
         changefreq: 'monthly',
@@ -171,7 +171,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     '/contact': {
         title: `Contact | ${SITE_NAME}`,
         description:
-            'Email hello@ifn.community for a reply. Or leave a message on the form. Saved for organizers (not emailed).',
+            'Email hello@ifn.community for a reply. Or save a message for IFN organizers on the form. The form does not send email.',
         indexable: true,
         priority: 0.5,
         changefreq: 'yearly',
@@ -204,7 +204,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
     '/blog': {
         title: `Blog | ${SITE_NAME}`,
         description:
-            'Peer notes for international and immigrant founders in Austin: meetup field notes, landing ops, and orientation without legal advice.',
+            'Peer notes for international and immigrant founders in Austin. Banking, hiring, family, pricing and more. Free to read. Not legal advice.',
         indexable: true,
         priority: 0.7,
         changefreq: 'weekly',

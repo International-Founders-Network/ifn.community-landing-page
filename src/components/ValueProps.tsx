@@ -366,17 +366,17 @@ export function ValueProps() {
         {
             place: 'md:col-start-1 md:col-span-7',
             title: 'Monthly meetup (free)',
-            body: 'Usually 4th Thursday, downtown Austin. Confirm on Luma. Paired conversations so you leave having talked to people.',
+            body: 'Downtown Austin. Dates are on Luma. You get paired for short one-to-one talks.',
         },
         {
             place: 'md:col-start-3 md:col-span-8',
             title: 'Optional membership',
-            body: 'Private member channel, monthly members-only call, first access to guides when they publish.',
+            body: 'A private member channel, a monthly members-only call, member resources as we publish them, and member pricing on workshops that offer it. Cancel anytime.',
         },
         {
             place: 'md:col-start-2 md:col-span-7',
             title: 'Not an accelerator',
-            body: 'No equity. No application. Not legal or immigration advice. Peers who have done the step, and intros to people they used.',
+            body: 'No equity. No application. Not legal or immigration advice. You get peers who have done it, and intros to the people they used.',
         },
     ];
 
@@ -409,9 +409,8 @@ export function ValueProps() {
                         {...(reduce ? {} : childMotion)}
                         className="mt-6 max-w-[62ch] text-[1.0625rem] leading-[1.6] text-muted"
                     >
-                        IFN is a free monthly room in Austin for international and immigrant founders, plus an
-                        optional membership for the weeks between. It has met in Austin every month since
-                        January 2026.
+                        IFN is a network for international and immigrant founders. We meet free in Austin every
+                        month, and have since January 2026. Membership is optional, for the weeks between.
                     </motion.p>
                 </motion.div>
 

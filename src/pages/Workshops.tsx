@@ -2,6 +2,7 @@ import { Container } from '../components/Container';
 import { ButtonLink } from '../components/ButtonLink';
 import { EventCard } from '../components/EventCard';
 import { WORKSHOP_PILLARS, upcomingWorkshops } from '../data/workshopsData';
+import { Photo } from '../components/Photo';
 
 /**
  * /workshops. Copy and section order from
@@ -19,15 +20,26 @@ export function Workshops() {
     return (
         <div className="pt-24 pb-20">
             {/* Hero: H1 plus one line. No eyebrow, no extra paragraphs, no buttons. */}
-            <section className="relative mb-16 overflow-hidden bg-band py-20">
-                <Container className="relative z-10">
-                    <div className="max-w-3xl">
-                        <h1 className="text-5xl font-bold tracking-tight text-ink md:text-6xl">
-                            Workshops
-                        </h1>
-                        <p className="mt-6 text-xl leading-relaxed text-muted">
-                            One problem per session, for international founders in Austin.
-                        </p>
+            <section className="mb-16 bg-band py-20 lg:py-14">
+                <Container>
+                    <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between">
+                        <div className="max-w-2xl">
+                            <h1 className="text-5xl font-bold tracking-tight text-ink md:text-6xl">
+                                Workshops
+                            </h1>
+                            <p className="mt-6 text-xl leading-relaxed text-muted">
+                                One problem per session, for international founders in Austin and online.
+                            </p>
+                        </div>
+                        {/* A founder at the mic at a working table, laptop open. Desktop LCP;
+                            phones see this frame lower, beside the member box. */}
+                        <Photo
+                            slot="gallery-nov-intro"
+                            sizes="(min-width: 1280px) 520px, 42vw"
+                            priority
+                            only="desktop"
+                            className="w-full max-w-[520px] shrink-0 lg:w-[42%]"
+                        />
                     </div>
                 </Container>
             </section>
@@ -115,10 +127,13 @@ export function Workshops() {
 
             {/* Membership teaser once */}
             <Container className="mb-8">
-                <div className="rounded-2xl border border-rule bg-paper p-8 md:flex md:items-center md:justify-between md:gap-8">
+                <Photo slot="gallery-nov-intro" sizes="100vw" only="mobile" className="mb-6" />
+                <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+                <Photo slot="gallery-oct-tables" sizes="(min-width: 1280px) 460px, 38vw" only="desktop" />
+                <div className="border border-rule bg-paper p-8 md:flex md:items-center md:justify-between md:gap-8">
                     <div className="max-w-xl">
                         <h2 className="text-xl font-bold text-ink">
-                            Members get better workshop access
+                            Member pricing, when a workshop offers it
                         </h2>
                         <p className="mt-3 leading-relaxed text-muted">
                             When a session has a member price, it is listed on its Luma page.
@@ -134,6 +149,7 @@ export function Workshops() {
                     >
                         Become a member
                     </ButtonLink>
+                </div>
                 </div>
             </Container>
         </div>

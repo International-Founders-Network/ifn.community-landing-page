@@ -93,3 +93,28 @@ describe('admin subroutes', () => {
         expect(INDEXABLE_PATHS.some((p: string) => p.startsWith('/admin'))).toBe(false);
     });
 });
+
+describe('copy pack v2 meta (section 15)', () => {
+    it('ships the new /, /workshops, /sponsors and /resources descriptions', () => {
+        expect(seoFor('/').description).toBe(
+            'A practical network for international founders building in the U.S. Free monthly meetups in Austin. Optional membership.',
+        );
+        expect(seoFor('/workshops').description).toBe(
+            'Practical workshops for international founders in Austin and online. One problem per session: visas, banking, hiring, fundraising. Dates and RSVP on Luma.',
+        );
+        expect(seoFor('/sponsors').description).toBe(
+            'Sponsor IFN in Austin. Event from $1,000. Workshop from $2,000. Category Exclusive from $3,500. Title from $12,000/year. 500+ people in the IFN community.',
+        );
+        expect(seoFor('/resources').description).toBe(
+            'Guides for international founders on U.S. company setup, banking, visas, hiring and fundraising. Being written now. Finished guides are for members.',
+        );
+    });
+
+    it('keeps every ROUTE_SEO title under 60 and description at most 155 characters', async () => {
+        const { ROUTE_SEO } = await import('./seo');
+        for (const [path, seo] of Object.entries(ROUTE_SEO)) {
+            expect(seo.title.length, `${path} title`).toBeLessThan(60);
+            expect(seo.description.length, `${path} description`).toBeLessThanOrEqual(155);
+        }
+    });
+});

@@ -1,0 +1,52 @@
+name: Rebuild site (after Luma sync, and daily)
+
+# Why this exists (2026-12-07): the site is prerendered, so dated lists in the
+# static HTML (upcoming meetups on /events, "Upcoming workshops" on /workshops,
+# the Event JSON-LD) are only as fresh as the last Netlify build. The Sync Events
+# workflow commits data with "[skip ci]", which Netlify also honours, so a sync
+# never rebuilt the site, and a past workshop stayed listed as upcoming in the
+# static HTML (the Dec 3 session was still there on Dec 6). This workflow asks
+# Netlify for a fresh build after every successful sync and once a day, so a past
+# event drops out of the static HTML within a day of ending.
+#
+# It deploys nothing itself. It only POSTs to a Netlify build hook. The hook URL
+# is a secret and is never printed.
+#
+# VENKAT SETUP STEP (full steps: build-hook-setup.md in the Phase 2 notes):
+#   1. Netlify, site incandescent-dusk-aa82c2: Site configuration > Build & deploy >
+#      Continuous deployment > Build hooks > Add build hook. Name it
+#      "github-daily-rebuild", branch main, Save, copy the URL.
+#   2. GitHub, International-Founders-Network/ifn.community-landing-page: Settings >
+#      Secrets and variables > Actions > New repository secret, name
+#      NETLIFY_BUILD_HOOK_URL, value the hook URL.
+#   3. Actions > "Rebuild site (after Luma sync, and daily)" > Run workflow.
+# Until the secret exists this workflow succeeds and skips with a ::notice::.
+# netlify/tests/rebuild-workflow.test.ts runs the step below both ways.
+
+on:
+  workflow_run:
+    workflows: ["Sync Events"]
+    types: [completed]
+  schedule:
+    - cron: "15 11 * * *" # daily, about 5:15 AM America/Chicago (CST)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Netlify build hook
+        env:
+          NETLIFY_BUILD_HOOK_URL: ${{ secrets.NETLIFY_BUILD_HOOK_URL }}
+        run: |
+          if [ -z "${NETLIFY_BUILD_HOOK_URL}" ]; then
+            echo "::notice::NETLIFY_BUILD_HOOK_URL is not set; skipping the rebuild. See the setup note at the top of this workflow."
+            exit 0
+          fi
+          curl --fail --silent --show-error --output /dev/null -X POST -d '{}' \
+            "${NETLIFY_BUILD_HOOK_URL}?trigger_title=rebuild-after-sync-${GITHUB_EVENT_NAME}"
+          echo "Netlify build requested (${GITHUB_EVENT_NAME})."
