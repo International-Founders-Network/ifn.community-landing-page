@@ -330,3 +330,63 @@ export function trackEvent(
     if (!MEASUREMENT_ID) return;
     gtag('event', name, params);
 }
+
+/**
+ * MEMBER CHECKOUT COMPLETION.
+ *
+ * GA4's standard `purchase` event, sent once the server has confirmed that the
+ * Stripe Checkout Session the reader came back from is a paid membership
+ * (`paid: true` from /api/checkout-status). `?checkout=success` alone proves
+ * nothing, so the page never reports on the URL by itself.
+ *
+ * `purchase` rather than a new name because GA4 already counts `purchase` as a
+ * key event on the IFN property, so no admin change is needed for it to count.
+ *
+ * NO SESSION ID, AMOUNT OR EMAIL IS SENT. The Stripe session id is kept out of
+ * analytics URLs on purpose (src/lib/sensitiveUrl.ts), so it is not passed as
+ * `transaction_id` either. It is used only as a local dedupe key.
+ *
+ * DEDUPE PER SESSION ID. A refresh of the return page reads the same id back
+ * from sessionStorage and asks the server again, which would count the same
+ * payment twice. The ids already reported are remembered in sessionStorage
+ * (tab scoped, like the id itself). Where storage is unavailable the in-memory
+ * set still stops repeats within the page load.
+ */
+const CHECKOUT_REPORTED_KEY = 'ifn-ga4-checkout-reported';
+const reportedCheckouts = new Set<string>();
+
+function checkoutAlreadyReported(sessionId: string): boolean {
+    if (reportedCheckouts.has(sessionId)) return true;
+    try {
+        const raw = window.sessionStorage.getItem(CHECKOUT_REPORTED_KEY);
+        const ids: unknown = raw ? JSON.parse(raw) : [];
+        return Array.isArray(ids) && ids.includes(sessionId);
+    } catch {
+        return false;
+    }
+}
+
+function rememberCheckoutReported(sessionId: string) {
+    reportedCheckouts.add(sessionId);
+    try {
+        const raw = window.sessionStorage.getItem(CHECKOUT_REPORTED_KEY);
+        const ids: unknown = raw ? JSON.parse(raw) : [];
+        const next = Array.isArray(ids) ? ids.filter((id) => typeof id === 'string') : [];
+        if (!next.includes(sessionId)) next.push(sessionId);
+        window.sessionStorage.setItem(CHECKOUT_REPORTED_KEY, JSON.stringify(next));
+    } catch {
+        /* Storage unavailable. The in-memory set still dedupes this page load. */
+    }
+}
+
+/**
+ * Report one confirmed, paid membership checkout. Returns true only when the
+ * event was sent, so callers and tests can tell a send from a dedupe.
+ */
+export function trackMemberCheckoutComplete(sessionId: string): boolean {
+    if (!MEASUREMENT_ID || !sessionId) return false;
+    if (checkoutAlreadyReported(sessionId)) return false;
+    rememberCheckoutReported(sessionId);
+    gtag('event', 'purchase', {});
+    return true;
+}

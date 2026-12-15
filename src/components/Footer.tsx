@@ -1,5 +1,5 @@
 import { Linkedin, Calendar, Instagram, Mail, Heart, type LucideIcon } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { Container } from './Container';
 import { ThemeToggle } from './ThemeToggle';
 import { SOCIAL_LINKS, LUMA_CALENDAR_URL } from '../data/socialLinks';
@@ -129,6 +129,7 @@ const LINK_CLASSES =
     FOCUS_RING;
 
 export function Footer() {
+    const { pathname } = useLocation();
     const currentYear = new Date().getFullYear();
 
     return (
@@ -344,7 +345,9 @@ export function Footer() {
                          * index.html, which stamps the same attribute from the same
                          * storage key during head parsing, before first paint.
                          */}
-                        <ThemeToggle />
+                        <ThemeToggle
+                            compactOnMobile={pathname.replace(/\/+$/, '') === '/membership'}
+                        />
 
                         {/*
                          * Channel row. Every entry, its URL and its accessible name live in
