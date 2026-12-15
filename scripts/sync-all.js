@@ -3,6 +3,7 @@ import { execSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { splitMeetupWorkshopCopies } from './lib/workshop-filter.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -28,6 +29,14 @@ async function syncAll() {
         if (fs.existsSync(MEETUP_FILE)) {
             meetupData = JSON.parse(fs.readFileSync(MEETUP_FILE, 'utf8'));
         }
+
+        // Meetup.com copies of IFN workshops never enter events.json; they
+        // belong to workshops.json (see scripts/lib/workshop-filter.js).
+        const { kept, workshopCopies } = splitMeetupWorkshopCopies(meetupData);
+        for (const copy of workshopCopies) {
+            console.log(`Skipping Meetup copy of a workshop: ${copy.title} (${copy.start_at})`);
+        }
+        meetupData = kept;
 
         // --- Intelligent De-duplication & Merging ---
         const mergedEvents = new Map();

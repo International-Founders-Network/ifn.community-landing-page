@@ -2,7 +2,13 @@ import puppeteer from 'puppeteer';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { scrapeLumaCalendar } from './lib/luma-calendar.js';
-import { runCalendarJobs, toMeetupRecords, toWorkshopRecords } from './lib/luma-records.js';
+import {
+    mergeWorkshopHistory,
+    readWorkshopHistory,
+    runCalendarJobs,
+    toMeetupRecords,
+    toWorkshopRecords,
+} from './lib/luma-records.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -117,9 +123,14 @@ async function syncLumaCalendars() {
                 const items = await scrapeLumaCalendar(browser, WORKSHOPS_URL);
                 // An empty global calendar means the scrape broke.
                 if (items.length === 0) throw new Error(`No entries at all on ${WORKSHOPS_URL}`);
-                return items;
+                // Past entries too, so a workshop that has ended stays in
+                // workshops.json. A failure here fails the job and leaves the
+                // file untouched, rather than dropping past workshops.
+                const past = await scrapeLumaCalendar(browser, WORKSHOPS_URL, { period: 'past' });
+                return [...items, ...past];
             },
-            toRecords: toWorkshopRecords,
+            toRecords: (items) =>
+                mergeWorkshopHistory(readWorkshopHistory(WORKSHOPS_FILE), toWorkshopRecords(items)),
         },
     ];
 
