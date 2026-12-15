@@ -56,20 +56,6 @@
     ]
   },
   {
-    "id": "317802354",
-    "title": "Claude SMB Workshop with International Founders Network - Virtual",
-    "start_at": "2026-12-14T18:00:00-06:00",
-    "location_name": "Austin, TX",
-    "cover_url": "",
-    "raw_date": "2026-12-14T18:00:00-06:00",
-    "registrations": [
-      {
-        "platform": "meetup",
-        "url": "https://www.meetup.com/international-founders-network-austin/events/317802354/"
-      }
-    ]
-  },
-  {
     "id": "evt-l959CqFvTtfgIs6",
     "title": "Austin International Founders Meetup (Vol. 12)",
     "start_at": "2026-12-16T00:30:00.000Z",
@@ -84,20 +70,6 @@
       {
         "platform": "meetup",
         "url": "https://www.meetup.com/international-founders-network-austin/events/317569077/"
-      }
-    ]
-  },
-  {
-    "id": "317802371",
-    "title": "Claude SMB Workshop with International Founders Network - Austin",
-    "start_at": "2026-12-17T14:00:00-06:00",
-    "location_name": "Austin, TX",
-    "cover_url": "",
-    "raw_date": "2026-12-17T14:00:00-06:00",
-    "registrations": [
-      {
-        "platform": "meetup",
-        "url": "https://www.meetup.com/international-founders-network-austin/events/317802371/"
       }
     ]
   }
