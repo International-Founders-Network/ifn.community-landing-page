@@ -80,7 +80,15 @@ const CHIP_SELECTED =
 
 const CHIP_UNSELECTED = 'text-muted hover:bg-band hover:text-ink';
 
-export function ThemeToggle() {
+/**
+ * `compactOnMobile` (Membership only, 2026-12-15): below `md`, the two chips
+ * draw at 32px instead of 44px with 16px icons, and the label and gaps shrink,
+ * so the control reads as a quiet footer setting rather than a tap target that
+ * competes with the page. Clarity showed 3 of 5 mobile taps on /membership
+ * landing on it. 32px stays above the WCAG 2.2 target size minimum of 24px.
+ * Desktop (`md` and up) and every other page render exactly as before.
+ */
+export function ThemeToggle({ compactOnMobile = false }: { compactOnMobile?: boolean } = {}) {
     const [choice, setChoice] = useState<ThemeChoice>(readStoredChoice);
 
     /* Apply and persist. Always write an explicit light|dark attribute. */
@@ -107,10 +115,13 @@ export function ThemeToggle() {
     }, []);
 
     return (
-        <div className="flex items-center gap-3">
+        <div className={compactOnMobile ? 'flex items-center gap-2 md:gap-3' : 'flex items-center gap-3'}>
             <span
                 id="theme-choice-label"
-                className="text-xs font-semibold uppercase tracking-[0.08em] text-muted"
+                className={
+                    (compactOnMobile ? 'text-[0.625rem] md:text-xs ' : 'text-xs ') +
+                    'font-semibold uppercase tracking-[0.08em] text-muted'
+                }
             >
                 Theme
             </span>
@@ -118,7 +129,10 @@ export function ThemeToggle() {
             <div
                 role="group"
                 aria-labelledby="theme-choice-label"
-                className="flex items-center rounded-full border border-rule p-0.5"
+                className={
+                    'flex items-center rounded-full border border-rule ' +
+                    (compactOnMobile ? 'p-px md:p-0.5' : 'p-0.5')
+                }
             >
                 {CHOICES.map(({ id, name, Icon }) => {
                     const selected = id === choice;
@@ -131,11 +145,17 @@ export function ThemeToggle() {
                             onClick={() => setChoice(id)}
                             className={
                                 CHIP_BASE +
+                                (compactOnMobile ? ' max-md:h-8 max-md:w-8' : '') +
                                 ' ' +
                                 (selected ? CHIP_SELECTED : CHIP_UNSELECTED)
                             }
                         >
-                            <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
+                            <Icon
+                                size={18}
+                                strokeWidth={1.5}
+                                aria-hidden="true"
+                                className={compactOnMobile ? 'max-md:h-4 max-md:w-4' : undefined}
+                            />
                             <span className="sr-only">{name}</span>
                         </button>
                     );

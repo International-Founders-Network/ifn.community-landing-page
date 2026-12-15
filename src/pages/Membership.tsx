@@ -13,6 +13,7 @@ import {
     resolveCheckoutSessionId,
     stripCheckoutSessionId,
 } from '../lib/checkoutSession';
+import { trackMemberCheckoutComplete } from '../lib/analytics';
 
 /** The one published plan slug. Resolved server-side; see netlify/functions/checkout.ts. */
 const PLAN_SLUG = 'founding-member';
@@ -155,10 +156,14 @@ export function Membership() {
             .then((data: { paid?: unknown; slackInviteUrl?: unknown } | null) => {
                 if (data?.paid !== true) {
                     setMembershipCheck({ kind: 'unverified' });
-                } else if (typeof data.slackInviteUrl === 'string' && data.slackInviteUrl) {
-                    setMembershipCheck({ kind: 'invite', url: data.slackInviteUrl });
                 } else {
-                    setMembershipCheck({ kind: 'invite-pending' });
+                    /* Confirmed paid by the server: one GA4 purchase per Stripe session. */
+                    trackMemberCheckoutComplete(sessionId);
+                    if (typeof data.slackInviteUrl === 'string' && data.slackInviteUrl) {
+                        setMembershipCheck({ kind: 'invite', url: data.slackInviteUrl });
+                    } else {
+                        setMembershipCheck({ kind: 'invite-pending' });
+                    }
                 }
             })
             .catch(() => {
