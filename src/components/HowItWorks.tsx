@@ -226,8 +226,10 @@ export function HowItWorks(_props?: HowItWorksProps) {
                                     // talking one on one across a table at the November meetup,
                                     // the step's own claim. Replaces the April how-it-works-middle
                                     // crop, which also kept a third April circle off this page.
+                                    // 2026-12-17: moved to the same kind of frame from the
+                                    // Vol. 12 meetup (gallery-dec-pair, album frame 002).
                                     <Photo
-                                        slot="gallery-nov-one-on-one"
+                                        slot="gallery-dec-pair"
                                         sizes="(max-width: 767px) 100vw, (max-width: 1279px) 45vw, 600px"
                                         className="mt-10"
                                     />

@@ -404,7 +404,7 @@ export function Membership() {
                         {/* Between meetups is people who already know each other. */}
                         <div className="grid grid-cols-2 gap-3">
                             <Photo slot="gallery-oct-conversation" sizes="(min-width: 768px) 240px, 50vw" />
-                            <Photo slot="gallery-nov-tables" sizes="(min-width: 768px) 240px, 50vw" />
+                            <Photo slot="gallery-dec-round" sizes="(min-width: 768px) 240px, 50vw" />
                         </div>
                         </div>
                     </Container>
