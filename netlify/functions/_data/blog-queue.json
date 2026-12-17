@@ -19,13 +19,8 @@
         "instagram": false
       },
       "publicInBuild": false,
-      "imagesReady": false,
-      "imagesMissing": [
-        "public/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-hero.webp",
-        "public/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-hero-800.webp",
-        "public/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-thumb.webp",
-        "public/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-og.png"
-      ],
+      "imagesReady": true,
+      "imagesMissing": [],
       "images": {
         "hero": "/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-hero.webp",
         "hero800": "/blog/invisible-to-the-neighborhood-immigrant-shops-in-austin-hero-800.webp",
@@ -53,13 +48,8 @@
         "instagram": false
       },
       "publicInBuild": false,
-      "imagesReady": false,
-      "imagesMissing": [
-        "public/blog/picking-an-austin-school-when-the-system-is-new-to-you-hero.webp",
-        "public/blog/picking-an-austin-school-when-the-system-is-new-to-you-hero-800.webp",
-        "public/blog/picking-an-austin-school-when-the-system-is-new-to-you-thumb.webp",
-        "public/blog/picking-an-austin-school-when-the-system-is-new-to-you-og.png"
-      ],
+      "imagesReady": true,
+      "imagesMissing": [],
       "images": {
         "hero": "/blog/picking-an-austin-school-when-the-system-is-new-to-you-hero.webp",
         "hero800": "/blog/picking-an-austin-school-when-the-system-is-new-to-you-hero-800.webp",
@@ -87,13 +77,8 @@
         "instagram": false
       },
       "publicInBuild": false,
-      "imagesReady": false,
-      "imagesMissing": [
-        "public/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-hero.webp",
-        "public/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-hero-800.webp",
-        "public/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-thumb.webp",
-        "public/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-og.png"
-      ],
+      "imagesReady": true,
+      "imagesMissing": [],
       "images": {
         "hero": "/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-hero.webp",
         "hero800": "/blog/when-you-cannot-find-one-reliable-skilled-person-to-hire-hero-800.webp",
