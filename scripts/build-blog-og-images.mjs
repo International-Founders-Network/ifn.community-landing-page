@@ -905,6 +905,114 @@ ${d.rect(bx + 34, by + 50, 44, 44)}
 ${d.rect(bx + bw - 78, by + 50, 44, 44)}
 ${d.rect(bdc - bDoorW / 2, base - 120, bDoorW, 120)}`
     },
+    /** An empty workbench with one stool; a row of identical doors along the top, one crimson path from one door down to the bench. */
+    'reliable-hire'(d) {
+        const n = 6
+        const dw = 104
+        const dh = 160
+        const gap = 44
+        const x0 = (W - (n * dw + (n - 1) * gap)) / 2
+        const dy = 110
+        const chosen = 2
+        const ccx = x0 + chosen * (dw + gap) + dw / 2
+        const door = (i) => {
+            const x = x0 + i * (dw + gap)
+            return d.rect(x, dy, dw, dh, { stroke: RULE })
+        }
+        const bx = 470
+        const bw = 560
+        const top = 600
+        const th = 26
+        const base = 780
+        const land = bx + 330
+        const stoolX = 380
+        // hand tool: a small hammer lying flat on the bench
+        const hx = bx + 90
+        const hy = top - 14
+        const tool = `${d.rect(hx, hy - 5, 120, 10)}${d.rect(hx + 112, hy - 26, 34, 44)}`
+        return `
+${d.disc(760, 560, 330)}
+${Array.from({ length: n }, (_, i) => door(i)).join('')}
+${d.path(`M${ccx} ${dy + dh} C${ccx} ${dy + dh + 170} ${land} ${top - 210} ${land} ${top}`, { accent: true })}
+${d.rect(bx, top, bw, th)}
+${d.rect(bx + 36, top + th, 22, base - top - th)}
+${d.rect(bx + bw - 58, top + th, 22, base - top - th)}
+${d.line(bx + 58, top + 110, bx + bw - 58, top + 110, { hairline: true })}
+${tool}
+${d.rect(stoolX - 52, 690, 104, 18)}
+${d.line(stoolX - 38, 708, stoolX - 46, base)}
+${d.line(stoolX + 38, 708, stoolX + 46, base)}`
+    },
+
+    /** A house outline linked by a crimson line to a school building with a bare flag pole; a dashed zone encloses both, a blank calendar to one side. */
+    'school-zone'(d) {
+        const base = 640
+        const hx = 380
+        const hw = 230
+        const hy = 460
+        const hDoorW = 56
+        const hdc = hx + hw / 2
+        const sx = 880
+        const sw = 330
+        const sy = 400
+        const sDoorW = 70
+        const sdc = sx + sw / 2
+        const win = (x, y) => d.rect(x, y, 52, 52)
+        return `
+${d.disc(790, 470, 340)}
+<rect x="290" y="260" width="1010" height="500" rx="90" fill="none" stroke="${RULE}" stroke-width="${d.hair}" stroke-dasharray="16 12"/>
+${d.rect(hx, hy, hw, base - hy)}
+${d.path(`M${hx - 20} ${hy} L${hdc} ${hy - 110} L${hx + hw + 20} ${hy} Z`, { fill: PAPER })}
+${d.rect(hdc - hDoorW / 2, base - 96, hDoorW, 96)}
+${d.rect(hx + 30, hy + 36, 46, 46)}
+${d.rect(hx + hw - 76, hy + 36, 46, 46)}
+${d.path(`M${hdc} ${base} C${hdc} ${base + 84} ${sdc} ${base + 84} ${sdc} ${base}`, { accent: true })}
+${d.rect(sx, sy, sw, base - sy)}
+${d.path(`M${sx - 16} ${sy} L${sdc} ${sy - 76} L${sx + sw + 16} ${sy} Z`, { fill: PAPER })}
+${d.rect(sdc - sDoorW / 2, base - 110, sDoorW, 110)}
+${win(sx + 34, sy + 44)}${win(sx + 104, sy + 44)}
+${win(sx + sw - 156, sy + 44)}${win(sx + sw - 86, sy + 44)}
+${d.line(sdc, sy - 76, sdc, sy - 166)}
+${d.rect(1350, 170, 170, 190)}
+${d.line(1350, 214, 1520, 214)}
+${d.line(1394, 154, 1394, 186)}
+${d.line(1476, 154, 1476, 186)}
+${[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => d.rect(1372 + c * 34, 234 + r * 38, 22, 22, { stroke: RULE })).join('')).join('')}`
+    },
+
+    /** A small storefront with an awning and a blank sign on a quiet street line; crimson door; a dotted path curves from the sidewalk to the door. */
+    'storefront-welcome'(d) {
+        const street = 640
+        const sidewalk = 700
+        const fx = 600
+        const fw = 400
+        const fy = 250
+        const awningTop = fy + 96
+        const awningDrop = 76
+        const doorW = 96
+        const dc = fx + fw / 2
+        const doorY = awningTop + awningDrop + 40
+        const ribs = [0.25, 0.5, 0.75]
+            .map((t) => d.line(fx + fw * t, awningTop + 6, fx - 26 + (fw + 52) * t, awningTop + awningDrop, { hairline: true }))
+            .join('')
+        const nb = (x, w, top) =>
+            `${d.rect(x, top, w, street - top, { stroke: RULE })}${d.rect(x + w / 2 - 28, street - 110, 56, 110, { stroke: RULE })}${d.rect(x + 30, top + 50, 44, 44, { stroke: RULE })}${d.rect(x + w - 74, top + 50, 44, 44, { stroke: RULE })}`
+        return `
+${d.disc(dc, 470, 320)}
+${nb(170, 300, 360)}
+${nb(1130, 300, 330)}
+${d.rect(fx, fy, fw, street - fy)}
+${d.rect(dc - 120, fy + 26, 240, 48)}
+${d.path(`M${fx} ${awningTop + 6} L${fx - 26} ${awningTop + awningDrop} L${fx + fw + 26} ${awningTop + awningDrop} L${fx + fw} ${awningTop + 6} Z`, { fill: PAPER })}
+${ribs}
+${d.rect(fx + 40, doorY + 10, 80, 80)}
+${d.rect(fx + fw - 120, doorY + 10, 80, 80)}
+${d.rect(dc - doorW / 2, doorY, doorW, street - doorY, { accent: true })}
+${d.line(120, street, 1480, street)}
+${d.line(120, sidewalk, 1480, sidewalk, { hairline: true })}
+${d.path(`M1180 ${(street + sidewalk) / 2} C1040 ${(street + sidewalk) / 2 + 10} ${dc + 40} ${sidewalk + 40} ${dc} ${street}`, { dash: [3, 14] })}`
+    },
+
 }
 
 
