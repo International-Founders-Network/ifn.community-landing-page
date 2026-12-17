@@ -1,5 +1,14 @@
 {
   "$about": [
+    "",
+    "ADDED 2026-12-17: IFN Vol. 12 (Dec 15 2026, STATION Austin) curated album of 28 frames",
+    "(\"IFN Dec 2026 (Curated)\"). The whole curated album is used; there is no shortlist.",
+    "The album has no video. Sources land in meetups/ under camera timestamps (20261215_*).",
+    "The portrait frames 013 and 025 were stored with EXIF orientation 6; their sources were",
+    "baked upright to 2252x4000, orientation 1, so crop boxes stay in source pixels, then cropped",
+    "to 16:9. Twenty eight gallery-dec-* slots ship, each with gallery.subjectScale.",
+    "gallery-dec-group (028, a group shot) leads the Vol. 12 run. Gallery.tsx overflow mosaic",
+    "places the Vol. 12 frames; the authored hang is untouched.",
     "UPDATED 2026-12-07: CONTENT HASHED FILE NAMES, PHASE 2 PLACEMENTS. Derivatives are now written as",
     "<slot>-<width>w.<hash>.<ext> and public/_headers caches /photos/* as immutable; see the header of",
     "build-photos.mjs. New slot events-band (the /events hero band). 960 tiers added to the gallery slots",
@@ -143,7 +152,7 @@
     "$note": "REDESIGN-PLAN.md section 7. Measured at build, never estimated.",
     "heroAt1440AvifBytes": 143360,
     "totalAt1440ViewportBytes": 512000,
-    "galleryTilesAvifBytes": 2662400,
+    "galleryTilesAvifBytes": 3686400,
     "routeLcpAvifBytes": 143360,
     "$routeLcpNote": [
       "ADDED 2026-12-07 (Phase 2). The one priority image per route outside the home page, at the avif tier a",
@@ -232,6 +241,12 @@
       }
     ],
     "$galleryNote": [
+      "",
+      "RAISED 2026-12-17 for the Vol. 12 album (28 frames): 2,662,400 to 3,686,400 bytes (2600 KB to 3600 KB).",
+      "Full-scroll tile sum measured 3414.2 KB across 102 avif tiles after adding the twenty eight",
+      "gallery-dec-* 640w tiles. Same reasoning as the Vol. 10 and Vol. 11 raises: the founder curated",
+      "the set for publication and every frame below the first row is lazy. Arrival cost at 1440x900 is",
+      "unchanged at 83.8 KB. Recorded as a raise, not a pass.",
       "RAISED 2026-12-06: 1,200,000 to 2,662,400 bytes (2600 KB), with the return to original colour and",
       "avif q72 4:4:4. Full-scroll tile sum measured 2539.9 KB across 74 avif tiles, up from 1035.7 KB.",
       "Arrival cost at 1440x900 (gallery-apr-room 960w, R1) went from 34.5 KB to 83.8 KB. Every tile below",
@@ -3442,6 +3457,1044 @@
         "tileWidth": 640,
         "viewWidth": 1280,
         "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-group",
+      "status": "ship",
+      "source": "meetups/20261215_202920.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 028. Full frame at exactly 16:9.",
+        "Lead frame of the Vol. 12 album, so it opens the Vol. 12 overflow run. Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Meetup attendees standing and kneeling together on a red carpet in front of a large gear-shaped wall sign, with flags on both sides.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "lg"
+      }
+    },
+    {
+      "name": "gallery-dec-long-table",
+      "status": "ship",
+      "source": "meetups/20261215_192424.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 001. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees talking across a long wooden table, one wearing a blue cap, with flags and a screen in the background.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-pair",
+      "status": "ship",
+      "source": "meetups/20261215_192434.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 002. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees talking across a round table, one in a grey hoodie and another in a navy sweater, with a screen behind them.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-gesture",
+      "status": "ship",
+      "source": "meetups/20261215_192439.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 003. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees talking at a high table, one in a light jacket gesturing, with others seated further back in the room.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-smile",
+      "status": "ship",
+      "source": "meetups/20261215_192443.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 004. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees seated at a round table, one smiling toward the camera, with a screen on the wall behind them.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-table-talk",
+      "status": "ship",
+      "source": "meetups/20261215_192448.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 005. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees seated at a round table in conversation, one in a leather jacket, with others standing and seated behind them.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-round",
+      "status": "ship",
+      "source": "meetups/20261215_192455.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 006. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees talking across a round wooden table, with other people standing and sitting at tables behind them.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-laptops",
+      "status": "ship",
+      "source": "meetups/20261215_192459.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 007. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees with laptops talking across a round table, with a wall mounted screen behind them.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-laptop",
+      "status": "ship",
+      "source": "meetups/20261215_192508.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 008. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees seated around a round table with a laptop, talking, with others standing and sitting in the background.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-high-tables",
+      "status": "ship",
+      "source": "meetups/20261215_192514.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 009. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees gathered around high tables in an open room, with people seated at a round table in the foreground.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-room",
+      "status": "ship",
+      "source": "meetups/20261215_193709.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 010. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "A wide view of an open meetup room with attendees standing and seated around high tables under linear ceiling lights.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "lg"
+      }
+    },
+    {
+      "name": "gallery-dec-conversation",
+      "status": "ship",
+      "source": "meetups/20261215_193715.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 011. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees seated across a round table facing each other, one with arms crossed, against a plain wall.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-chat",
+      "status": "ship",
+      "source": "meetups/20261215_193720.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 012. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees talking across a round table, one in a blue cap and another in a dark sweater.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-seated",
+      "status": "ship",
+      "source": "meetups/20261215_193723.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 6,
+        "top": 1150,
+        "width": 2240,
+        "height": 1260
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 013. 16:9 crop from the baked-upright portrait source (2252x4000).",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang.",
+        "The source was rotated from EXIF orientation 6 to upright pixels (orientation 1) before this crop was written."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "An attendee in a navy sweater seated in profile, speaking, with a glass door and a decorated tree behind.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-phone",
+      "status": "ship",
+      "source": "meetups/20261215_193727.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 014. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees at a round table, one looking at a phone, with another seated across from them.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-talk",
+      "status": "ship",
+      "source": "meetups/20261215_193730.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 015. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees talking across a round table, one gesturing with open hands, with other people seated behind them.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-standing",
+      "status": "ship",
+      "source": "meetups/20261215_193733.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 016. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "An attendee in a white jacket standing and gesturing while talking with a seated attendee, with rows of chairs behind them.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-drink",
+      "status": "ship",
+      "source": "meetups/20261215_201226.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 017. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees around a round table, one drinking from a bottle, with a laptop open on the table.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-address",
+      "status": "ship",
+      "source": "meetups/20261215_202211.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 018. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "A speaker holding a microphone stands in an open room while attendees stand and sit listening nearby, beside a red carpet.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "lg"
+      }
+    },
+    {
+      "name": "gallery-dec-audience",
+      "status": "ship",
+      "source": "meetups/20261215_202248.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 019. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees seated and standing near a high table, listening, with a decorated tree by a glass door behind them.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-speaker",
+      "status": "ship",
+      "source": "meetups/20261215_202433.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 020. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "An attendee holding a microphone stands and speaks in an open room, with seated attendees and a kitchen counter behind.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-intro",
+      "status": "ship",
+      "source": "meetups/20261215_202440.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 021. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees standing and seated in an open room, one holding a microphone, seen from behind another attendee in the foreground.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "md"
+      }
+    },
+    {
+      "name": "gallery-dec-stage",
+      "status": "ship",
+      "source": "meetups/20261215_202545.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 022. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "A speaker holding a microphone stands on a red carpet in front of a large gear-shaped wall sign, with flags on both sides.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "lg"
+      }
+    },
+    {
+      "name": "gallery-dec-remarks",
+      "status": "ship",
+      "source": "meetups/20261215_202603.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 023. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "A speaker in a blue cap holds a microphone, seen in profile, with attendees standing behind him and rows of chairs in the background.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-midroom",
+      "status": "ship",
+      "source": "meetups/20261215_202615.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 024. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Attendees standing and seated across an open room, with tables and chairs around them and linear ceiling lights overhead.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "lg"
+      }
+    },
+    {
+      "name": "gallery-dec-mic",
+      "status": "ship",
+      "source": "meetups/20261215_202712.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 6,
+        "top": 800,
+        "width": 2240,
+        "height": 1260
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 025. 16:9 crop from the baked-upright portrait source (2252x4000).",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang.",
+        "The source was rotated from EXIF orientation 6 to upright pixels (orientation 1) before this crop was written."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "A speaker holding a microphone stands on a red carpet in front of a large gear-shaped wall sign, with a flag beside him.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "sm"
+      }
+    },
+    {
+      "name": "gallery-dec-hall",
+      "status": "ship",
+      "source": "meetups/20261215_202730.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 026. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "A wide view of an open room with a speaker near a large gear-shaped wall sign, flags beside it, and attendees seated at tables.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "lg"
+      }
+    },
+    {
+      "name": "gallery-dec-gathering",
+      "status": "ship",
+      "source": "meetups/20261215_202915.jpg",
+      "grade": "original",
+      "aspectRatio": "16:9",
+      "crop": {
+        "left": 0,
+        "top": 1,
+        "width": 4000,
+        "height": 2250
+      },
+      "cropNote": [
+        "NEW 2026-12-17. Vol. 12 curated album (28), album frame 027. Full frame at exactly 16:9.",
+        "Placed by Gallery.tsx overflow mosaic, not re-authored into the hang."
+      ],
+      "outputs": [
+        {
+          "width": 640,
+          "height": 360
+        },
+        {
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fallbackWidth": 640,
+      "sizes": "(max-width: 639px) 100vw, 67vw",
+      "alt": "Meetup attendees standing and kneeling together on a red carpet in front of a large gear-shaped wall sign, with flags on both sides.",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "gallery": {
+        "tileWidth": 640,
+        "viewWidth": 1280,
+        "subjectScale": "lg"
       }
     },
     {

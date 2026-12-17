@@ -184,7 +184,7 @@ export function resolveSubjectScale(
 }
 
 /**
- * Editorial subject-scale map for Vol. 08, Vol. 09, Vol. 10 and Vol. 11 overflow.
+ * Editorial subject-scale map for Vol. 08, Vol. 09, Vol. 10, Vol. 11 and Vol. 12 overflow.
  * Mirrors `gallery.subjectScale` in scripts/photos.manifest.json.
  */
 export const OVERFLOW_SUBJECT_SCALE: Record<string, SubjectScale> = {
@@ -248,4 +248,32 @@ export const OVERFLOW_SUBJECT_SCALE: Record<string, SubjectScale> = {
   'gallery-nov-pair': 'md',
   'gallery-nov-standing': 'md',
   'gallery-nov-tables': 'md',
+  'gallery-dec-group': 'lg',
+  'gallery-dec-long-table': 'md',
+  'gallery-dec-pair': 'sm',
+  'gallery-dec-gesture': 'sm',
+  'gallery-dec-smile': 'sm',
+  'gallery-dec-table-talk': 'md',
+  'gallery-dec-round': 'md',
+  'gallery-dec-laptops': 'sm',
+  'gallery-dec-laptop': 'md',
+  'gallery-dec-high-tables': 'md',
+  'gallery-dec-room': 'lg',
+  'gallery-dec-conversation': 'sm',
+  'gallery-dec-chat': 'sm',
+  'gallery-dec-seated': 'sm',
+  'gallery-dec-phone': 'sm',
+  'gallery-dec-talk': 'sm',
+  'gallery-dec-standing': 'md',
+  'gallery-dec-drink': 'sm',
+  'gallery-dec-address': 'lg',
+  'gallery-dec-audience': 'md',
+  'gallery-dec-speaker': 'md',
+  'gallery-dec-intro': 'md',
+  'gallery-dec-stage': 'lg',
+  'gallery-dec-remarks': 'sm',
+  'gallery-dec-midroom': 'lg',
+  'gallery-dec-mic': 'sm',
+  'gallery-dec-hall': 'lg',
+  'gallery-dec-gathering': 'lg',
 };
