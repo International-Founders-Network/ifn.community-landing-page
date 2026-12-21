@@ -17,9 +17,9 @@ ogImage: /blog/the-first-texas-winter-storm-with-a-shop-to-run-og.png
 imageAlt: "Diagram: a simple storefront outline on the left with a small geometric frost mark above and a checklist card with one crimson alert dot on the right."
 ---
 
-At a winter meetup table in Austin, an owner who opened their first local shop a few months ago asks a question that sounds simple until you hear the worry behind it: "When the forecast says a hard freeze is coming, do people actually close, or do they stay open?" Half the table laughs gently, because almost every newcomer learns the same lesson in their first Texas winter. Austin feels warm most of the year, so a sudden freeze catches new owners off guard, especially when they do not yet have a local circle to call for help.
+At a winter meetup table in Austin, an owner who opened their first local shop a few months ago asks a question that sounds simple until you hear the worry behind it: "When the forecast says a hard freeze is coming, do people actually close, or do they stay open?" Half the table laughs gently, because many newcomers learn the same lesson in their first Texas winter. Austin feels warm most of the year, so a sudden freeze catches new owners off guard, especially when they do not yet have a local circle to call for help.
 
-This comes up at the table. This post is peer orientation for international shop owners and small business founders facing their first Texas winter storm in Austin. It covers where to get official local alerts, what tends to break first when temperatures drop, and how peers build a simple backup list before the weather turns. It is not safety, electrical, food-safety, insurance, or legal advice.
+This post is peer orientation for international shop owners and small business founders facing their first Texas winter storm in Austin. It covers where to get official local alerts, what tends to break first when temperatures drop, and how peers build a simple backup list before the weather turns. It is not safety, electrical, food-safety, insurance, or legal advice.
 
 ## Disclaimer
 
@@ -35,18 +35,18 @@ The harder part for a new immigrant owner is often isolation. Longtime Austin ow
 
 ## Start with official local alerts and planning tools
 
-Peers who have been through a freeze in Austin say the best time to set up alerts is on a sunny week in December, not when ice is already on the windshield.
+Peers who have been through a freeze in Austin say to set up alerts before the season starts, not when ice is already on the windshield.
 
 Two official starting points belong on your phone and on your office wall:
 
-- [Ready Central Texas](https://www.readycentraltexas.org/) is the City of Austin emergency preparedness site. As the site puts it: "Use these resources to find official emergency plans, sign up for local alerts, and access the tools you need to protect your home, family, and business." It includes dedicated Winter Weather guidance and links to sign up for Warn Central Texas alerts.
+- [Ready Central Texas](https://www.austintexas.gov/ready-central-texas) is the City of Austin emergency preparedness site. As the site puts it: "Use these resources to find official emergency plans, sign up for local alerts, and access the tools you need to protect your home, family, and business." It includes dedicated Winter Weather guidance and links to sign up for Warn Central Texas alerts.
 - [Ready.gov Ready Business](https://www.ready.gov/business) covers business continuity planning, including "Technology-related hazards like power outages and equipment failure." The site also notes that "The Ready Business Toolkit series includes hazard-specific versions for earthquake, hurricane, inland flooding, power outage, and severe wind/tornado."
 
-Checking those two pages once before winter takes ten minutes and gives you official instructions instead of rumors from neighborhood chat threads.
+Checking those two pages once before the season starts gives you official instructions instead of rumors from neighborhood chat threads.
 
-## The practical calls owners make before the freeze hits
+## What owners talk through before the freeze hits
 
-When a freeze is in the forecast, owners in the room usually focus on a short list of operational decisions rather than trying to plan for everything at once:
+When a freeze is in the forecast, owners in the room usually talk through the same few decisions:
 
 - **Staff safety and clear hours.** Decide early how you will tell your team whether the shop is opening late or closing, and pick one channel everyone checks so nobody drives on icy roads just to find a locked door.
 - **Customer updates.** Post a clear hours update wherever customers look for you: your website, your map listing, your social page, and a sign on the door if you are closing early.
@@ -68,7 +68,7 @@ A storm pushes owners to improvise, and some improvisations are dangerous or cos
 
 Peer notes help you think ahead and build a local circle before bad weather hits. Turn to official agencies and licensed pros for:
 
-- Emergency instructions, road closures, and local alerts: [Ready Central Texas](https://www.readycentraltexas.org/) and local emergency management
+- Emergency instructions, road closures, and local alerts: [Ready Central Texas](https://www.austintexas.gov/ready-central-texas) and local emergency management
 - Business continuity and power-outage planning frameworks: [Ready.gov Ready Business](https://www.ready.gov/business)
 - Food safety after a power loss: your local or state health authority
 - Pipes, heating, electrical systems, or backup power: a licensed plumber or electrician
@@ -80,6 +80,6 @@ Come to the next IFN meetup and trade local contacts with other Austin founders 
 
 ## Sources
 
-- City of Austin, [Ready Central Texas](https://www.readycentraltexas.org/)
+- City of Austin, [Ready Central Texas](https://www.austintexas.gov/ready-central-texas)
 - U.S. Department of Homeland Security, [Ready.gov Ready Business](https://www.ready.gov/business)
 - Station Austin, [stationaustin.org](https://stationaustin.org)

@@ -19,7 +19,7 @@ imageAlt: "Diagram: two simple chairs at a shared table on the left, with a sing
 
 A founder sits at the IFN meetup table and waits until the group gets quiet before speaking. They started the company with a close friend from back home. For two years they split the work and backed each other up. Now the company has grown into a different shape, the work is no longer evenly carried, and both of them know it. Nobody has said the sentence out loud yet because saying it feels like ending a ten-year friendship in the same breath.
 
-This comes up at the table. This post is peer orientation for founders who are facing a split with a co-founder who is also a friend. It covers why founders stall on the conversation, what your company papers actually govern, and which licensed professionals belong in the room before you take any formal step. It is not legal, tax, employment, or immigration advice.
+This post is peer orientation for founders facing a split with a co-founder who is also a friend. It covers why founders stall on the conversation, what your company papers actually govern, and which licensed professionals belong in the room before you take any formal step. It is not legal, tax, employment, or immigration advice.
 
 ## Disclaimer
 
@@ -29,7 +29,7 @@ This comes up at the table. This post is peer orientation for founders who are f
 
 When a regular hire is not working out, the conversation is hard, but the boundary is clear. When the person across from you is a friend you moved to Austin with, or someone whose family knows yours, the boundary blurs.
 
-Peers who have been through this usually point to the same pattern:
+Peers who have been through this keep naming the same three things:
 
 - You keep hoping one more honest talk will fix a mismatch that is really about role, pace, or commitment.
 - You worry about what mutual friends and family back home will think.
@@ -39,12 +39,12 @@ In the room, founders often say the hardest part was not deciding that the partn
 
 ## What your company papers decide, not the room
 
-A common misconception among early founders is that the person with the idea, or the person doing more of the daily work, can simply remove a co-founder by calling a meeting. In practice, who can remove a director, manager, or officer depends on your entity type, the state where you formed, and the documents you signed.
+Some founders assume the person with the idea, or the one doing more of the daily work, can remove a co-founder by calling a meeting. In practice, who can remove a director, manager, or officer depends on your entity type, the state where you formed, and the documents you signed.
 
 As examples only, not as a rule for your company:
 
-- For a Texas corporation, [Texas Business Organizations Code Section 21.409](https://tcss.legis.texas.gov/resources/BO/htm/BO.21.htm) states that shareholders may remove a director with or without cause by majority vote, "Except as otherwise provided by the certificate of formation or bylaws of a corporation".
-- For a Texas LLC, [Texas Business Organizations Code Section 101.052](https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm) states that "the company agreement of a limited liability company governs: (1) the relations among members, managers, and officers of the company".
+- For a Texas corporation, [Texas Business Organizations Code Section 21.409](https://tcss.legis.texas.gov/resources/BO/htm/BO.21.htm) covers when shareholders may remove a director, except as the certificate of formation or bylaws provide.
+- For a Texas LLC, [Texas Business Organizations Code Section 101.052](https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm) covers how the company agreement governs relations among members, managers, and officers.
 - For a Delaware corporation, [Delaware Code Title 8 Section 141(k)](https://delcode.delaware.gov/title8/c001/sc04/index.html) sets the default shareholder removal rule for directors, subject to statutory exceptions and the company's charter.
 
 One more point peers learn quickly from counsel: removing someone as an officer or director is a separate question from what happens to their ownership. What happens to shares or membership units depends entirely on your signed agreements and any vesting or repurchase terms in them.
@@ -53,11 +53,11 @@ One more point peers learn quickly from counsel: removing someone as an officer 
 
 Co-founder splits carry extra weight when either founder is an international founder in the United States.
 
-First, if either founder's US immigration status is tied to the company, changing a title, stopping payroll, or ending an employment relationship can have immediate status consequences. Do not guess on timing. Immigration counsel needs to review the plan before anything is signed or sent.
+First, peers have learned the hard way that if a founder's US immigration status is tied to the company, a change in title, payroll, or employment can matter for that status. Do not guess on timing. Immigration counsel needs to review the plan before anything is signed or sent.
 
 Second, early equity filings come back up during a split. For example, on [IRS Form 15620](https://www.irs.gov/pub/irs-pdf/f15620.pdf), the IRS states: "An 83(b) election must be filed no later than 30 days after the date the property was transferred." Whether that election was filed on time, and how any share repurchase or transfer is taxed, is a question for a CPA and corporate counsel, not for a late-night search.
 
-Third, if the co-founder is also an employee of the company, employment laws still apply to them. In Texas, that includes the [Texas Payday Law](https://www.twc.texas.gov/programs/wage-and-hour/texas-payday-law) for final wages and federal workplace protections overseen by the [EEOC](https://www.eeoc.gov/).
+Third, if the co-founder is also on the payroll as an employee, employment rules may apply to how they are paid and treated when they leave. In Texas, that can include the [Texas Payday Law](https://www.twc.texas.gov/programs/wage-and-hour/texas-payday-law), which covers payment of wages, including final wages. Federal anti-discrimination laws enforced by the [EEOC](https://www.eeoc.gov/) depend on factors such as employer size and whether the person counts as an employee. Whether the co-founder is an employee at all is a question for an employment attorney.
 
 If you have not yet lined up US counsel, our post on [how international founders find US legal counsel](/blog/how-international-founders-find-us-legal-counsel) covers how peers interview attorneys before a crisis hits. And if carrying this alone is wearing you down, you are not the only one in the room; see [founder loneliness when the room is full](/blog/founder-loneliness-the-room-is-full-and-you-are-still-alone).
 
@@ -81,7 +81,7 @@ Peer notes help you feel less isolated and help you ask sharper questions. Bring
 - Immigration counsel: if either founder's visa or work status is tied to the company
 - An employment attorney: if the co-founder is also on payroll as an employee
 
-These are separate specialties. Do not ask one advisor to cover all four.
+These are separate specialties, and peers usually ask each advisor only about their own area.
 
 ## Soft next steps
 
