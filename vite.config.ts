@@ -127,7 +127,7 @@ function seoAssets(): Plugin {
                 '## Contact',
                 '',
                 '- Email: hello@ifn.community',
-                `- Events calendar: https://lu.ma/IFN_ATX`,
+                `- Events calendar: https://luma.com/ifn`,
                 '',
             ].join('\n')
 

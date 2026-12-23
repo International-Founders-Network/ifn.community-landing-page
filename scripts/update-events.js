@@ -16,7 +16,7 @@ const __dirname = path.dirname(__filename);
 /**
  * TWO LUMA CALENDARS, TWO FILES, ONE SCRAPER.
  *
- *  - meetups: lu.ma/IFN_ATX into src/data/events.json, the record shape it
+ *  - meetups: luma.com/ifn into src/data/events.json, the record shape it
  *    has always had (scripts/sync-all.js then merges Meetup.com into it).
  *  - workshops: lu.ma/claudeworkshops into src/data/workshops.json, filtered
  *    to IFN's own events (see isIfnWorkshop in scripts/lib/luma-records.js).
@@ -31,7 +31,7 @@ const __dirname = path.dirname(__filename);
  * `--only=meetups` or `--only=workshops` runs one calendar. scripts/sync-all.js
  * uses `--only=meetups`, so its re-run can never touch workshops.json.
  */
-const MEETUPS_URL = 'https://lu.ma/IFN_ATX';
+const MEETUPS_URL = 'https://luma.com/ifn';
 const WORKSHOPS_URL = 'https://luma.com/claudeworkshops';
 const EVENTS_FILE = path.join(__dirname, '../src/data/events.json');
 const WORKSHOPS_FILE = path.join(__dirname, '../src/data/workshops.json');

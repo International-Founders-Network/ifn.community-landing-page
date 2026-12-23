@@ -10,7 +10,7 @@
 import fs from 'fs';
 
 /**
- * IFN_ATX meetup record. The same shape `scripts/update-events.js` has always
+ * IFN meetup record (luma.com/ifn). The same shape `scripts/update-events.js` has always
  * written into events.json, field for field; `scripts/sync-all.js` folds
  * `platform`/`url` into `registrations` afterwards. Do not add workshop fields
  * here: events.json feeds /events, the home page, and the Event JSON-LD.
@@ -49,7 +49,7 @@ export function toMeetupRecords(items) {
  *
  * So the match is on the IFN Community Luma account's host id
  * (`usr-8gxHhjHqtCy7lLP`, username `ifn_community`, the same account that
- * hosts the IFN_ATX meetups), not on anything another host can type. A host
+ * hosts the luma.com/ifn meetups), not on anything another host can type. A host
  * display name of "IFN Community", or an event titled "... with International
  * Founders Network ...", is free text any host on the calendar can set, and
  * neither is enough on its own.

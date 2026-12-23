@@ -30,7 +30,7 @@ jobs:
       - name: Install Chrome for puppeteer
         run: npx puppeteer browsers install chrome
 
-      # update-events.js syncs both Luma calendars: IFN_ATX meetups into
+      # update-events.js syncs both Luma calendars: luma.com/ifn meetups into
       # src/data/events.json and IFN's Claude workshops into
       # src/data/workshops.json. A calendar that fails leaves its own file
       # untouched and the script still exits 0, so the other file can be

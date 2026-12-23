@@ -116,7 +116,7 @@ export function Bulk() {
                             rows={8}
                             value={raw}
                             onChange={(e) => setRaw(e.target.value)}
-                            placeholder={'https://ifn.community/events\nhttps://ifn.community/resources\nhttps://lu.ma/IFN_ATX'}
+                            placeholder={'https://ifn.community/events\nhttps://ifn.community/resources\nhttps://luma.com/ifn'}
                             className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all bg-white text-sm font-mono resize-none"
                         />
                         <div className="flex items-center justify-between flex-wrap gap-3">
