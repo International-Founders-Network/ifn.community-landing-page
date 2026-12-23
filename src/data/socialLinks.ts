@@ -28,7 +28,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
     {
         id: 'luma',
         label: 'IFN events on Luma',
-        href: 'https://lu.ma/IFN_ATX',
+        href: 'https://luma.com/ifn',
         verified: true,
         external: true,
     },
@@ -55,4 +55,4 @@ export const SOCIAL_LINKS: SocialLink[] = [
  * held their own copy of this string.
  */
 export const LUMA_CALENDAR_URL =
-    SOCIAL_LINKS.find((link) => link.id === 'luma')?.href ?? 'https://lu.ma/IFN_ATX';
+    SOCIAL_LINKS.find((link) => link.id === 'luma')?.href ?? 'https://luma.com/ifn';

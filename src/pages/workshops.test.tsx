@@ -202,7 +202,7 @@ describe('/workshops renders the synced Luma workshops', () => {
         const { $, text } = render(<Workshops />, '/workshops');
         for (const line of [...OLD_CARD_COPY, ...STALE]) expect(text).not.toContain(line);
         expect($(`a[href="${LUMA_CALENDAR_URL}"]`)).toHaveLength(0);
-        expect($('a[href*="IFN_ATX"]')).toHaveLength(0);
+        expect($('a[href*="luma.com/ifn"], a[href*="lu.ma/ifn"]')).toHaveLength(0);
     });
 
     it('never shows the past-meetup state, even while a workshop is under way', () => {
@@ -388,9 +388,9 @@ describe('meta and meetup data that must not move', () => {
         );
     });
 
-    it('leaves the meetup calendar constant on IFN_ATX', () => {
-        expect(LUMA_CALENDAR_URL).toBe('https://lu.ma/IFN_ATX');
-        expect(SOCIAL_LINKS.find((link) => link.id === 'luma')?.href).toBe('https://lu.ma/IFN_ATX');
+    it('leaves the meetup calendar constant on luma.com/ifn', () => {
+        expect(LUMA_CALENDAR_URL).toBe('https://luma.com/ifn');
+        expect(SOCIAL_LINKS.find((link) => link.id === 'luma')?.href).toBe('https://luma.com/ifn');
     });
 
     it('keeps workshops out of events.json', () => {

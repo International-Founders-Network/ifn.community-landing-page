@@ -18,7 +18,7 @@
  * still caught. The known series title is "Claude SMB Workshop with
  * International Founders Network".
  *
- * Only Meetup records are checked. Luma records come from lu.ma/IFN_ATX, the
+ * Only Meetup records are checked. Luma records come from luma.com/ifn, the
  * meetup calendar, and a Meetup copy merged into a Luma meetup by start time
  * would only add a registration link, so copies are removed before the merge.
  */

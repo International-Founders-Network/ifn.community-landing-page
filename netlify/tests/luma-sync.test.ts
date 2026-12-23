@@ -148,7 +148,7 @@ describe('toWorkshopRecords', () => {
 });
 
 describe('toMeetupRecord keeps the events.json shape', () => {
-    it('maps an IFN_ATX entry to exactly the fields events.json has always had', () => {
+    it('maps an IFN meetup entry to exactly the fields events.json has always had', () => {
         const record = toMeetupRecord({
             event: {
                 api_id: 'evt-l959CqFvTtfgIs6',
@@ -189,7 +189,7 @@ describe('runCalendarJobs isolates the two calendars', () => {
     }
 
     function meetupsJob(outputFile: string, scrape: () => Promise<unknown[]>) {
-        return { name: 'meetups', url: 'https://lu.ma/IFN_ATX', outputFile, allowEmpty: false, scrape, toRecords: (items: unknown[]) => items };
+        return { name: 'meetups', url: 'https://luma.com/ifn', outputFile, allowEmpty: false, scrape, toRecords: (items: unknown[]) => items };
     }
 
     function workshopsJob(outputFile: string, scrape: () => Promise<unknown[]>) {
