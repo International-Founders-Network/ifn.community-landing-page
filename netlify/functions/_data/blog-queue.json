@@ -1,6 +1,110 @@
 {
   "posts": [
     {
+      "slug": "firing-your-co-founder-who-is-also-your-friend",
+      "title": "Firing your co-founder, who is also your friend",
+      "date": "2026-12-22",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "founder-life",
+        "governance",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": false,
+      "imagesMissing": [
+        "public/blog/firing-your-co-founder-who-is-also-your-friend-hero.webp",
+        "public/blog/firing-your-co-founder-who-is-also-your-friend-hero-800.webp",
+        "public/blog/firing-your-co-founder-who-is-also-your-friend-thumb.webp",
+        "public/blog/firing-your-co-founder-who-is-also-your-friend-og.png"
+      ],
+      "images": {
+        "hero": "/blog/firing-your-co-founder-who-is-also-your-friend-hero.webp",
+        "hero800": "/blog/firing-your-co-founder-who-is-also-your-friend-hero-800.webp",
+        "thumb": "/blog/firing-your-co-founder-who-is-also-your-friend-thumb.webp",
+        "og": "/blog/firing-your-co-founder-who-is-also-your-friend-og.png"
+      },
+      "imageAlt": "Diagram: two simple chairs at a shared table on the left, with a single crimson line dividing the path into two separate tracks moving right."
+    },
+    {
+      "slug": "the-first-texas-winter-storm-with-a-shop-to-run",
+      "title": "The first Texas winter storm with a shop to run",
+      "date": "2026-12-22",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "smb",
+        "austin",
+        "operations",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": false,
+      "imagesMissing": [
+        "public/blog/the-first-texas-winter-storm-with-a-shop-to-run-hero.webp",
+        "public/blog/the-first-texas-winter-storm-with-a-shop-to-run-hero-800.webp",
+        "public/blog/the-first-texas-winter-storm-with-a-shop-to-run-thumb.webp",
+        "public/blog/the-first-texas-winter-storm-with-a-shop-to-run-og.png"
+      ],
+      "images": {
+        "hero": "/blog/the-first-texas-winter-storm-with-a-shop-to-run-hero.webp",
+        "hero800": "/blog/the-first-texas-winter-storm-with-a-shop-to-run-hero-800.webp",
+        "thumb": "/blog/the-first-texas-winter-storm-with-a-shop-to-run-thumb.webp",
+        "og": "/blog/the-first-texas-winter-storm-with-a-shop-to-run-og.png"
+      },
+      "imageAlt": "Diagram: a simple storefront outline on the left with a small geometric frost mark above and a checklist card with one crimson alert dot on the right."
+    },
+    {
+      "slug": "when-relatives-want-to-help-in-the-shop",
+      "title": "When relatives want to help in the shop",
+      "date": "2026-12-22",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "smb",
+        "hiring",
+        "family-business",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": false,
+      "imagesMissing": [
+        "public/blog/when-relatives-want-to-help-in-the-shop-hero.webp",
+        "public/blog/when-relatives-want-to-help-in-the-shop-hero-800.webp",
+        "public/blog/when-relatives-want-to-help-in-the-shop-thumb.webp",
+        "public/blog/when-relatives-want-to-help-in-the-shop-og.png"
+      ],
+      "images": {
+        "hero": "/blog/when-relatives-want-to-help-in-the-shop-hero.webp",
+        "hero800": "/blog/when-relatives-want-to-help-in-the-shop-hero-800.webp",
+        "thumb": "/blog/when-relatives-want-to-help-in-the-shop-thumb.webp",
+        "og": "/blog/when-relatives-want-to-help-in-the-shop-og.png"
+      },
+      "imageAlt": "Diagram: a clean architectural line drawing of a shop counter with three small chairs on the owner side and a ledger sheet marked by one crimson line."
+    },
+    {
       "slug": "invisible-to-the-neighborhood-immigrant-shops-in-austin",
       "title": "Invisible to the neighborhood: immigrant shops in Austin",
       "date": "2026-12-17",
