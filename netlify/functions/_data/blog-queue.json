@@ -1,6 +1,94 @@
 {
   "posts": [
     {
+      "slug": "giving-feedback-to-your-first-us-hire-when-norms-differ",
+      "title": "Giving feedback to your first US hire when norms differ",
+      "date": "2026-12-28",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "hiring-and-ops",
+        "team-culture",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": true,
+      "imagesMissing": [],
+      "images": {
+        "hero": "/blog/giving-feedback-to-your-first-us-hire-when-norms-differ-hero.webp",
+        "hero800": "/blog/giving-feedback-to-your-first-us-hire-when-norms-differ-hero-800.webp",
+        "thumb": "/blog/giving-feedback-to-your-first-us-hire-when-norms-differ-thumb.webp",
+        "og": "/blog/giving-feedback-to-your-first-us-hire-when-norms-differ-og.png"
+      },
+      "imageAlt": "Diagram: two speech arcs facing each other across a clean gap, joined by a single crimson alignment line in the center."
+    },
+    {
+      "slug": "too-old-to-be-taken-seriously-too-experienced-to-start-over",
+      "title": "Too old to be taken seriously, too experienced to start over",
+      "date": "2026-12-28",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "founder-life",
+        "landing-in-austin",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": true,
+      "imagesMissing": [],
+      "images": {
+        "hero": "/blog/too-old-to-be-taken-seriously-too-experienced-to-start-over-hero.webp",
+        "hero800": "/blog/too-old-to-be-taken-seriously-too-experienced-to-start-over-hero-800.webp",
+        "thumb": "/blog/too-old-to-be-taken-seriously-too-experienced-to-start-over-thumb.webp",
+        "og": "/blog/too-old-to-be-taken-seriously-too-experienced-to-start-over-og.png"
+      },
+      "imageAlt": "Diagram: stacked horizontal lines on the left representing years of experience, meeting a single clean crimson bridge leading to a fresh open frame on the right."
+    },
+    {
+      "slug": "when-a-rent-hike-on-your-shop-or-office-changes-the-plan",
+      "title": "When a rent hike on your shop or office changes the plan",
+      "date": "2026-12-28",
+      "status": "in_review",
+      "publishAt": null,
+      "tags": [
+        "housing-and-landing",
+        "smb-track",
+        "commercial-lease",
+        "peer-notes"
+      ],
+      "draft": true,
+      "syndication": {
+        "medium": false,
+        "linkedin": false,
+        "x": false,
+        "instagram": false
+      },
+      "publicInBuild": false,
+      "imagesReady": true,
+      "imagesMissing": [],
+      "images": {
+        "hero": "/blog/when-a-rent-hike-on-your-shop-or-office-changes-the-plan-hero.webp",
+        "hero800": "/blog/when-a-rent-hike-on-your-shop-or-office-changes-the-plan-hero-800.webp",
+        "thumb": "/blog/when-a-rent-hike-on-your-shop-or-office-changes-the-plan-thumb.webp",
+        "og": "/blog/when-a-rent-hike-on-your-shop-or-office-changes-the-plan-og.png"
+      },
+      "imageAlt": "Diagram: a simple storefront frame on the left with a clean crimson bar stepping upward on the right, showing a lease renewal shift."
+    },
+    {
       "slug": "firing-your-co-founder-who-is-also-your-friend",
       "title": "Firing your co-founder, who is also your friend",
       "date": "2026-12-22",
